@@ -4,75 +4,75 @@
   "season": 2026,
   "seasonComplete": false,
   "ready": true,
-  "slot": "2026-11-17",
-  "publishedAt": "2026-11-17T14:11:03.483Z",
-  "asOf": "2026-11-17T14:10:09.416Z",
-  "completedGames": 150,
-  "week": 10,
-  "headline": "At No. 1: Jacksonville Jaguars",
-  "introduction": "The No. 1 spot belongs to Jacksonville Jaguars on this week’s board. Here’s how all 32 teams stack up, based on 150 completed regular-season games. Read the quick take for each team, then open the numbers if you want to dig deeper.",
+  "slot": "2026-11-24",
+  "publishedAt": "2026-11-24T14:11:42.085Z",
+  "asOf": "2026-11-24T14:10:42.618Z",
+  "completedGames": 163,
+  "week": 11,
+  "headline": "At No. 1: San Francisco 49ers",
+  "introduction": "The No. 1 spot belongs to San Francisco 49ers on this week’s board. Here’s how all 32 teams stack up, based on 163 completed regular-season games. Read the quick take for each team, then open the numbers if you want to dig deeper.",
   "methodology": "Jay’s NFL Index: record 25%, win quality 30%, offense 20%, defense 20%, recent form 5%. Win quality combines opponent performance (80%) and scoring margin (20%). This is a statistical ordering, not an official standing or a prediction.",
   "teams": [
     {
-      "id": "30",
-      "name": "Jacksonville Jaguars",
-      "abbreviation": "JAX",
+      "id": "25",
+      "name": "San Francisco 49ers",
+      "abbreviation": "SF",
       "rank": 1,
-      "score": 74.37018408989005,
-      "record": "7–2",
-      "movement": 0,
-      "story": "Last time out, they beat Tennessee Titans 40–23. Recent form is their strongest part of the index. At 7–2, they’re outscoring opponents by 13.9 points a game, while allowing 16.0.",
+      "score": 75.36299059211306,
+      "record": "9–1",
+      "movement": 2,
+      "story": "Last time out, they beat Minnesota Vikings 35–10. Recent form is their strongest part of the index. At 9–1, they’re outscoring opponents by 11.0 points a game, while allowing 20.6.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "74.4"
+          "value": "75.4"
         },
         {
           "label": "Record",
-          "value": "7–2"
+          "value": "9–1"
         },
         {
           "label": "Points scored / allowed",
-          "value": "269 / 144"
+          "value": "316 / 206"
         },
         {
           "label": "Points scored per game",
-          "value": "29.9"
+          "value": "31.6"
         },
         {
           "label": "Points allowed per game",
-          "value": "16.0"
+          "value": "20.6"
         },
         {
           "label": "Record grade",
-          "value": "77.8"
+          "value": "90.0"
         },
         {
           "label": "Win quality grade",
-          "value": "49.5"
+          "value": "54.3"
         },
         {
           "label": "Offense grade",
-          "value": "87.5"
+          "value": "91.8"
         },
         {
           "label": "Defense grade",
-          "value": "88.3"
+          "value": "67.3"
         },
         {
           "label": "Recent form grade",
-          "value": "98.3"
+          "value": "95.0"
         }
       ],
       "recent": [
-        "W TEN 40–23",
-        "W BAL 33–10",
-        "W IND 42–7"
+        "W MIN 35–10",
+        "W DAL 46–40",
+        "W LV 38–17"
       ],
       "next": {
-        "opponent": "at New York Giants",
-        "label": "Favorable matchup",
-        "reason": "On the road, against the #14 team. JAX has a 22.8-point index edge; scoring averages and opponent defense favor JAX."
+        "opponent": "vs. Seattle Seahawks",
+        "label": "Winnable matchup",
+        "reason": "At home, against the #10 team. SF has a 18.0-point index edge; scoring averages and opponent defense favor SF."
       }
     },
     {
@@ -80,185 +80,185 @@
       "name": "Buffalo Bills",
       "abbreviation": "BUF",
       "rank": 2,
-      "score": 72.75272270364972,
-      "record": "8–1",
-      "movement": 1,
-      "story": "Last time out, they beat New York Jets 31–12. Recent form is their strongest part of the index. At 8–1, they’re outscoring opponents by 9.8 points a game, while allowing 22.1.",
+      "score": 73.95343526936217,
+      "record": "9–1",
+      "movement": 0,
+      "story": "Last time out, they beat Miami Dolphins 26–9. Recent form is their strongest part of the index. At 9–1, they’re outscoring opponents by 10.5 points a game, while allowing 20.8.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "72.8"
+          "value": "74.0"
         },
         {
           "label": "Record",
-          "value": "8–1"
+          "value": "9–1"
         },
         {
           "label": "Points scored / allowed",
-          "value": "287 / 199"
+          "value": "313 / 208"
         },
         {
           "label": "Points scored per game",
-          "value": "31.9"
+          "value": "31.3"
         },
         {
           "label": "Points allowed per game",
-          "value": "22.1"
+          "value": "20.8"
         },
         {
           "label": "Record grade",
-          "value": "88.9"
+          "value": "90.0"
         },
         {
           "label": "Win quality grade",
-          "value": "52.5"
+          "value": "50.5"
         },
         {
           "label": "Offense grade",
-          "value": "92.5"
+          "value": "91.2"
         },
         {
           "label": "Defense grade",
-          "value": "56.9"
+          "value": "66.0"
         },
         {
           "label": "Recent form grade",
-          "value": "97.8"
+          "value": "97.0"
         }
       ],
       "recent": [
+        "W MIA 26–9",
         "W NYJ 31–12",
-        "W MIN 23–6",
-        "W BAL 36–10"
+        "W MIN 23–6"
       ],
       "next": {
-        "opponent": "vs. Miami Dolphins",
-        "label": "Favorable matchup",
-        "reason": "At home, against the #32 team. BUF has a 49.6-point index edge; scoring averages and opponent defense favor BUF."
+        "opponent": "vs. Kansas City Chiefs",
+        "label": "Close matchup",
+        "reason": "At home, against the #3 team. BUF has a 3.8-point index edge; scoring averages and opponent defense favor BUF."
       }
     },
     {
-      "id": "25",
-      "name": "San Francisco 49ers",
-      "abbreviation": "SF",
+      "id": "12",
+      "name": "Kansas City Chiefs",
+      "abbreviation": "KC",
       "rank": 3,
-      "score": 71.1049995399477,
-      "record": "8–1",
-      "movement": -1,
-      "story": "Last time out, they beat Dallas Cowboys 46–40. Scoring is their strongest part of the index. At 8–1, they’re outscoring opponents by 9.4 points a game, while allowing 21.8.",
+      "score": 70.11274059291829,
+      "record": "8–2",
+      "movement": 3,
+      "story": "Last time out, they beat Arizona Cardinals 34–7. Recent form is their strongest part of the index. At 8–2, they’re outscoring opponents by 10.8 points a game, while allowing 16.3.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "71.1"
+          "value": "70.1"
         },
         {
           "label": "Record",
-          "value": "8–1"
+          "value": "8–2"
         },
         {
           "label": "Points scored / allowed",
-          "value": "281 / 196"
+          "value": "271 / 163"
         },
         {
           "label": "Points scored per game",
-          "value": "31.2"
+          "value": "27.1"
         },
         {
           "label": "Points allowed per game",
-          "value": "21.8"
+          "value": "16.3"
         },
         {
           "label": "Record grade",
-          "value": "88.9"
+          "value": "80.0"
         },
         {
           "label": "Win quality grade",
-          "value": "51.9"
+          "value": "41.8"
         },
         {
           "label": "Offense grade",
-          "value": "91.1"
+          "value": "75.7"
         },
         {
           "label": "Defense grade",
-          "value": "59.2"
+          "value": "87.5"
         },
         {
           "label": "Recent form grade",
-          "value": "64.9"
+          "value": "98.7"
         }
       ],
       "recent": [
-        "W DAL 46–40",
-        "W LV 38–17",
-        "L ATL 20–29"
+        "W ARI 34–7",
+        "W ATL 35–13",
+        "W NYJ 35–12"
       ],
       "next": {
-        "opponent": "vs. Minnesota Vikings",
-        "label": "Winnable matchup",
-        "reason": "Neutral site, against the #9 team. SF has a 10.3-point index edge; scoring averages and opponent defense favor SF."
+        "opponent": "at Buffalo Bills",
+        "label": "Close matchup",
+        "reason": "On the road, against the #2 team. KC has a 3.8-point index deficit; scoring averages and opponent defense favor the opponent over KC."
       }
     },
     {
-      "id": "4",
-      "name": "Cincinnati Bengals",
-      "abbreviation": "CIN",
+      "id": "30",
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "JAX",
       "rank": 4,
-      "score": 68.27111036083558,
-      "record": "7–2",
-      "movement": 1,
-      "story": "Last time out, they beat Pittsburgh Steelers 38–18. Recent form is their strongest part of the index. At 7–2, they’re outscoring opponents by 9.4 points a game, while allowing 21.4.",
+      "score": 69.49094795777076,
+      "record": "7–3",
+      "movement": -3,
+      "story": "Last time out, they lost to New York Giants 18–23. Keeping opponents off the scoreboard is their strongest part of the index. At 7–3, they’re outscoring opponents by 12.0 points a game, while allowing 16.7.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "68.3"
+          "value": "69.5"
         },
         {
           "label": "Record",
-          "value": "7–2"
+          "value": "7–3"
         },
         {
           "label": "Points scored / allowed",
-          "value": "278 / 193"
+          "value": "287 / 167"
         },
         {
           "label": "Points scored per game",
-          "value": "30.9"
+          "value": "28.7"
         },
         {
           "label": "Points allowed per game",
-          "value": "21.4"
+          "value": "16.7"
         },
         {
           "label": "Record grade",
-          "value": "77.8"
+          "value": "70.0"
         },
         {
           "label": "Win quality grade",
-          "value": "45.8"
+          "value": "48.8"
         },
         {
           "label": "Offense grade",
-          "value": "90.3"
+          "value": "83.1"
         },
         {
           "label": "Defense grade",
-          "value": "61.5"
+          "value": "86.2"
         },
         {
           "label": "Recent form grade",
-          "value": "94.6"
+          "value": "69.5"
         }
       ],
       "recent": [
-        "W PIT 38–18",
-        "W ATL 34–17",
-        "W TEN 43–36"
+        "L NYG 18–23",
+        "W TEN 40–23",
+        "W BAL 33–10"
       ],
       "next": {
-        "opponent": "at Washington Commanders",
+        "opponent": "vs. Tennessee Titans",
         "label": "Favorable matchup",
-        "reason": "On the road, against the #21 team. CIN has a 23.9-point index edge; scoring averages and opponent defense favor CIN."
+        "reason": "At home, against the #32 team. JAX has a 47.7-point index edge; scoring averages and opponent defense favor JAX."
       }
     },
     {
@@ -266,232 +266,170 @@
       "name": "Chicago Bears",
       "abbreviation": "CHI",
       "rank": 5,
-      "score": 66.79670581635483,
-      "record": "7–2",
-      "movement": -1,
-      "story": "Last time out, they beat Tampa Bay Buccaneers 27–24. Recent form is their strongest part of the index. At 7–2, they’re outscoring opponents by 6.3 points a game, while allowing 20.4.",
+      "score": 67.67871769041103,
+      "record": "8–2",
+      "movement": 0,
+      "story": "Last time out, they beat New Orleans Saints 21–13. Recent form is their strongest part of the index. At 8–2, they’re outscoring opponents by 6.5 points a game, while allowing 19.7.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "66.8"
+          "value": "67.7"
         },
         {
           "label": "Record",
-          "value": "7–2"
+          "value": "8–2"
         },
         {
           "label": "Points scored / allowed",
-          "value": "241 / 184"
+          "value": "262 / 197"
         },
         {
           "label": "Points scored per game",
-          "value": "26.8"
+          "value": "26.2"
         },
         {
           "label": "Points allowed per game",
-          "value": "20.4"
+          "value": "19.7"
         },
         {
           "label": "Record grade",
-          "value": "77.8"
+          "value": "80.0"
         },
         {
           "label": "Win quality grade",
-          "value": "48.1"
+          "value": "48.3"
         },
         {
           "label": "Offense grade",
-          "value": "74.2"
+          "value": "70.6"
         },
         {
           "label": "Defense grade",
-          "value": "68.0"
+          "value": "72.7"
         },
         {
           "label": "Recent form grade",
-          "value": "89.7"
+          "value": "90.4"
         }
       ],
       "recent": [
+        "W NO 21–13",
         "W TB 27–24",
-        "W SEA 34–17",
-        "W NE 30–24"
+        "W SEA 34–17"
       ],
       "next": {
-        "opponent": "vs. New Orleans Saints",
-        "label": "Favorable matchup",
-        "reason": "At home, against the #22 team. CHI has a 26.3-point index edge; scoring averages and opponent defense favor CHI."
-      }
-    },
-    {
-      "id": "12",
-      "name": "Kansas City Chiefs",
-      "abbreviation": "KC",
-      "rank": 6,
-      "score": 66.79339125374881,
-      "record": "7–2",
-      "movement": 1,
-      "story": "Last time out, they beat Atlanta Falcons 35–13. Keeping opponents off the scoreboard is their strongest part of the index. At 7–2, they’re outscoring opponents by 9.0 points a game, while allowing 17.3.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "66.8"
-        },
-        {
-          "label": "Record",
-          "value": "7–2"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "237 / 156"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "26.3"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "17.3"
-        },
-        {
-          "label": "Record grade",
-          "value": "77.8"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "42.4"
-        },
-        {
-          "label": "Offense grade",
-          "value": "71.7"
-        },
-        {
-          "label": "Defense grade",
-          "value": "83.8"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "70.4"
-        }
-      ],
-      "recent": [
-        "W ATL 35–13",
-        "W NYJ 35–12",
-        "L DEN 24–28"
-      ],
-      "next": {
-        "opponent": "vs. Arizona Cardinals",
-        "label": "Favorable matchup",
-        "reason": "At home, against the #27 team. KC has a 36.4-point index edge; scoring averages and opponent defense favor KC."
+        "opponent": "at Detroit Lions",
+        "label": "Close matchup",
+        "reason": "On the road, against the #6 team. CHI has a 0.9-point index edge; scoring averages and opponent defense favor the opponent over CHI."
       }
     },
     {
       "id": "8",
       "name": "Detroit Lions",
       "abbreviation": "DET",
-      "rank": 7,
-      "score": 65.8582881375592,
-      "record": "7–2",
+      "rank": 6,
+      "score": 66.79838771333603,
+      "record": "8–2",
       "movement": 1,
-      "story": "Last time out, they beat New England Patriots 35–10. Recent form is their strongest part of the index. At 7–2, they’re outscoring opponents by 6.4 points a game, while allowing 22.1.",
+      "story": "Last time out, they beat Tampa Bay Buccaneers 31–21. Recent form is their strongest part of the index. At 8–2, they’re outscoring opponents by 6.8 points a game, while allowing 22.0.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "65.9"
+          "value": "66.8"
         },
         {
           "label": "Record",
-          "value": "7–2"
+          "value": "8–2"
         },
         {
           "label": "Points scored / allowed",
-          "value": "257 / 199"
+          "value": "288 / 220"
         },
         {
           "label": "Points scored per game",
-          "value": "28.6"
+          "value": "28.8"
         },
         {
           "label": "Points allowed per game",
-          "value": "22.1"
+          "value": "22.0"
         },
         {
           "label": "Record grade",
-          "value": "77.8"
+          "value": "80.0"
         },
         {
           "label": "Win quality grade",
-          "value": "46.3"
+          "value": "45.9"
         },
         {
           "label": "Offense grade",
-          "value": "82.7"
+          "value": "83.5"
         },
         {
           "label": "Defense grade",
-          "value": "56.9"
+          "value": "58.0"
         },
         {
           "label": "Recent form grade",
-          "value": "92.2"
+          "value": "94.5"
         }
       ],
       "recent": [
+        "W TB 31–21",
         "W NE 35–10",
-        "W MIA 19–9",
-        "W MIN 19–15"
+        "W MIA 19–9"
       ],
       "next": {
-        "opponent": "vs. Tampa Bay Buccaneers",
-        "label": "Winnable matchup",
-        "reason": "At home, against the #15 team. DET has a 15.6-point index edge; scoring averages and opponent defense favor DET."
+        "opponent": "vs. Chicago Bears",
+        "label": "Close matchup",
+        "reason": "At home, against the #5 team. DET has a 0.9-point index deficit; scoring averages and opponent defense favor DET."
       }
     },
     {
       "id": "7",
       "name": "Denver Broncos",
       "abbreviation": "DEN",
-      "rank": 8,
-      "score": 62.5869828899835,
-      "record": "7–2",
+      "rank": 7,
+      "score": 64.591531750346,
+      "record": "8–2",
       "movement": 1,
-      "story": "Last time out, they beat Carolina Panthers 26–21. Recent form is their strongest part of the index. At 7–2, they’re outscoring opponents by 1.3 points a game, while allowing 20.7.",
+      "story": "Last time out, they beat Las Vegas Raiders 38–24. Recent form is their strongest part of the index. At 8–2, they’re outscoring opponents by 2.6 points a game, while allowing 21.0.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "62.6"
+          "value": "64.6"
         },
         {
           "label": "Record",
-          "value": "7–2"
+          "value": "8–2"
         },
         {
           "label": "Points scored / allowed",
-          "value": "198 / 186"
+          "value": "236 / 210"
         },
         {
           "label": "Points scored per game",
-          "value": "22.0"
+          "value": "23.6"
         },
         {
           "label": "Points allowed per game",
-          "value": "20.7"
+          "value": "21.0"
         },
         {
           "label": "Record grade",
-          "value": "77.8"
+          "value": "80.0"
         },
         {
           "label": "Win quality grade",
-          "value": "56.3"
+          "value": "55.0"
         },
         {
           "label": "Offense grade",
-          "value": "42.4"
+          "value": "53.4"
         },
         {
           "label": "Defense grade",
-          "value": "66.6"
+          "value": "64.7"
         },
         {
           "label": "Recent form grade",
@@ -499,91 +437,91 @@
         }
       ],
       "recent": [
+        "W LV 38–24",
         "W CAR 26–21",
-        "W KC 28–24",
-        "W ARI 30–16"
+        "W KC 28–24"
       ],
       "next": {
-        "opponent": "vs. Las Vegas Raiders",
-        "label": "Winnable matchup",
-        "reason": "At home, against the #24 team. DEN has a 24.6-point index edge; scoring averages and opponent defense favor DEN."
+        "opponent": "at Pittsburgh Steelers",
+        "label": "Close matchup",
+        "reason": "On the road, against the #14 team. DEN has a 11.3-point index edge; scoring averages and opponent defense favor DEN."
       }
     },
     {
-      "id": "16",
-      "name": "Minnesota Vikings",
-      "abbreviation": "MIN",
-      "rank": 9,
-      "score": 60.83713827913907,
-      "record": "7–2",
-      "movement": 2,
-      "story": "Last time out, they beat Green Bay Packers 30–10. Keeping opponents off the scoreboard is their strongest part of the index. At 7–2, they’re outscoring opponents by 5.6 points a game, while allowing 14.0.",
+      "id": "4",
+      "name": "Cincinnati Bengals",
+      "abbreviation": "CIN",
+      "rank": 8,
+      "score": 64.29452813953277,
+      "record": "7–3",
+      "movement": -4,
+      "story": "Last time out, they lost to Washington Commanders 20–22. Scoring is their strongest part of the index. At 7–3, they’re outscoring opponents by 8.3 points a game, while allowing 21.5.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "60.8"
+          "value": "64.3"
         },
         {
           "label": "Record",
-          "value": "7–2"
+          "value": "7–3"
         },
         {
           "label": "Points scored / allowed",
-          "value": "176 / 126"
+          "value": "298 / 215"
         },
         {
           "label": "Points scored per game",
-          "value": "19.6"
+          "value": "29.8"
         },
         {
           "label": "Points allowed per game",
-          "value": "14.0"
+          "value": "21.5"
         },
         {
           "label": "Record grade",
-          "value": "77.8"
+          "value": "70.0"
         },
         {
           "label": "Win quality grade",
-          "value": "51.7"
+          "value": "45.2"
         },
         {
           "label": "Offense grade",
-          "value": "26.8"
+          "value": "87.1"
         },
         {
           "label": "Defense grade",
-          "value": "93.0"
+          "value": "61.4"
         },
         {
           "label": "Recent form grade",
-          "value": "38.5"
+          "value": "70.6"
         }
       ],
       "recent": [
-        "W GB 30–10",
-        "L BUF 6–23",
-        "L DET 15–19"
+        "L WSH 20–22",
+        "W PIT 38–18",
+        "W ATL 34–17"
       ],
       "next": {
-        "opponent": "vs. San Francisco 49ers",
-        "label": "Tough matchup",
-        "reason": "Neutral site, against the #3 team. MIN has a 10.3-point index deficit; scoring averages and opponent defense favor the opponent over MIN."
+        "opponent": "vs. New Orleans Saints",
+        "label": "Favorable matchup",
+        "reason": "At home, against the #23 team. CIN has a 25.2-point index edge; scoring averages and opponent defense favor CIN."
       }
     },
     {
       "id": "14",
       "name": "Los Angeles Rams",
       "abbreviation": "LAR",
-      "rank": 10,
-      "score": 60.77754682818292,
+      "rank": 9,
+      "score": 61.02392328102712,
       "record": "6–4",
-      "movement": 2,
+      "movement": 1,
       "story": "Last time out, they beat Arizona Cardinals 34–6. Recent form is their strongest part of the index. At 6–4, they’re outscoring opponents by 6.1 points a game, while allowing 18.7.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "60.8"
+          "value": "61.0"
         },
         {
           "label": "Record",
@@ -607,15 +545,15 @@
         },
         {
           "label": "Win quality grade",
-          "value": "43.6"
+          "value": "44.5"
         },
         {
           "label": "Offense grade",
-          "value": "62.1"
+          "value": "61.7"
         },
         {
           "label": "Defense grade",
-          "value": "77.7"
+          "value": "78.0"
         },
         {
           "label": "Recent form grade",
@@ -630,22 +568,22 @@
       "next": {
         "opponent": "vs. Green Bay Packers",
         "label": "Winnable matchup",
-        "reason": "At home, against the #13 team. LAR has a 6.0-point index edge; scoring averages and opponent defense favor LAR."
+        "reason": "At home, against the #13 team. LAR has a 5.8-point index edge; scoring averages and opponent defense favor LAR."
       }
     },
     {
       "id": "26",
       "name": "Seattle Seahawks",
       "abbreviation": "SEA",
-      "rank": 11,
-      "score": 57.63198987952401,
+      "rank": 10,
+      "score": 57.38319160620486,
       "record": "6–4",
-      "movement": 2,
+      "movement": 1,
       "story": "Last time out, they beat Las Vegas Raiders 21–13. Keeping opponents off the scoreboard is their strongest part of the index. At 6–4, they’re outscoring opponents by 4.8 points a game, while allowing 17.5.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "57.6"
+          "value": "57.4"
         },
         {
           "label": "Record",
@@ -669,15 +607,15 @@
         },
         {
           "label": "Win quality grade",
-          "value": "46.6"
+          "value": "45.8"
         },
         {
           "label": "Offense grade",
-          "value": "44.5"
+          "value": "44.1"
         },
         {
           "label": "Defense grade",
-          "value": "83.1"
+          "value": "83.3"
         },
         {
           "label": "Recent form grade",
@@ -692,69 +630,131 @@
       "next": {
         "opponent": "at San Francisco 49ers",
         "label": "Tough matchup",
-        "reason": "On the road, against the #3 team. SEA has a 13.5-point index deficit; scoring averages and opponent defense favor the opponent over SEA."
+        "reason": "On the road, against the #1 team. SEA has a 18.0-point index deficit; scoring averages and opponent defense favor the opponent over SEA."
       }
     },
     {
-      "id": "23",
-      "name": "Pittsburgh Steelers",
-      "abbreviation": "PIT",
-      "rank": 12,
-      "score": 57.442186460673554,
-      "record": "6–3",
-      "movement": -6,
-      "story": "Last time out, they lost to Cincinnati Bengals 18–38. Keeping opponents off the scoreboard is their strongest part of the index. At 6–3, they’re outscoring opponents by 1.8 points a game, while allowing 20.2.",
+      "id": "16",
+      "name": "Minnesota Vikings",
+      "abbreviation": "MIN",
+      "rank": 11,
+      "score": 56.313577335876694,
+      "record": "7–3",
+      "movement": -2,
+      "story": "Last time out, they lost to San Francisco 49ers 10–35. Keeping opponents off the scoreboard is their strongest part of the index. At 7–3, they’re outscoring opponents by 2.5 points a game, while allowing 16.1.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "57.4"
+          "value": "56.3"
         },
         {
           "label": "Record",
-          "value": "6–3"
+          "value": "7–3"
         },
         {
           "label": "Points scored / allowed",
-          "value": "198 / 182"
+          "value": "186 / 161"
         },
         {
           "label": "Points scored per game",
-          "value": "22.0"
+          "value": "18.6"
         },
         {
           "label": "Points allowed per game",
-          "value": "20.2"
+          "value": "16.1"
         },
         {
           "label": "Record grade",
-          "value": "66.7"
+          "value": "70.0"
         },
         {
           "label": "Win quality grade",
-          "value": "51.0"
+          "value": "50.6"
         },
         {
           "label": "Offense grade",
-          "value": "42.4"
+          "value": "21.5"
         },
         {
           "label": "Defense grade",
-          "value": "69.3"
+          "value": "88.2"
         },
         {
           "label": "Recent form grade",
-          "value": "62.8"
+          "value": "34.1"
         }
       ],
       "recent": [
-        "L CIN 18–38",
-        "W CLE 27–6",
-        "W NO 16–10"
+        "L SF 10–35",
+        "W GB 30–10",
+        "L BUF 6–23"
       ],
       "next": {
-        "opponent": "at Philadelphia Eagles",
+        "opponent": "vs. Atlanta Falcons",
+        "label": "Favorable matchup",
+        "reason": "At home, against the #22 team. MIN has a 17.1-point index edge; scoring averages and opponent defense favor MIN."
+      }
+    },
+    {
+      "id": "19",
+      "name": "New York Giants",
+      "abbreviation": "NYG",
+      "rank": 12,
+      "score": 55.35455330239767,
+      "record": "6–3–1",
+      "movement": 2,
+      "story": "Last time out, they beat Jacksonville Jaguars 23–18. The record is doing plenty of the heavy lifting. At 6–3–1, they’re outscoring opponents by 1.2 points a game, while allowing 21.4.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "55.4"
+        },
+        {
+          "label": "Record",
+          "value": "6–3–1"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "226 / 214"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "22.6"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "21.4"
+        },
+        {
+          "label": "Record grade",
+          "value": "65.0"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "47.4"
+        },
+        {
+          "label": "Offense grade",
+          "value": "46.3"
+        },
+        {
+          "label": "Defense grade",
+          "value": "62.1"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "64.3"
+        }
+      ],
+      "recent": [
+        "W JAX 23–18",
+        "L WSH 21–24",
+        "W PHI 19–11"
+      ],
+      "next": {
+        "opponent": "at Indianapolis Colts",
         "label": "Winnable matchup",
-        "reason": "On the road, against the #29 team. PIT has a 30.6-point index edge; scoring averages and opponent defense favor PIT."
+        "reason": "On the road, against the #28 team. NYG has a 24.0-point index edge; scoring averages and opponent defense favor NYG."
       }
     },
     {
@@ -762,14 +762,14 @@
       "name": "Green Bay Packers",
       "abbreviation": "GB",
       "rank": 13,
-      "score": 54.79350754488295,
+      "score": 55.21011648981271,
       "record": "6–4",
-      "movement": -3,
+      "movement": 0,
       "story": "Last time out, they lost to Minnesota Vikings 10–30. Recent form is their strongest part of the index. At 6–4, they’re outscoring opponents by 0.5 points a game, while allowing 22.1.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "54.8"
+          "value": "55.2"
         },
         {
           "label": "Record",
@@ -793,15 +793,15 @@
         },
         {
           "label": "Win quality grade",
-          "value": "53.1"
+          "value": "54.5"
         },
         {
           "label": "Offense grade",
-          "value": "46.6"
+          "value": "46.3"
         },
         {
           "label": "Defense grade",
-          "value": "56.9"
+          "value": "57.3"
         },
         {
           "label": "Recent form grade",
@@ -816,154 +816,92 @@
       "next": {
         "opponent": "at Los Angeles Rams",
         "label": "Tough matchup",
-        "reason": "On the road, against the #10 team. GB has a 6.0-point index deficit; scoring averages and opponent defense favor the opponent over GB."
+        "reason": "On the road, against the #9 team. GB has a 5.8-point index deficit; scoring averages and opponent defense favor the opponent over GB."
       }
     },
     {
-      "id": "19",
-      "name": "New York Giants",
-      "abbreviation": "NYG",
+      "id": "23",
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "PIT",
       "rank": 14,
-      "score": 51.568475311165685,
-      "record": "5–3–1",
-      "movement": 0,
-      "story": "Last time out, they lost to Washington Commanders 21–24. Recent form is their strongest part of the index. At 5–3–1, they’re outscoring opponents by 0.8 points a game, while allowing 21.8.",
+      "score": 53.30678030044693,
+      "record": "6–4",
+      "movement": -2,
+      "story": "Last time out, they lost to Philadelphia Eagles 16–19. Keeping opponents off the scoreboard is their strongest part of the index. At 6–4, they’re outscoring opponents by 1.3 points a game, while allowing 20.1.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "51.6"
+          "value": "53.3"
         },
         {
           "label": "Record",
-          "value": "5–3–1"
+          "value": "6–4"
         },
         {
           "label": "Points scored / allowed",
-          "value": "203 / 196"
+          "value": "214 / 201"
         },
         {
           "label": "Points scored per game",
-          "value": "22.6"
+          "value": "21.4"
         },
         {
           "label": "Points allowed per game",
-          "value": "21.8"
+          "value": "20.1"
         },
         {
           "label": "Record grade",
-          "value": "61.1"
+          "value": "60.0"
         },
         {
           "label": "Win quality grade",
-          "value": "39.9"
+          "value": "49.1"
         },
         {
           "label": "Offense grade",
-          "value": "46.3"
+          "value": "37.9"
         },
         {
           "label": "Defense grade",
-          "value": "59.2"
+          "value": "70.4"
         },
         {
           "label": "Recent form grade",
-          "value": "64.7"
+          "value": "38.7"
         }
       ],
       "recent": [
-        "L WSH 21–24",
-        "W PHI 19–11",
-        "W HOU 27–21"
+        "L PHI 16–19",
+        "L CIN 18–38",
+        "W CLE 27–6"
       ],
       "next": {
-        "opponent": "vs. Jacksonville Jaguars",
-        "label": "Very tough matchup",
-        "reason": "At home, against the #1 team. NYG has a 22.8-point index deficit; scoring averages and opponent defense favor the opponent over NYG."
-      }
-    },
-    {
-      "id": "27",
-      "name": "Tampa Bay Buccaneers",
-      "abbreviation": "TB",
-      "rank": 15,
-      "score": 50.250987714079194,
-      "record": "3–6",
-      "movement": 1,
-      "story": "Last time out, they lost to Chicago Bears 24–27. Keeping opponents off the scoreboard is their strongest part of the index. At 3–6, they’re outscoring opponents by 2.7 points a game, while allowing 19.8.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "50.3"
-        },
-        {
-          "label": "Record",
-          "value": "3–6"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "202 / 178"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "22.4"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "19.8"
-        },
-        {
-          "label": "Record grade",
-          "value": "33.3"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "49.7"
-        },
-        {
-          "label": "Offense grade",
-          "value": "45.5"
-        },
-        {
-          "label": "Defense grade",
-          "value": "72.0"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "70.5"
-        }
-      ],
-      "recent": [
-        "L CHI 24–27",
-        "W ATL 16–0",
-        "W CAR 43–13"
-      ],
-      "next": {
-        "opponent": "at Detroit Lions",
-        "label": "Tough matchup",
-        "reason": "On the road, against the #7 team. TB has a 15.6-point index deficit; scoring averages and opponent defense favor the opponent over TB."
+        "opponent": "vs. Denver Broncos",
+        "label": "Close matchup",
+        "reason": "At home, against the #7 team. PIT has a 11.3-point index deficit; scoring averages and opponent defense favor the opponent over PIT."
       }
     },
     {
       "id": "34",
       "name": "Houston Texans",
       "abbreviation": "HOU",
-      "rank": 16,
-      "score": 46.79015777205694,
-      "record": "3–6",
+      "rank": 15,
+      "score": 51.926385409589265,
+      "record": "4–6",
       "movement": 1,
-      "story": "Last time out, they lost to Cleveland Browns 24–27. Scoring is their strongest part of the index. At 3–6, they’re outscoring opponents by 1.6 points a game, while allowing 24.3.",
+      "story": "Last time out, they beat Indianapolis Colts 26–3. Recent form is their strongest part of the index. At 4–6, they’re outscoring opponents by 3.7 points a game, while allowing 22.2.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "46.8"
+          "value": "51.9"
         },
         {
           "label": "Record",
-          "value": "3–6"
+          "value": "4–6"
         },
         {
           "label": "Points scored / allowed",
-          "value": "233 / 219"
+          "value": "259 / 222"
         },
         {
           "label": "Points scored per game",
@@ -971,53 +909,301 @@
         },
         {
           "label": "Points allowed per game",
+          "value": "22.2"
+        },
+        {
+          "label": "Record grade",
+          "value": "40.0"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "44.3"
+        },
+        {
+          "label": "Offense grade",
+          "value": "68.8"
+        },
+        {
+          "label": "Defense grade",
+          "value": "56.6"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "70.9"
+        }
+      ],
+      "recent": [
+        "W IND 26–3",
+        "L CLE 24–27",
+        "W LAC 44–22"
+      ],
+      "next": {
+        "opponent": "vs. Baltimore Ravens",
+        "label": "Favorable matchup",
+        "reason": "At home, against the #24 team. HOU has a 16.8-point index edge; scoring averages and opponent defense favor HOU."
+      }
+    },
+    {
+      "id": "6",
+      "name": "Dallas Cowboys",
+      "abbreviation": "DAL",
+      "rank": 16,
+      "score": 49.042161558324956,
+      "record": "5–6",
+      "movement": 3,
+      "story": "Last time out, they beat Tennessee Titans 51–30. Scoring is their strongest part of the index. At 5–6, they’re outscoring opponents by 2.3 points a game, while allowing 28.4.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "49.0"
+        },
+        {
+          "label": "Record",
+          "value": "5–6"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "337 / 312"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "30.6"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "28.4"
+        },
+        {
+          "label": "Record grade",
+          "value": "45.5"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "42.8"
+        },
+        {
+          "label": "Offense grade",
+          "value": "89.5"
+        },
+        {
+          "label": "Defense grade",
+          "value": "18.3"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "65.2"
+        }
+      ],
+      "recent": [
+        "W TEN 51–30",
+        "L SF 40–46",
+        "W IND 27–23"
+      ],
+      "next": {
+        "opponent": "vs. Philadelphia Eagles",
+        "label": "Favorable matchup",
+        "reason": "At home, against the #26 team. DAL has a 15.1-point index edge; scoring averages and opponent defense favor DAL."
+      }
+    },
+    {
+      "id": "28",
+      "name": "Washington Commanders",
+      "abbreviation": "WSH",
+      "rank": 17,
+      "score": 48.08824401101809,
+      "record": "4–5–1",
+      "movement": 4,
+      "story": "Last time out, they beat Cincinnati Bengals 22–20. Recent form is their strongest part of the index. At 4–5–1, they’re being outscored by 2.5 points a game, while allowing 24.3.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "48.1"
+        },
+        {
+          "label": "Record",
+          "value": "4–5–1"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "218 / 243"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "21.8"
+        },
+        {
+          "label": "Points allowed per game",
           "value": "24.3"
         },
         {
           "label": "Record grade",
-          "value": "33.3"
+          "value": "45.0"
         },
         {
           "label": "Win quality grade",
-          "value": "47.7"
+          "value": "58.0"
         },
         {
           "label": "Offense grade",
-          "value": "69.1"
+          "value": "40.6"
         },
         {
           "label": "Defense grade",
-          "value": "41.1"
+          "value": "41.7"
         },
         {
           "label": "Recent form grade",
-          "value": "42.0"
+          "value": "59.3"
         }
       ],
       "recent": [
-        "L CLE 24–27",
-        "W LAC 44–22",
-        "L NYG 21–27"
+        "W CIN 22–20",
+        "W NYG 24–21",
+        "L LAR 13–20"
       ],
       "next": {
-        "opponent": "vs. Indianapolis Colts",
-        "label": "Favorable matchup",
-        "reason": "At home, against the #26 team. HOU has a 13.8-point index edge; scoring averages and opponent defense favor HOU."
+        "opponent": "at Arizona Cardinals",
+        "label": "Winnable matchup",
+        "reason": "On the road, against the #29 team. WSH has a 20.6-point index edge; scoring averages and opponent defense favor WSH."
+      }
+    },
+    {
+      "id": "29",
+      "name": "Carolina Panthers",
+      "abbreviation": "CAR",
+      "rank": 18,
+      "score": 47.92811766918929,
+      "record": "5–5",
+      "movement": 2,
+      "story": "Last time out, they beat Baltimore Ravens 35–33. Scoring is their strongest part of the index. At 5–5, they’re being outscored by 1.5 points a game, while allowing 26.9.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "47.9"
+        },
+        {
+          "label": "Record",
+          "value": "5–5"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "254 / 269"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "25.4"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "26.9"
+        },
+        {
+          "label": "Record grade",
+          "value": "50.0"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "47.4"
+        },
+        {
+          "label": "Offense grade",
+          "value": "65.7"
+        },
+        {
+          "label": "Defense grade",
+          "value": "25.4"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "60.1"
+        }
+      ],
+      "recent": [
+        "W BAL 35–33",
+        "W NO 20–17",
+        "L DEN 21–26"
+      ],
+      "next": {
+        "opponent": "at Tampa Bay Buccaneers",
+        "label": "Tough matchup",
+        "reason": "On the road, against the #19 team. CAR has a 1.0-point index edge; scoring averages and opponent defense favor the opponent over CAR."
+      }
+    },
+    {
+      "id": "27",
+      "name": "Tampa Bay Buccaneers",
+      "abbreviation": "TB",
+      "rank": 19,
+      "score": 46.92857815204026,
+      "record": "3–7",
+      "movement": -4,
+      "story": "Last time out, they lost to Detroit Lions 21–31. Keeping opponents off the scoreboard is their strongest part of the index. At 3–7, they’re outscoring opponents by 1.4 points a game, while allowing 20.9.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "46.9"
+        },
+        {
+          "label": "Record",
+          "value": "3–7"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "223 / 209"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "22.3"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "20.9"
+        },
+        {
+          "label": "Record grade",
+          "value": "30.0"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "51.8"
+        },
+        {
+          "label": "Offense grade",
+          "value": "44.1"
+        },
+        {
+          "label": "Defense grade",
+          "value": "65.4"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "39.9"
+        }
+      ],
+      "recent": [
+        "L DET 21–31",
+        "L CHI 24–27",
+        "W ATL 16–0"
+      ],
+      "next": {
+        "opponent": "vs. Carolina Panthers",
+        "label": "Winnable matchup",
+        "reason": "At home, against the #18 team. TB has a 1.0-point index deficit; scoring averages and opponent defense favor TB."
       }
     },
     {
       "id": "17",
       "name": "New England Patriots",
       "abbreviation": "NE",
-      "rank": 17,
-      "score": 46.583094349563,
+      "rank": 20,
+      "score": 46.5422343351866,
       "record": "5–5",
-      "movement": -2,
+      "movement": -3,
       "story": "Last time out, they lost to Detroit Lions 10–35. Wins against stronger opponents carry real weight here. At 5–5, they’re being outscored by 2.1 points a game, while allowing 24.2.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "46.6"
+          "value": "46.5"
         },
         {
           "label": "Record",
@@ -1041,15 +1227,15 @@
         },
         {
           "label": "Win quality grade",
-          "value": "51.8"
+          "value": "51.7"
         },
         {
           "label": "Offense grade",
-          "value": "43.1"
+          "value": "42.7"
         },
         {
           "label": "Defense grade",
-          "value": "42.0"
+          "value": "42.4"
         },
         {
           "label": "Recent form grade",
@@ -1064,17 +1250,17 @@
       "next": {
         "opponent": "at Los Angeles Chargers",
         "label": "Winnable matchup",
-        "reason": "On the road, against the #30 team. NE has a 22.2-point index edge; scoring averages and opponent defense favor NE."
+        "reason": "On the road, against the #30 team. NE has a 22.0-point index edge; scoring averages and opponent defense favor NE."
       }
     },
     {
       "id": "5",
       "name": "Cleveland Browns",
       "abbreviation": "CLE",
-      "rank": 18,
-      "score": 46.482743685124646,
+      "rank": 21,
+      "score": 46.49311526676582,
       "record": "6–4",
-      "movement": 1,
+      "movement": -3,
       "story": "Last time out, they beat Houston Texans 27–24. The record is doing plenty of the heavy lifting. At 6–4, they’re being outscored by 3.2 points a game, while allowing 22.0.",
       "stats": [
         {
@@ -1107,11 +1293,11 @@
         },
         {
           "label": "Offense grade",
-          "value": "22.8"
+          "value": "22.5"
         },
         {
           "label": "Defense grade",
-          "value": "57.6"
+          "value": "58.0"
         },
         {
           "label": "Recent form grade",
@@ -1126,265 +1312,17 @@
       "next": {
         "opponent": "vs. Las Vegas Raiders",
         "label": "Winnable matchup",
-        "reason": "At home, against the #24 team. CLE has a 8.5-point index edge; scoring averages and opponent defense favor CLE."
-      }
-    },
-    {
-      "id": "6",
-      "name": "Dallas Cowboys",
-      "abbreviation": "DAL",
-      "rank": 19,
-      "score": 45.13321246198202,
-      "record": "4–6",
-      "movement": -1,
-      "story": "Last time out, they lost to San Francisco 49ers 40–46. Scoring is their strongest part of the index. At 4–6, they’re outscoring opponents by 0.4 points a game, while allowing 28.2.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "45.1"
-        },
-        {
-          "label": "Record",
-          "value": "4–6"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "286 / 282"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "28.6"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "28.2"
-        },
-        {
-          "label": "Record grade",
-          "value": "40.0"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "43.0"
-        },
-        {
-          "label": "Offense grade",
-          "value": "82.9"
-        },
-        {
-          "label": "Defense grade",
-          "value": "18.8"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "37.8"
-        }
-      ],
-      "recent": [
-        "L SF 40–46",
-        "W IND 27–23",
-        "L ARI 30–33"
-      ],
-      "next": {
-        "opponent": "vs. Tennessee Titans",
-        "label": "Favorable matchup",
-        "reason": "At home, against the #31 team. DAL has a 20.8-point index edge; scoring averages and opponent defense favor DAL."
-      }
-    },
-    {
-      "id": "29",
-      "name": "Carolina Panthers",
-      "abbreviation": "CAR",
-      "rank": 20,
-      "score": 44.96410397974544,
-      "record": "4–5",
-      "movement": 2,
-      "story": "Last time out, they beat New Orleans Saints 20–17. Scoring is their strongest part of the index. At 4–5, they’re being outscored by 1.9 points a game, while allowing 26.2.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "45.0"
-        },
-        {
-          "label": "Record",
-          "value": "4–5"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "219 / 236"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "24.3"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "26.2"
-        },
-        {
-          "label": "Record grade",
-          "value": "44.4"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "48.4"
-        },
-        {
-          "label": "Offense grade",
-          "value": "58.9"
-        },
-        {
-          "label": "Defense grade",
-          "value": "28.9"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "35.7"
-        }
-      ],
-      "recent": [
-        "W NO 20–17",
-        "L DEN 21–26",
-        "L GB 19–27"
-      ],
-      "next": {
-        "opponent": "vs. Baltimore Ravens",
-        "label": "Winnable matchup",
-        "reason": "At home, against the #25 team. CAR has a 9.7-point index edge; scoring averages and opponent defense favor CAR."
-      }
-    },
-    {
-      "id": "28",
-      "name": "Washington Commanders",
-      "abbreviation": "WSH",
-      "rank": 21,
-      "score": 44.338142912957075,
-      "record": "3–5–1",
-      "movement": 3,
-      "story": "Last time out, they beat New York Giants 24–21. Recent form is their strongest part of the index. At 3–5–1, they’re being outscored by 3.0 points a game, while allowing 24.8.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "44.3"
-        },
-        {
-          "label": "Record",
-          "value": "3–5–1"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "196 / 223"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "21.8"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "24.8"
-        },
-        {
-          "label": "Record grade",
-          "value": "38.9"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "52.1"
-        },
-        {
-          "label": "Offense grade",
-          "value": "40.8"
-        },
-        {
-          "label": "Defense grade",
-          "value": "38.1"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "63.9"
-        }
-      ],
-      "recent": [
-        "W NYG 24–21",
-        "L LAR 13–20",
-        "W PHI 27–10"
-      ],
-      "next": {
-        "opponent": "vs. Cincinnati Bengals",
-        "label": "Very tough matchup",
-        "reason": "At home, against the #4 team. WSH has a 23.9-point index deficit; scoring averages and opponent defense favor the opponent over WSH."
-      }
-    },
-    {
-      "id": "18",
-      "name": "New Orleans Saints",
-      "abbreviation": "NO",
-      "rank": 22,
-      "score": 40.51038599005375,
-      "record": "3–6",
-      "movement": -1,
-      "story": "Last time out, they lost to Carolina Panthers 17–20. Wins against stronger opponents carry real weight here. At 3–6, they’re being outscored by 3.8 points a game, while allowing 26.2.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "40.5"
-        },
-        {
-          "label": "Record",
-          "value": "3–6"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "202 / 236"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "22.4"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "26.2"
-        },
-        {
-          "label": "Record grade",
-          "value": "33.3"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "51.6"
-        },
-        {
-          "label": "Offense grade",
-          "value": "45.5"
-        },
-        {
-          "label": "Defense grade",
-          "value": "28.9"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "36.4"
-        }
-      ],
-      "recent": [
-        "L CAR 17–20",
-        "W CLE 23–22",
-        "L PIT 10–16"
-      ],
-      "next": {
-        "opponent": "at Chicago Bears",
-        "label": "Very tough matchup",
-        "reason": "On the road, against the #5 team. NO has a 26.3-point index deficit; scoring averages and opponent defense favor the opponent over NO."
+        "reason": "At home, against the #25 team. CLE has a 11.5-point index edge; scoring averages and opponent defense favor CLE."
       }
     },
     {
       "id": "1",
       "name": "Atlanta Falcons",
       "abbreviation": "ATL",
-      "rank": 23,
-      "score": 39.155301940973374,
+      "rank": 22,
+      "score": 39.176681848061165,
       "record": "3–7",
-      "movement": -3,
+      "movement": 1,
       "story": "Last time out, they lost to Kansas City Chiefs 13–35. Wins against stronger opponents carry real weight here. At 3–7, they’re being outscored by 5.7 points a game, while allowing 25.8.",
       "stats": [
         {
@@ -1413,15 +1351,15 @@
         },
         {
           "label": "Win quality grade",
-          "value": "64.1"
+          "value": "64.2"
         },
         {
           "label": "Offense grade",
-          "value": "29.9"
+          "value": "29.6"
         },
         {
           "label": "Defense grade",
-          "value": "31.5"
+          "value": "31.8"
         },
         {
           "label": "Recent form grade",
@@ -1436,364 +1374,178 @@
       "next": {
         "opponent": "at Minnesota Vikings",
         "label": "Very tough matchup",
-        "reason": "On the road, against the #9 team. ATL has a 21.7-point index deficit; scoring averages and opponent defense favor the opponent over ATL."
+        "reason": "On the road, against the #11 team. ATL has a 17.1-point index deficit; scoring averages and opponent defense favor the opponent over ATL."
       }
     },
     {
-      "id": "13",
-      "name": "Las Vegas Raiders",
-      "abbreviation": "LV",
-      "rank": 24,
-      "score": 37.99286271738599,
-      "record": "4–6",
+      "id": "18",
+      "name": "New Orleans Saints",
+      "abbreviation": "NO",
+      "rank": 23,
+      "score": 39.07305725714254,
+      "record": "3–7",
       "movement": -1,
-      "story": "Last time out, they lost to Seattle Seahawks 13–21. Scoring is their strongest part of the index. At 4–6, they’re being outscored by 3.8 points a game, while allowing 28.9.",
+      "story": "Last time out, they lost to Chicago Bears 13–21. Wins against stronger opponents carry real weight here. At 3–7, they’re being outscored by 4.2 points a game, while allowing 25.7.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "38.0"
+          "value": "39.1"
         },
         {
           "label": "Record",
-          "value": "4–6"
+          "value": "3–7"
         },
         {
           "label": "Points scored / allowed",
-          "value": "251 / 289"
+          "value": "215 / 257"
         },
         {
           "label": "Points scored per game",
-          "value": "25.1"
+          "value": "21.5"
         },
         {
           "label": "Points allowed per game",
-          "value": "28.9"
+          "value": "25.7"
         },
         {
           "label": "Record grade",
-          "value": "40.0"
+          "value": "30.0"
         },
         {
           "label": "Win quality grade",
-          "value": "34.5"
+          "value": "52.0"
         },
         {
           "label": "Offense grade",
-          "value": "64.1"
+          "value": "38.6"
         },
         {
           "label": "Defense grade",
-          "value": "15.9"
+          "value": "32.4"
         },
         {
           "label": "Recent form grade",
-          "value": "32.8"
+          "value": "35.6"
         }
       ],
       "recent": [
-        "L SEA 13–21",
-        "L SF 17–38",
-        "W NYJ 38–33"
+        "L CHI 13–21",
+        "L CAR 17–20",
+        "W CLE 23–22"
       ],
       "next": {
-        "opponent": "at Denver Broncos",
-        "label": "Tough matchup",
-        "reason": "On the road, against the #8 team. LV has a 24.6-point index deficit; scoring averages and opponent defense favor the opponent over LV."
+        "opponent": "at Cincinnati Bengals",
+        "label": "Very tough matchup",
+        "reason": "On the road, against the #8 team. NO has a 25.2-point index deficit; scoring averages and opponent defense favor the opponent over NO."
       }
     },
     {
       "id": "33",
       "name": "Baltimore Ravens",
       "abbreviation": "BAL",
-      "rank": 25,
-      "score": 35.29673318464527,
-      "record": "4–6",
-      "movement": 0,
-      "story": "Last time out, they lost to Los Angeles Chargers 20–23. The record is doing plenty of the heavy lifting. At 4–6, they’re being outscored by 5.0 points a game, while allowing 25.9.",
+      "rank": 24,
+      "score": 35.09234133073191,
+      "record": "4–7",
+      "movement": 1,
+      "story": "Last time out, they lost to Carolina Panthers 33–35. Scoring is their strongest part of the index. At 4–7, they’re being outscored by 4.7 points a game, while allowing 26.7.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "35.3"
+          "value": "35.1"
         },
         {
           "label": "Record",
-          "value": "4–6"
+          "value": "4–7"
         },
         {
           "label": "Points scored / allowed",
-          "value": "209 / 259"
+          "value": "242 / 294"
         },
         {
           "label": "Points scored per game",
-          "value": "20.9"
+          "value": "22.0"
         },
         {
           "label": "Points allowed per game",
-          "value": "25.9"
+          "value": "26.7"
         },
         {
           "label": "Record grade",
-          "value": "40.0"
+          "value": "36.4"
         },
         {
           "label": "Win quality grade",
-          "value": "39.4"
+          "value": "39.2"
         },
         {
           "label": "Offense grade",
-          "value": "34.9"
+          "value": "42.0"
         },
         {
           "label": "Defense grade",
-          "value": "30.9"
+          "value": "26.3"
         },
         {
           "label": "Recent form grade",
-          "value": "6.1"
+          "value": "11.5"
         }
       ],
       "recent": [
+        "L CAR 33–35",
         "L LAC 20–23",
-        "L JAX 10–33",
-        "L BUF 10–36"
-      ],
-      "next": {
-        "opponent": "at Carolina Panthers",
-        "label": "Tough matchup",
-        "reason": "On the road, against the #20 team. BAL has a 9.7-point index deficit; scoring averages and opponent defense favor the opponent over BAL."
-      }
-    },
-    {
-      "id": "11",
-      "name": "Indianapolis Colts",
-      "abbreviation": "IND",
-      "rank": 26,
-      "score": 33.04008205716578,
-      "record": "3–7",
-      "movement": 2,
-      "story": "Last time out, they beat Miami Dolphins 24–22. Wins against stronger opponents carry real weight here. At 3–7, they’re being outscored by 6.3 points a game, while allowing 27.1.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "33.0"
-        },
-        {
-          "label": "Record",
-          "value": "3–7"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "208 / 271"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "20.8"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "27.1"
-        },
-        {
-          "label": "Record grade",
-          "value": "30.0"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "40.8"
-        },
-        {
-          "label": "Offense grade",
-          "value": "34.3"
-        },
-        {
-          "label": "Defense grade",
-          "value": "24.1"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "32.5"
-        }
-      ],
-      "recent": [
-        "W MIA 24–22",
-        "L DAL 23–27",
-        "L JAX 7–42"
+        "L JAX 10–33"
       ],
       "next": {
         "opponent": "at Houston Texans",
         "label": "Very tough matchup",
-        "reason": "On the road, against the #16 team. IND has a 13.8-point index deficit; scoring averages and opponent defense favor the opponent over IND."
+        "reason": "On the road, against the #15 team. BAL has a 16.8-point index deficit; scoring averages and opponent defense favor the opponent over BAL."
       }
     },
     {
-      "id": "22",
-      "name": "Arizona Cardinals",
-      "abbreviation": "ARI",
-      "rank": 27,
-      "score": 30.438944296223752,
-      "record": "3–7",
-      "movement": 0,
-      "story": "Last time out, they lost to Los Angeles Rams 6–34. Wins against stronger opponents carry real weight here. At 3–7, they’re being outscored by 10.5 points a game, while allowing 28.9.",
+      "id": "13",
+      "name": "Las Vegas Raiders",
+      "abbreviation": "LV",
+      "rank": 25,
+      "score": 35.033915816823004,
+      "record": "4–7",
+      "movement": -1,
+      "story": "Last time out, they lost to Denver Broncos 24–38. Scoring is their strongest part of the index. At 4–7, they’re being outscored by 4.7 points a game, while allowing 29.7.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "30.4"
+          "value": "35.0"
         },
         {
           "label": "Record",
-          "value": "3–7"
+          "value": "4–7"
         },
         {
           "label": "Points scored / allowed",
-          "value": "184 / 289"
+          "value": "275 / 327"
         },
         {
           "label": "Points scored per game",
-          "value": "18.4"
+          "value": "25.0"
         },
         {
           "label": "Points allowed per game",
-          "value": "28.9"
+          "value": "29.7"
         },
         {
           "label": "Record grade",
-          "value": "30.0"
+          "value": "36.4"
         },
         {
           "label": "Win quality grade",
-          "value": "47.0"
+          "value": "34.7"
         },
         {
           "label": "Offense grade",
-          "value": "20.8"
+          "value": "63.1"
         },
         {
           "label": "Defense grade",
-          "value": "15.9"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "29.9"
-        }
-      ],
-      "recent": [
-        "L LAR 6–34",
-        "L SEA 3–17",
-        "W DAL 33–30"
-      ],
-      "next": {
-        "opponent": "at Kansas City Chiefs",
-        "label": "Very tough matchup",
-        "reason": "On the road, against the #6 team. ARI has a 36.4-point index deficit; scoring averages and opponent defense favor the opponent over ARI."
-      }
-    },
-    {
-      "id": "20",
-      "name": "New York Jets",
-      "abbreviation": "NYJ",
-      "rank": 28,
-      "score": 30.009304593663643,
-      "record": "2–8",
-      "movement": -2,
-      "story": "Last time out, they lost to Buffalo Bills 12–31. Wins against stronger opponents carry real weight here. At 2–8, they’re being outscored by 6.0 points a game, while allowing 25.4.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "30.0"
-        },
-        {
-          "label": "Record",
-          "value": "2–8"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "194 / 254"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "19.4"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "25.4"
-        },
-        {
-          "label": "Record grade",
-          "value": "20.0"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "42.5"
-        },
-        {
-          "label": "Offense grade",
-          "value": "25.9"
-        },
-        {
-          "label": "Defense grade",
-          "value": "34.0"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "5.7"
-        }
-      ],
-      "recent": [
-        "L BUF 12–31",
-        "L KC 12–35",
-        "L LV 33–38"
-      ],
-      "next": {
-        "opponent": "at Los Angeles Chargers",
-        "label": "Close matchup",
-        "reason": "On the road, against the #30 team. NYJ has a 5.6-point index edge; scoring averages and opponent defense favor NYJ."
-      }
-    },
-    {
-      "id": "21",
-      "name": "Philadelphia Eagles",
-      "abbreviation": "PHI",
-      "rank": 29,
-      "score": 26.811133317411674,
-      "record": "2–7",
-      "movement": 0,
-      "story": "Last time out, they lost to New York Giants 11–19. Keeping opponents off the scoreboard is their strongest part of the index. At 2–7, they’re being outscored by 8.1 points a game, while allowing 24.6.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "26.8"
-        },
-        {
-          "label": "Record",
-          "value": "2–7"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "148 / 221"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "16.4"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "24.6"
-        },
-        {
-          "label": "Record grade",
-          "value": "22.2"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "34.8"
-        },
-        {
-          "label": "Offense grade",
-          "value": "13.1"
-        },
-        {
-          "label": "Defense grade",
-          "value": "39.6"
+          "value": "13.2"
         },
         {
           "label": "Recent form grade",
@@ -1801,14 +1553,262 @@
         }
       ],
       "recent": [
-        "L NYG 11–19",
-        "L WSH 10–27",
-        "L DAL 21–38"
+        "L DEN 24–38",
+        "L SEA 13–21",
+        "L SF 17–38"
       ],
       "next": {
-        "opponent": "vs. Pittsburgh Steelers",
+        "opponent": "at Cleveland Browns",
         "label": "Tough matchup",
-        "reason": "At home, against the #12 team. PHI has a 30.6-point index deficit; scoring averages and opponent defense favor the opponent over PHI."
+        "reason": "On the road, against the #21 team. LV has a 11.5-point index deficit; scoring averages and opponent defense favor the opponent over LV."
+      }
+    },
+    {
+      "id": "21",
+      "name": "Philadelphia Eagles",
+      "abbreviation": "PHI",
+      "rank": 26,
+      "score": 33.95528091153738,
+      "record": "3–7",
+      "movement": 3,
+      "story": "Last time out, they beat Pittsburgh Steelers 19–16. Keeping opponents off the scoreboard is their strongest part of the index. At 3–7, they’re being outscored by 7.0 points a game, while allowing 23.7.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "34.0"
+        },
+        {
+          "label": "Record",
+          "value": "3–7"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "167 / 237"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "16.7"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "23.7"
+        },
+        {
+          "label": "Record grade",
+          "value": "30.0"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "43.0"
+        },
+        {
+          "label": "Offense grade",
+          "value": "13.8"
+        },
+        {
+          "label": "Defense grade",
+          "value": "45.9"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "32.4"
+        }
+      ],
+      "recent": [
+        "W PIT 19–16",
+        "L NYG 11–19",
+        "L WSH 10–27"
+      ],
+      "next": {
+        "opponent": "at Dallas Cowboys",
+        "label": "Very tough matchup",
+        "reason": "On the road, against the #16 team. PHI has a 15.1-point index deficit; scoring averages and opponent defense favor the opponent over PHI."
+      }
+    },
+    {
+      "id": "20",
+      "name": "New York Jets",
+      "abbreviation": "NYJ",
+      "rank": 27,
+      "score": 32.00710704610362,
+      "record": "3–8",
+      "movement": 1,
+      "story": "Last time out, they beat Los Angeles Chargers 27–24. Wins against stronger opponents carry real weight here. At 3–8, they’re being outscored by 5.2 points a game, while allowing 25.3.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "32.0"
+        },
+        {
+          "label": "Record",
+          "value": "3–8"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "221 / 278"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "20.1"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "25.3"
+        },
+        {
+          "label": "Record grade",
+          "value": "27.3"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "35.9"
+        },
+        {
+          "label": "Offense grade",
+          "value": "29.6"
+        },
+        {
+          "label": "Defense grade",
+          "value": "35.1"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "29.4"
+        }
+      ],
+      "recent": [
+        "W LAC 27–24",
+        "L BUF 12–31",
+        "L KC 12–35"
+      ],
+      "next": {
+        "opponent": "at Miami Dolphins",
+        "label": "Close matchup",
+        "reason": "On the road, against the #31 team. NYJ has a 8.7-point index edge; scoring averages and opponent defense favor NYJ."
+      }
+    },
+    {
+      "id": "11",
+      "name": "Indianapolis Colts",
+      "abbreviation": "IND",
+      "rank": 28,
+      "score": 31.356410621251033,
+      "record": "3–8",
+      "movement": -2,
+      "story": "Last time out, they lost to Houston Texans 3–26. Wins against stronger opponents carry real weight here. At 3–8, they’re being outscored by 7.8 points a game, while allowing 27.0.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "31.4"
+        },
+        {
+          "label": "Record",
+          "value": "3–8"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "211 / 297"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "19.2"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "27.0"
+        },
+        {
+          "label": "Record grade",
+          "value": "27.3"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "43.4"
+        },
+        {
+          "label": "Offense grade",
+          "value": "24.5"
+        },
+        {
+          "label": "Defense grade",
+          "value": "24.8"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "32.9"
+        }
+      ],
+      "recent": [
+        "L HOU 3–26",
+        "W MIA 24–22",
+        "L DAL 23–27"
+      ],
+      "next": {
+        "opponent": "vs. New York Giants",
+        "label": "Tough matchup",
+        "reason": "At home, against the #12 team. IND has a 24.0-point index deficit; scoring averages and opponent defense favor the opponent over IND."
+      }
+    },
+    {
+      "id": "22",
+      "name": "Arizona Cardinals",
+      "abbreviation": "ARI",
+      "rank": 29,
+      "score": 27.47547198568746,
+      "record": "3–8",
+      "movement": -2,
+      "story": "Last time out, they lost to Kansas City Chiefs 7–34. Wins against stronger opponents carry real weight here. At 3–8, they’re being outscored by 12.0 points a game, while allowing 29.4.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "27.5"
+        },
+        {
+          "label": "Record",
+          "value": "3–8"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "191 / 323"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "17.4"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "29.4"
+        },
+        {
+          "label": "Record grade",
+          "value": "27.3"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "48.1"
+        },
+        {
+          "label": "Offense grade",
+          "value": "16.2"
+        },
+        {
+          "label": "Defense grade",
+          "value": "14.4"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "2.1"
+        }
+      ],
+      "recent": [
+        "L KC 7–34",
+        "L LAR 6–34",
+        "L SEA 3–17"
+      ],
+      "next": {
+        "opponent": "vs. Washington Commanders",
+        "label": "Tough matchup",
+        "reason": "At home, against the #17 team. ARI has a 20.6-point index deficit; scoring averages and opponent defense favor the opponent over ARI."
       }
     },
     {
@@ -1816,26 +1816,26 @@
       "name": "Los Angeles Chargers",
       "abbreviation": "LAC",
       "rank": 30,
-      "score": 24.400964915342055,
-      "record": "1–8",
-      "movement": 2,
-      "story": "Last time out, they beat Baltimore Ravens 23–20. Wins against stronger opponents carry real weight here. At 1–8, they’re being outscored by 10.6 points a game, while allowing 26.6.",
+      "score": 24.519363852783524,
+      "record": "1–9",
+      "movement": 0,
+      "story": "Last time out, they lost to New York Jets 24–27. Wins against stronger opponents carry real weight here. At 1–9, they’re being outscored by 9.8 points a game, while allowing 26.6.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "24.4"
+          "value": "24.5"
         },
         {
           "label": "Record",
-          "value": "1–8"
+          "value": "1–9"
         },
         {
           "label": "Points scored / allowed",
-          "value": "144 / 239"
+          "value": "168 / 266"
         },
         {
           "label": "Points scored per game",
-          "value": "16.0"
+          "value": "16.8"
         },
         {
           "label": "Points allowed per game",
@@ -1843,15 +1843,15 @@
         },
         {
           "label": "Record grade",
-          "value": "11.1"
+          "value": "10.0"
         },
         {
           "label": "Win quality grade",
-          "value": "41.3"
+          "value": "40.3"
         },
         {
           "label": "Offense grade",
-          "value": "11.7"
+          "value": "14.1"
         },
         {
           "label": "Defense grade",
@@ -1859,142 +1859,142 @@
         },
         {
           "label": "Recent form grade",
-          "value": "30.0"
+          "value": "33.9"
         }
       ],
       "recent": [
+        "L NYJ 24–27",
         "W BAL 23–20",
-        "L HOU 22–44",
-        "L LAR 9–24"
+        "L HOU 22–44"
       ],
       "next": {
-        "opponent": "vs. New York Jets",
-        "label": "Close matchup",
-        "reason": "At home, against the #28 team. LAC has a 5.6-point index deficit; scoring averages and opponent defense favor the opponent over LAC."
-      }
-    },
-    {
-      "id": "10",
-      "name": "Tennessee Titans",
-      "abbreviation": "TEN",
-      "rank": 31,
-      "score": 24.30092184344601,
-      "record": "1–8",
-      "movement": -1,
-      "story": "Last time out, they lost to Jacksonville Jaguars 23–40. Wins against stronger opponents carry real weight here. At 1–8, they’re being outscored by 8.0 points a game, while allowing 26.6.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "24.3"
-        },
-        {
-          "label": "Record",
-          "value": "1–8"
-        },
-        {
-          "label": "Points scored / allowed",
-          "value": "167 / 239"
-        },
-        {
-          "label": "Points scored per game",
-          "value": "18.6"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "26.6"
-        },
-        {
-          "label": "Record grade",
-          "value": "11.1"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "37.7"
-        },
-        {
-          "label": "Offense grade",
-          "value": "21.6"
-        },
-        {
-          "label": "Defense grade",
-          "value": "27.0"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "9.9"
-        }
-      ],
-      "recent": [
-        "L JAX 23–40",
-        "L CIN 36–43",
-        "L CLE 24–27"
-      ],
-      "next": {
-        "opponent": "at Dallas Cowboys",
-        "label": "Very tough matchup",
-        "reason": "On the road, against the #19 team. TEN has a 20.8-point index deficit; scoring averages and opponent defense favor the opponent over TEN."
+        "opponent": "vs. New England Patriots",
+        "label": "Tough matchup",
+        "reason": "At home, against the #20 team. LAC has a 22.0-point index deficit; scoring averages and opponent defense favor the opponent over LAC."
       }
     },
     {
       "id": "15",
       "name": "Miami Dolphins",
       "abbreviation": "MIA",
-      "rank": 32,
-      "score": 23.120228167240374,
-      "record": "1–8",
-      "movement": -1,
-      "story": "Last time out, they lost to Indianapolis Colts 22–24. Keeping opponents off the scoreboard is their strongest part of the index. At 1–8, they’re being outscored by 8.4 points a game, while allowing 24.9.",
+      "rank": 31,
+      "score": 23.28261120569744,
+      "record": "1–9",
+      "movement": 1,
+      "story": "Last time out, they lost to Buffalo Bills 9–26. Keeping opponents off the scoreboard is their strongest part of the index. At 1–9, they’re being outscored by 9.3 points a game, while allowing 25.0.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "23.1"
+          "value": "23.3"
         },
         {
           "label": "Record",
-          "value": "1–8"
+          "value": "1–9"
         },
         {
           "label": "Points scored / allowed",
-          "value": "148 / 224"
+          "value": "157 / 250"
         },
         {
           "label": "Points scored per game",
-          "value": "16.4"
+          "value": "15.7"
         },
         {
           "label": "Points allowed per game",
-          "value": "24.9"
+          "value": "25.0"
         },
         {
           "label": "Record grade",
-          "value": "11.1"
+          "value": "10.0"
         },
         {
           "label": "Win quality grade",
-          "value": "32.1"
+          "value": "36.0"
         },
         {
           "label": "Offense grade",
-          "value": "13.1"
+          "value": "10.7"
         },
         {
           "label": "Defense grade",
-          "value": "37.3"
+          "value": "36.9"
         },
         {
           "label": "Recent form grade",
-          "value": "12.7"
+          "value": "9.4"
         }
       ],
       "recent": [
+        "L BUF 9–26",
         "L IND 22–24",
-        "L DET 9–19",
-        "L NE 19–24"
+        "L DET 9–19"
       ],
       "next": {
-        "opponent": "at Buffalo Bills",
+        "opponent": "vs. New York Jets",
+        "label": "Close matchup",
+        "reason": "At home, against the #27 team. MIA has a 8.7-point index deficit; scoring averages and opponent defense favor the opponent over MIA."
+      }
+    },
+    {
+      "id": "10",
+      "name": "Tennessee Titans",
+      "abbreviation": "TEN",
+      "rank": 32,
+      "score": 21.818079044058866,
+      "record": "1–9",
+      "movement": -1,
+      "story": "Last time out, they lost to Dallas Cowboys 30–51. Wins against stronger opponents carry real weight here. At 1–9, they’re being outscored by 9.3 points a game, while allowing 29.0.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "21.8"
+        },
+        {
+          "label": "Record",
+          "value": "1–9"
+        },
+        {
+          "label": "Points scored / allowed",
+          "value": "197 / 290"
+        },
+        {
+          "label": "Points scored per game",
+          "value": "19.7"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "29.0"
+        },
+        {
+          "label": "Record grade",
+          "value": "10.0"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "34.8"
+        },
+        {
+          "label": "Offense grade",
+          "value": "27.3"
+        },
+        {
+          "label": "Defense grade",
+          "value": "15.7"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "5.3"
+        }
+      ],
+      "recent": [
+        "L DAL 30–51",
+        "L JAX 23–40",
+        "L CIN 36–43"
+      ],
+      "next": {
+        "opponent": "at Jacksonville Jaguars",
         "label": "Very tough matchup",
-        "reason": "On the road, against the #2 team. MIA has a 49.6-point index deficit; scoring averages and opponent defense favor the opponent over MIA."
+        "reason": "On the road, against the #4 team. TEN has a 47.7-point index deficit; scoring averages and opponent defense favor the opponent over TEN."
       }
     }
   ]
