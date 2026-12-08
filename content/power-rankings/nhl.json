@@ -4,12 +4,12 @@
   "season": 20262027,
   "seasonComplete": false,
   "ready": true,
-  "slot": "2026-12-01",
-  "publishedAt": "2026-12-01T14:13:31.556Z",
-  "asOf": "2026-12-01T14:13:29.292Z",
-  "completedGames": 435,
+  "slot": "2026-12-08",
+  "publishedAt": "2026-12-08T20:23:37.835Z",
+  "asOf": "2026-12-08T20:23:35.413Z",
+  "completedGames": 485,
   "headline": "At No. 1: Carolina Hurricanes",
-  "introduction": "The No. 1 spot belongs to Carolina Hurricanes on this week’s board. Here’s how all 32 teams stack up, based on 435 completed regular-season games. Read the quick take for each team, then open the numbers if you want to dig deeper.",
+  "introduction": "The No. 1 spot belongs to Carolina Hurricanes on this week’s board. Here’s how all 32 teams stack up, based on 485 completed regular-season games. Read the quick take for each team, then open the numbers if you want to dig deeper.",
   "methodology": "Jay’s NHL Index: standings points percentage 25%, win quality 30%, offense 20%, defense 20%, last five games 5%. Win quality combines opponent points percentage (80%) and goal margin (20%). Every team needs five regular-season games before rankings are published.",
   "teams": [
     {
@@ -17,59 +17,59 @@
       "name": "Carolina Hurricanes",
       "abbreviation": "CAR",
       "rank": 1,
-      "score": 77.06234960525003,
-      "record": "21–3–3",
+      "score": 74.45930843107234,
+      "record": "22–4–3",
       "movement": 0,
-      "story": "Carolina Hurricanes take No. 1 with a 21–3–3 record and 45 standings points. They’re scoring 4.11 goals per game and allowing 2.15. That positive scoring balance helps their case.",
+      "story": "Carolina Hurricanes take No. 1 with a 22–4–3 record and 47 standings points. They’re scoring 4.03 goals per game and allowing 2.21. That positive scoring balance helps their case.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "77.1"
+          "value": "74.5"
         },
         {
           "label": "Record (W–L–OTL)",
-          "value": "21–3–3"
+          "value": "22–4–3"
         },
         {
           "label": "Standings points",
-          "value": "45"
+          "value": "47"
         },
         {
           "label": "Goals scored / allowed",
-          "value": "111 / 58"
+          "value": "117 / 64"
         },
         {
           "label": "Goals scored per game",
-          "value": "4.11"
+          "value": "4.03"
         },
         {
           "label": "Goals allowed per game",
-          "value": "2.15"
+          "value": "2.21"
         },
         {
           "label": "Record grade",
-          "value": "83.3"
+          "value": "81.0"
         },
         {
           "label": "Win quality grade",
-          "value": "60.4"
+          "value": "59.1"
         },
         {
           "label": "Offense grade",
-          "value": "81.9"
+          "value": "79.9"
         },
         {
           "label": "Defense grade",
-          "value": "83.6"
+          "value": "82.4"
         },
         {
           "label": "Recent form grade",
-          "value": "100.0"
+          "value": "80.0"
         }
       ],
       "recent": [
         "W",
-        "W",
+        "L",
         "W",
         "W",
         "W"
@@ -80,1562 +80,50 @@
       "name": "Colorado Avalanche",
       "abbreviation": "COL",
       "rank": 2,
-      "score": 68.03523508614592,
-      "record": "16–7–3",
-      "movement": 2,
-      "story": "Colorado Avalanche take No. 2 with a 16–7–3 record and 35 standings points. They’re scoring 4.08 goals per game and allowing 2.85. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "68.0"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "16–7–3"
-        },
-        {
-          "label": "Standings points",
-          "value": "35"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "106 / 74"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "4.08"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "2.85"
-        },
-        {
-          "label": "Record grade",
-          "value": "67.3"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "61.6"
-        },
-        {
-          "label": "Offense grade",
-          "value": "81.1"
-        },
-        {
-          "label": "Defense grade",
-          "value": "62.5"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "80.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "id": "30",
-      "name": "Minnesota Wild",
-      "abbreviation": "MIN",
-      "rank": 3,
-      "score": 67.00989745057797,
-      "record": "18–5–6",
-      "movement": -1,
-      "story": "Minnesota Wild take No. 3 with a 18–5–6 record and 42 standings points. They’re scoring 3.55 goals per game and allowing 2.38. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "67.0"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "18–5–6"
-        },
-        {
-          "label": "Standings points",
-          "value": "42"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "103 / 69"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.55"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "2.38"
-        },
-        {
-          "label": "Record grade",
-          "value": "72.4"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "61.1"
-        },
-        {
-          "label": "Offense grade",
-          "value": "65.0"
-        },
-        {
-          "label": "Defense grade",
-          "value": "77.9"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "40.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "OTL",
-        "L",
-        "W",
-        "OTL"
-      ]
-    },
-    {
-      "id": "1",
-      "name": "New Jersey Devils",
-      "abbreviation": "NJD",
-      "rank": 4,
-      "score": 64.91617021464901,
-      "record": "19–8–0",
-      "movement": 5,
-      "story": "New Jersey Devils take No. 4 with a 19–8–0 record and 38 standings points. They’re scoring 3.74 goals per game and allowing 3.00. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "64.9"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "19–8–0"
-        },
-        {
-          "label": "Standings points",
-          "value": "38"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "101 / 81"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.74"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.00"
-        },
-        {
-          "label": "Record grade",
-          "value": "70.4"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "59.0"
-        },
-        {
-          "label": "Offense grade",
-          "value": "71.5"
-        },
-        {
-          "label": "Defense grade",
-          "value": "56.6"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "80.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "id": "6",
-      "name": "Boston Bruins",
-      "abbreviation": "BOS",
-      "rank": 5,
-      "score": 61.93999454470486,
-      "record": "16–9–1",
-      "movement": 1,
-      "story": "Boston Bruins take No. 5 with a 16–9–1 record and 33 standings points. They’re scoring 3.46 goals per game and allowing 2.73. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "61.9"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "16–9–1"
-        },
-        {
-          "label": "Standings points",
-          "value": "33"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "90 / 71"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.46"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "2.73"
-        },
-        {
-          "label": "Record grade",
-          "value": "63.5"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "58.0"
-        },
-        {
-          "label": "Offense grade",
-          "value": "61.6"
-        },
-        {
-          "label": "Defense grade",
-          "value": "66.7"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "60.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "id": "22",
-      "name": "Edmonton Oilers",
-      "abbreviation": "EDM",
-      "rank": 6,
-      "score": 61.93735796070875,
-      "record": "18–7–4",
-      "movement": -3,
-      "story": "Edmonton Oilers take No. 6 with a 18–7–4 record and 40 standings points. They’re scoring 3.76 goals per game and allowing 3.03. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "61.9"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "18–7–4"
-        },
-        {
-          "label": "Standings points",
-          "value": "40"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "109 / 88"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.76"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.03"
-        },
-        {
-          "label": "Record grade",
-          "value": "69.0"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "59.1"
-        },
-        {
-          "label": "Offense grade",
-          "value": "72.1"
-        },
-        {
-          "label": "Defense grade",
-          "value": "55.2"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "30.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "L",
-        "L",
-        "OTL",
-        "L"
-      ]
-    },
-    {
-      "id": "9",
-      "name": "Ottawa Senators",
-      "abbreviation": "OTT",
-      "rank": 7,
-      "score": 61.698087869866015,
-      "record": "18–8–3",
+      "score": 71.05817183969059,
+      "record": "20–7–3",
       "movement": 0,
-      "story": "Ottawa Senators take No. 7 with a 18–8–3 record and 39 standings points. They’re scoring 3.28 goals per game and allowing 2.86. That positive scoring balance helps their case.",
+      "story": "Colorado Avalanche take No. 2 with a 20–7–3 record and 43 standings points. They’re scoring 4.07 goals per game and allowing 2.70. That positive scoring balance helps their case.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "61.7"
+          "value": "71.1"
         },
         {
           "label": "Record (W–L–OTL)",
-          "value": "18–8–3"
+          "value": "20–7–3"
         },
         {
           "label": "Standings points",
-          "value": "39"
+          "value": "43"
         },
         {
           "label": "Goals scored / allowed",
-          "value": "95 / 83"
+          "value": "122 / 81"
         },
         {
           "label": "Goals scored per game",
-          "value": "3.28"
+          "value": "4.07"
         },
         {
           "label": "Goals allowed per game",
-          "value": "2.86"
+          "value": "2.70"
         },
         {
           "label": "Record grade",
-          "value": "67.2"
+          "value": "71.7"
         },
         {
           "label": "Win quality grade",
-          "value": "62.1"
+          "value": "61.3"
         },
         {
           "label": "Offense grade",
-          "value": "54.4"
+          "value": "80.7"
         },
         {
           "label": "Defense grade",
-          "value": "61.9"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "60.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "id": "54",
-      "name": "Vegas Golden Knights",
-      "abbreviation": "VGK",
-      "rank": 8,
-      "score": 61.2087466757101,
-      "record": "16–7–5",
-      "movement": 4,
-      "story": "Vegas Golden Knights take No. 8 with a 16–7–5 record and 37 standings points. They’re scoring 3.46 goals per game and allowing 3.00. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "61.2"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "16–7–5"
-        },
-        {
-          "label": "Standings points",
-          "value": "37"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "97 / 84"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.46"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.00"
-        },
-        {
-          "label": "Record grade",
-          "value": "66.1"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "58.4"
-        },
-        {
-          "label": "Offense grade",
-          "value": "61.7"
-        },
-        {
-          "label": "Defense grade",
-          "value": "56.6"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "70.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "OTL"
-      ]
-    },
-    {
-      "id": "14",
-      "name": "Tampa Bay Lightning",
-      "abbreviation": "TBL",
-      "rank": 9,
-      "score": 60.23060897170494,
-      "record": "16–8–2",
-      "movement": -4,
-      "story": "Tampa Bay Lightning take No. 9 with a 16–8–2 record and 34 standings points. They’re scoring 3.42 goals per game and allowing 3.00. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "60.2"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "16–8–2"
-        },
-        {
-          "label": "Standings points",
-          "value": "34"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "89 / 78"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.42"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.00"
-        },
-        {
-          "label": "Record grade",
-          "value": "65.4"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "61.8"
-        },
-        {
-          "label": "Offense grade",
-          "value": "60.2"
-        },
-        {
-          "label": "Defense grade",
-          "value": "56.6"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "40.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "L",
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "id": "25",
-      "name": "Dallas Stars",
-      "abbreviation": "DAL",
-      "rank": 10,
-      "score": 59.87653560078654,
-      "record": "16–8–2",
-      "movement": -2,
-      "story": "Dallas Stars take No. 10 with a 16–8–2 record and 34 standings points. They’re scoring 2.92 goals per game and allowing 2.62. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "59.9"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "16–8–2"
-        },
-        {
-          "label": "Standings points",
-          "value": "34"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "76 / 68"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "2.92"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "2.62"
-        },
-        {
-          "label": "Record grade",
-          "value": "65.4"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "61.0"
-        },
-        {
-          "label": "Offense grade",
-          "value": "40.4"
-        },
-        {
-          "label": "Defense grade",
-          "value": "70.7"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "60.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "id": "18",
-      "name": "Nashville Predators",
-      "abbreviation": "NSH",
-      "rank": 11,
-      "score": 59.779401741103925,
-      "record": "14–7–6",
-      "movement": -1,
-      "story": "Nashville Predators take No. 11 with a 14–7–6 record and 34 standings points. They’re scoring 3.11 goals per game and allowing 3.00. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "59.8"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "14–7–6"
-        },
-        {
-          "label": "Standings points",
-          "value": "34"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "84 / 81"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.11"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.00"
-        },
-        {
-          "label": "Record grade",
-          "value": "63.0"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "65.5"
-        },
-        {
-          "label": "Offense grade",
-          "value": "47.8"
-        },
-        {
-          "label": "Defense grade",
-          "value": "56.6"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "70.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "W",
-        "OTL",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "id": "13",
-      "name": "Florida Panthers",
-      "abbreviation": "FLA",
-      "rank": 12,
-      "score": 58.02033448872727,
-      "record": "15–9–3",
-      "movement": 4,
-      "story": "Florida Panthers take No. 12 with a 15–9–3 record and 33 standings points. They’re scoring 3.15 goals per game and allowing 2.89. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "58.0"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "15–9–3"
-        },
-        {
-          "label": "Standings points",
-          "value": "33"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "85 / 78"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.15"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "2.89"
-        },
-        {
-          "label": "Record grade",
-          "value": "61.1"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "59.0"
-        },
-        {
-          "label": "Offense grade",
-          "value": "49.3"
-        },
-        {
-          "label": "Defense grade",
-          "value": "60.9"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "60.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "W",
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "id": "19",
-      "name": "St. Louis Blues",
-      "abbreviation": "STL",
-      "rank": 13,
-      "score": 57.872207245314364,
-      "record": "14–10–3",
-      "movement": -2,
-      "story": "St. Louis Blues take No. 13 with a 14–10–3 record and 31 standings points. They’re scoring 3.33 goals per game and allowing 3.22. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "57.9"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "14–10–3"
-        },
-        {
-          "label": "Standings points",
-          "value": "31"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "90 / 87"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.33"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.22"
-        },
-        {
-          "label": "Record grade",
-          "value": "57.4"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "63.8"
-        },
-        {
-          "label": "Offense grade",
-          "value": "56.7"
-        },
-        {
-          "label": "Defense grade",
-          "value": "47.7"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "70.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "W",
-        "OTL",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "id": "2",
-      "name": "New York Islanders",
-      "abbreviation": "NYI",
-      "rank": 14,
-      "score": 56.99724891142271,
-      "record": "13–8–5",
-      "movement": 1,
-      "story": "New York Islanders take No. 14 with a 13–8–5 record and 31 standings points. They’re scoring 3.04 goals per game and allowing 2.81. That positive scoring balance helps their case.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "57.0"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "13–8–5"
-        },
-        {
-          "label": "Standings points",
-          "value": "31"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "79 / 73"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.04"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "2.81"
-        },
-        {
-          "label": "Record grade",
-          "value": "59.6"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "57.7"
-        },
-        {
-          "label": "Offense grade",
-          "value": "44.9"
-        },
-        {
-          "label": "Defense grade",
-          "value": "63.9"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "60.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "id": "52",
-      "name": "Winnipeg Jets",
-      "abbreviation": "WPG",
-      "rank": 15,
-      "score": 54.95525976019946,
-      "record": "14–11–4",
-      "movement": 2,
-      "story": "Winnipeg Jets take No. 15 with a 14–11–4 record and 32 standings points. They’re scoring 3.07 goals per game and allowing 3.17. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "55.0"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "14–11–4"
-        },
-        {
-          "label": "Standings points",
-          "value": "32"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "89 / 92"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.07"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.17"
-        },
-        {
-          "label": "Record grade",
-          "value": "55.2"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "63.3"
-        },
-        {
-          "label": "Offense grade",
-          "value": "46.1"
-        },
-        {
-          "label": "Defense grade",
-          "value": "49.7"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "60.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "id": "68",
-      "name": "Utah Mammoth",
-      "abbreviation": "UTA",
-      "rank": 16,
-      "score": 54.78886066672416,
-      "record": "15–11–3",
-      "movement": 2,
-      "story": "Utah Mammoth take No. 16 with a 15–11–3 record and 33 standings points. They’re scoring 3.34 goals per game and allowing 3.45. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "54.8"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "15–11–3"
-        },
-        {
-          "label": "Standings points",
-          "value": "33"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "97 / 100"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.34"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.45"
-        },
-        {
-          "label": "Record grade",
-          "value": "56.9"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "61.2"
-        },
-        {
-          "label": "Offense grade",
-          "value": "57.1"
-        },
-        {
-          "label": "Defense grade",
-          "value": "38.9"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "60.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "id": "15",
-      "name": "Washington Capitals",
-      "abbreviation": "WSH",
-      "rank": 17,
-      "score": 52.34254437177429,
-      "record": "12–12–0",
-      "movement": 6,
-      "story": "Washington Capitals take No. 17 with a 12–12–0 record and 24 standings points. They’re scoring 3.54 goals per game and allowing 3.75. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "52.3"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "12–12–0"
-        },
-        {
-          "label": "Standings points",
-          "value": "24"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "85 / 90"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.54"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.75"
-        },
-        {
-          "label": "Record grade",
-          "value": "50.0"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "64.3"
-        },
-        {
-          "label": "Offense grade",
-          "value": "64.6"
-        },
-        {
-          "label": "Defense grade",
-          "value": "28.2"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "40.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": "8",
-      "name": "Montréal Canadiens",
-      "abbreviation": "MTL",
-      "rank": 18,
-      "score": 52.062636310662775,
-      "record": "14–9–5",
-      "movement": -5,
-      "story": "Montréal Canadiens take No. 18 with a 14–9–5 record and 33 standings points. They’re scoring 2.86 goals per game and allowing 3.07. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "52.1"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "14–9–5"
-        },
-        {
-          "label": "Standings points",
-          "value": "33"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "80 / 86"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "2.86"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.07"
-        },
-        {
-          "label": "Record grade",
-          "value": "58.9"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "61.7"
-        },
-        {
-          "label": "Offense grade",
-          "value": "37.9"
-        },
-        {
-          "label": "Defense grade",
-          "value": "53.8"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "10.0"
-        }
-      ],
-      "recent": [
-        "OTL",
-        "L",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": "55",
-      "name": "Seattle Kraken",
-      "abbreviation": "SEA",
-      "rank": 19,
-      "score": 51.23650032363258,
-      "record": "12–10–2",
-      "movement": 0,
-      "story": "Seattle Kraken take No. 19 with a 12–10–2 record and 26 standings points. They’re scoring 3.21 goals per game and allowing 3.38. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "51.2"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "12–10–2"
-        },
-        {
-          "label": "Standings points",
-          "value": "26"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "77 / 81"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.21"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.38"
-        },
-        {
-          "label": "Record grade",
-          "value": "54.2"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "55.0"
-        },
-        {
-          "label": "Offense grade",
-          "value": "51.7"
-        },
-        {
-          "label": "Defense grade",
-          "value": "41.7"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "50.0"
-        }
-      ],
-      "recent": [
-        "OTL",
-        "W",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "id": "3",
-      "name": "New York Rangers",
-      "abbreviation": "NYR",
-      "rank": 20,
-      "score": 51.05327746959726,
-      "record": "14–12–1",
-      "movement": -6,
-      "story": "New York Rangers take No. 20 with a 14–12–1 record and 29 standings points. They’re scoring 2.67 goals per game and allowing 2.78. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "51.1"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "14–12–1"
-        },
-        {
-          "label": "Standings points",
-          "value": "29"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "72 / 75"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "2.67"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "2.78"
-        },
-        {
-          "label": "Record grade",
-          "value": "53.7"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "58.0"
-        },
-        {
-          "label": "Offense grade",
-          "value": "31.0"
-        },
-        {
-          "label": "Defense grade",
-          "value": "65.0"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "20.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": "26",
-      "name": "Los Angeles Kings",
-      "abbreviation": "LAK",
-      "rank": 21,
-      "score": 51.04164107773131,
-      "record": "10–12–2",
-      "movement": 1,
-      "story": "Los Angeles Kings take No. 21 with a 10–12–2 record and 22 standings points. They’re scoring 2.92 goals per game and allowing 3.25. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "51.0"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "10–12–2"
-        },
-        {
-          "label": "Standings points",
-          "value": "22"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "70 / 78"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "2.92"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.25"
-        },
-        {
-          "label": "Record grade",
-          "value": "45.8"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "60.7"
-        },
-        {
-          "label": "Offense grade",
-          "value": "40.2"
-        },
-        {
-          "label": "Defense grade",
-          "value": "46.6"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "80.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "id": "10",
-      "name": "Toronto Maple Leafs",
-      "abbreviation": "TOR",
-      "rank": 22,
-      "score": 50.930617009522216,
-      "record": "11–14–4",
-      "movement": 3,
-      "story": "Toronto Maple Leafs take No. 22 with a 11–14–4 record and 26 standings points. They’re scoring 3.10 goals per game and allowing 3.38. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "50.9"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "11–14–4"
-        },
-        {
-          "label": "Standings points",
-          "value": "26"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "90 / 98"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.10"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.38"
-        },
-        {
-          "label": "Record grade",
-          "value": "44.8"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "61.4"
-        },
-        {
-          "label": "Offense grade",
-          "value": "47.5"
-        },
-        {
-          "label": "Defense grade",
-          "value": "41.5"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "70.0"
-        }
-      ],
-      "recent": [
-        "W",
-        "OTL",
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "id": "7",
-      "name": "Buffalo Sabres",
-      "abbreviation": "BUF",
-      "rank": 23,
-      "score": 50.72467149332605,
-      "record": "11–11–4",
-      "movement": -3,
-      "story": "Buffalo Sabres take No. 23 with a 11–11–4 record and 26 standings points. They’re scoring 3.12 goals per game and allowing 3.46. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "50.7"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "11–11–4"
-        },
-        {
-          "label": "Standings points",
-          "value": "26"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "81 / 90"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.12"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.46"
-        },
-        {
-          "label": "Record grade",
-          "value": "50.0"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "59.8"
-        },
-        {
-          "label": "Offense grade",
-          "value": "48.0"
-        },
-        {
-          "label": "Defense grade",
-          "value": "38.4"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "60.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "W",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "id": "24",
-      "name": "Anaheim Ducks",
-      "abbreviation": "ANA",
-      "rank": 24,
-      "score": 49.14783241644083,
-      "record": "12–15–1",
-      "movement": -3,
-      "story": "Anaheim Ducks take No. 24 with a 12–15–1 record and 25 standings points. They’re scoring 3.68 goals per game and allowing 3.75. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "49.1"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "12–15–1"
-        },
-        {
-          "label": "Standings points",
-          "value": "25"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "103 / 105"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "3.68"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.75"
-        },
-        {
-          "label": "Record grade",
-          "value": "44.6"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "58.2"
-        },
-        {
-          "label": "Offense grade",
-          "value": "69.4"
-        },
-        {
-          "label": "Defense grade",
-          "value": "28.2"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "20.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": "17",
-      "name": "Detroit Red Wings",
-      "abbreviation": "DET",
-      "rank": 25,
-      "score": 48.68320967984768,
-      "record": "10–13–3",
-      "movement": 2,
-      "story": "Detroit Red Wings take No. 25 with a 10–13–3 record and 23 standings points. They’re scoring 2.65 goals per game and allowing 2.88. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "48.7"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "10–13–3"
-        },
-        {
-          "label": "Standings points",
-          "value": "23"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "69 / 75"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "2.65"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "2.88"
-        },
-        {
-          "label": "Record grade",
-          "value": "44.2"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "57.6"
-        },
-        {
-          "label": "Offense grade",
-          "value": "30.6"
-        },
-        {
-          "label": "Defense grade",
-          "value": "61.1"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "40.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "W",
-        "W",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": "16",
-      "name": "Chicago Blackhawks",
-      "abbreviation": "CHI",
-      "rank": 26,
-      "score": 46.453784859052334,
-      "record": "12–14–2",
-      "movement": 5,
-      "story": "Chicago Blackhawks take No. 26 with a 12–14–2 record and 26 standings points. They’re scoring 2.68 goals per game and allowing 3.64. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "46.5"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "12–14–2"
-        },
-        {
-          "label": "Standings points",
-          "value": "26"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "75 / 102"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "2.68"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.64"
-        },
-        {
-          "label": "Record grade",
-          "value": "46.4"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "57.3"
-        },
-        {
-          "label": "Offense grade",
-          "value": "31.5"
-        },
-        {
-          "label": "Defense grade",
-          "value": "31.8"
+          "value": "68.1"
         },
         {
           "label": "Recent form grade",
@@ -1651,42 +139,609 @@
       ]
     },
     {
-      "id": "29",
-      "name": "Columbus Blue Jackets",
-      "abbreviation": "CBJ",
-      "rank": 27,
-      "score": 45.90517603003235,
-      "record": "10–14–1",
+      "id": "1",
+      "name": "New Jersey Devils",
+      "abbreviation": "NJD",
+      "rank": 3,
+      "score": 69.92772907915378,
+      "record": "23–8–0",
       "movement": 1,
-      "story": "Columbus Blue Jackets take No. 27 with a 10–14–1 record and 21 standings points. They’re scoring 2.52 goals per game and allowing 3.16. Closing that scoring gap is the clearest place to improve.",
+      "story": "New Jersey Devils take No. 3 with a 23–8–0 record and 46 standings points. They’re scoring 4.10 goals per game and allowing 2.90. That positive scoring balance helps their case.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "45.9"
+          "value": "69.9"
         },
         {
           "label": "Record (W–L–OTL)",
-          "value": "10–14–1"
+          "value": "23–8–0"
         },
         {
           "label": "Standings points",
-          "value": "21"
+          "value": "46"
         },
         {
           "label": "Goals scored / allowed",
-          "value": "63 / 79"
+          "value": "127 / 90"
         },
         {
           "label": "Goals scored per game",
-          "value": "2.52"
+          "value": "4.10"
         },
         {
           "label": "Goals allowed per game",
-          "value": "3.16"
+          "value": "2.90"
         },
         {
           "label": "Record grade",
-          "value": "42.0"
+          "value": "74.2"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "59.9"
+        },
+        {
+          "label": "Offense grade",
+          "value": "81.4"
+        },
+        {
+          "label": "Defense grade",
+          "value": "60.6"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "100.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "id": "30",
+      "name": "Minnesota Wild",
+      "abbreviation": "MIN",
+      "rank": 4,
+      "score": 68.92117162776145,
+      "record": "21–5–6",
+      "movement": -1,
+      "story": "Minnesota Wild take No. 4 with a 21–5–6 record and 48 standings points. They’re scoring 3.59 goals per game and allowing 2.41. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "68.9"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "21–5–6"
+        },
+        {
+          "label": "Standings points",
+          "value": "48"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "115 / 77"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.59"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.41"
+        },
+        {
+          "label": "Record grade",
+          "value": "75.0"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "59.9"
+        },
+        {
+          "label": "Offense grade",
+          "value": "66.2"
+        },
+        {
+          "label": "Defense grade",
+          "value": "77.3"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "70.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "OTL"
+      ]
+    },
+    {
+      "id": "22",
+      "name": "Edmonton Oilers",
+      "abbreviation": "EDM",
+      "rank": 5,
+      "score": 65.64745581011135,
+      "record": "21–7–4",
+      "movement": 1,
+      "story": "Edmonton Oilers take No. 5 with a 21–7–4 record and 46 standings points. They’re scoring 3.75 goals per game and allowing 2.94. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "65.6"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "21–7–4"
+        },
+        {
+          "label": "Standings points",
+          "value": "46"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "120 / 94"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.75"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.94"
+        },
+        {
+          "label": "Record grade",
+          "value": "71.9"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "58.3"
+        },
+        {
+          "label": "Offense grade",
+          "value": "71.6"
+        },
+        {
+          "label": "Defense grade",
+          "value": "59.3"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "80.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "id": "54",
+      "name": "Vegas Golden Knights",
+      "abbreviation": "VGK",
+      "rank": 6,
+      "score": 62.44466953415488,
+      "record": "18–7–6",
+      "movement": 2,
+      "story": "Vegas Golden Knights take No. 6 with a 18–7–6 record and 42 standings points. They’re scoring 3.52 goals per game and allowing 2.94. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "62.4"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "18–7–6"
+        },
+        {
+          "label": "Standings points",
+          "value": "42"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "109 / 91"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.52"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.94"
+        },
+        {
+          "label": "Record grade",
+          "value": "67.7"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "58.2"
+        },
+        {
+          "label": "Offense grade",
+          "value": "63.4"
+        },
+        {
+          "label": "Defense grade",
+          "value": "59.4"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "70.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "W",
+        "OTL",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Ottawa Senators",
+      "abbreviation": "OTT",
+      "rank": 7,
+      "score": 61.65089938683979,
+      "record": "20–9–3",
+      "movement": 0,
+      "story": "Ottawa Senators take No. 7 with a 20–9–3 record and 43 standings points. They’re scoring 3.19 goals per game and allowing 2.78. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "61.7"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "20–9–3"
+        },
+        {
+          "label": "Standings points",
+          "value": "43"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "102 / 89"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.19"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.78"
+        },
+        {
+          "label": "Record grade",
+          "value": "67.2"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "62.3"
+        },
+        {
+          "label": "Offense grade",
+          "value": "50.6"
+        },
+        {
+          "label": "Defense grade",
+          "value": "65.2"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "60.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "id": "25",
+      "name": "Dallas Stars",
+      "abbreviation": "DAL",
+      "rank": 8,
+      "score": 60.46070713851621,
+      "record": "18–9–2",
+      "movement": 2,
+      "story": "Dallas Stars take No. 8 with a 18–9–2 record and 38 standings points. They’re scoring 3.03 goals per game and allowing 2.62. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "60.5"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "18–9–2"
+        },
+        {
+          "label": "Standings points",
+          "value": "38"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "88 / 76"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.03"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.62"
+        },
+        {
+          "label": "Record grade",
+          "value": "65.5"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "60.1"
+        },
+        {
+          "label": "Offense grade",
+          "value": "44.5"
+        },
+        {
+          "label": "Defense grade",
+          "value": "70.8"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "60.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Boston Bruins",
+      "abbreviation": "BOS",
+      "rank": 9,
+      "score": 60.08482752387481,
+      "record": "17–10–1",
+      "movement": -4,
+      "story": "Boston Bruins take No. 9 with a 17–10–1 record and 35 standings points. They’re scoring 3.54 goals per game and allowing 2.86. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "60.1"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "17–10–1"
+        },
+        {
+          "label": "Standings points",
+          "value": "35"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "99 / 80"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.54"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.86"
+        },
+        {
+          "label": "Record grade",
+          "value": "62.5"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "57.2"
+        },
+        {
+          "label": "Offense grade",
+          "value": "64.1"
+        },
+        {
+          "label": "Defense grade",
+          "value": "62.4"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "40.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "id": "18",
+      "name": "Nashville Predators",
+      "abbreviation": "NSH",
+      "rank": 10,
+      "score": 59.34712199594279,
+      "record": "15–8–7",
+      "movement": 1,
+      "story": "Nashville Predators take No. 10 with a 15–8–7 record and 37 standings points. They’re scoring 3.17 goals per game and allowing 2.93. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "59.3"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "15–8–7"
+        },
+        {
+          "label": "Standings points",
+          "value": "37"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "95 / 88"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.17"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.93"
+        },
+        {
+          "label": "Record grade",
+          "value": "61.7"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "65.3"
+        },
+        {
+          "label": "Offense grade",
+          "value": "49.7"
+        },
+        {
+          "label": "Defense grade",
+          "value": "59.5"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "50.0"
+        }
+      ],
+      "recent": [
+        "OTL",
+        "L",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Tampa Bay Lightning",
+      "abbreviation": "TBL",
+      "rank": 11,
+      "score": 58.949635215011426,
+      "record": "17–9–3",
+      "movement": -2,
+      "story": "Tampa Bay Lightning take No. 11 with a 17–9–3 record and 37 standings points. They’re scoring 3.21 goals per game and allowing 2.97. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "58.9"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "17–9–3"
+        },
+        {
+          "label": "Standings points",
+          "value": "37"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "93 / 86"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.21"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.97"
+        },
+        {
+          "label": "Record grade",
+          "value": "63.8"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "62.0"
+        },
+        {
+          "label": "Offense grade",
+          "value": "51.3"
+        },
+        {
+          "label": "Defense grade",
+          "value": "58.2"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "50.0"
+        }
+      ],
+      "recent": [
+        "OTL",
+        "L",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Florida Panthers",
+      "abbreviation": "FLA",
+      "rank": 12,
+      "score": 58.36712821675741,
+      "record": "17–10–3",
+      "movement": 0,
+      "story": "Florida Panthers take No. 12 with a 17–10–3 record and 37 standings points. They’re scoring 3.17 goals per game and allowing 2.87. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "58.4"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "17–10–3"
+        },
+        {
+          "label": "Standings points",
+          "value": "37"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "95 / 86"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.17"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.87"
+        },
+        {
+          "label": "Record grade",
+          "value": "61.7"
         },
         {
           "label": "Win quality grade",
@@ -1694,11 +749,704 @@
         },
         {
           "label": "Offense grade",
-          "value": "26.3"
+          "value": "49.7"
         },
         {
           "label": "Defense grade",
-          "value": "50.2"
+          "value": "62.0"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "60.0"
+        }
+      ],
+      "recent": [
+        "L",
+        "W",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "id": "19",
+      "name": "St. Louis Blues",
+      "abbreviation": "STL",
+      "rank": 13,
+      "score": 58.24507382219102,
+      "record": "16–11–3",
+      "movement": 0,
+      "story": "St. Louis Blues take No. 13 with a 16–11–3 record and 35 standings points. They’re scoring 3.33 goals per game and allowing 3.13. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "58.2"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "16–11–3"
+        },
+        {
+          "label": "Standings points",
+          "value": "35"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "100 / 94"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.33"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.13"
+        },
+        {
+          "label": "Record grade",
+          "value": "58.3"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "63.6"
+        },
+        {
+          "label": "Offense grade",
+          "value": "56.4"
+        },
+        {
+          "label": "Defense grade",
+          "value": "51.6"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "60.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Washington Capitals",
+      "abbreviation": "WSH",
+      "rank": 14,
+      "score": 56.574498323869896,
+      "record": "15–13–0",
+      "movement": 3,
+      "story": "Washington Capitals take No. 14 with a 15–13–0 record and 30 standings points. They’re scoring 3.71 goals per game and allowing 3.54. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "56.6"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "15–13–0"
+        },
+        {
+          "label": "Standings points",
+          "value": "30"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "104 / 99"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.71"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.54"
+        },
+        {
+          "label": "Record grade",
+          "value": "53.6"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "59.8"
+        },
+        {
+          "label": "Offense grade",
+          "value": "70.4"
+        },
+        {
+          "label": "Defense grade",
+          "value": "35.9"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "80.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "New York Islanders",
+      "abbreviation": "NYI",
+      "rank": 15,
+      "score": 54.414722141172184,
+      "record": "14–10–6",
+      "movement": -1,
+      "story": "New York Islanders take No. 15 with a 14–10–6 record and 34 standings points. They’re scoring 2.93 goals per game and allowing 2.87. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "54.4"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "14–10–6"
+        },
+        {
+          "label": "Standings points",
+          "value": "34"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "88 / 86"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "2.93"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.87"
+        },
+        {
+          "label": "Record grade",
+          "value": "56.7"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "57.5"
+        },
+        {
+          "label": "Offense grade",
+          "value": "40.5"
+        },
+        {
+          "label": "Defense grade",
+          "value": "62.0"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "50.0"
+        }
+      ],
+      "recent": [
+        "OTL",
+        "L",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "id": "26",
+      "name": "Los Angeles Kings",
+      "abbreviation": "LAK",
+      "rank": 16,
+      "score": 52.8562778772537,
+      "record": "12–13–2",
+      "movement": 5,
+      "story": "Los Angeles Kings take No. 16 with a 12–13–2 record and 26 standings points. They’re scoring 3.00 goals per game and allowing 3.22. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "52.9"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "12–13–2"
+        },
+        {
+          "label": "Standings points",
+          "value": "26"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "81 / 87"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.00"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.22"
+        },
+        {
+          "label": "Record grade",
+          "value": "48.1"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "62.0"
+        },
+        {
+          "label": "Offense grade",
+          "value": "43.1"
+        },
+        {
+          "label": "Defense grade",
+          "value": "48.0"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "80.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Montréal Canadiens",
+      "abbreviation": "MTL",
+      "rank": 17,
+      "score": 52.63677011626466,
+      "record": "15–11–5",
+      "movement": 1,
+      "story": "Montréal Canadiens take No. 17 with a 15–11–5 record and 35 standings points. They’re scoring 2.77 goals per game and allowing 2.97. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "52.6"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "15–11–5"
+        },
+        {
+          "label": "Standings points",
+          "value": "35"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "86 / 92"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "2.77"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "2.97"
+        },
+        {
+          "label": "Record grade",
+          "value": "56.5"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "61.6"
+        },
+        {
+          "label": "Offense grade",
+          "value": "34.6"
+        },
+        {
+          "label": "Defense grade",
+          "value": "58.1"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "30.0"
+        }
+      ],
+      "recent": [
+        "L",
+        "W",
+        "L",
+        "OTL",
+        "L"
+      ]
+    },
+    {
+      "id": "24",
+      "name": "Anaheim Ducks",
+      "abbreviation": "ANA",
+      "rank": 18,
+      "score": 52.26831843439633,
+      "record": "14–15–2",
+      "movement": 6,
+      "story": "Anaheim Ducks take No. 18 with a 14–15–2 record and 30 standings points. They’re scoring 3.81 goals per game and allowing 3.77. That positive scoring balance helps their case.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "52.3"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "14–15–2"
+        },
+        {
+          "label": "Standings points",
+          "value": "30"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "118 / 117"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.81"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.77"
+        },
+        {
+          "label": "Record grade",
+          "value": "48.4"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "58.2"
+        },
+        {
+          "label": "Offense grade",
+          "value": "73.4"
+        },
+        {
+          "label": "Defense grade",
+          "value": "27.7"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "50.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "W",
+        "OTL",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "id": "68",
+      "name": "Utah Mammoth",
+      "abbreviation": "UTA",
+      "rank": 19,
+      "score": 51.87530440332502,
+      "record": "16–13–3",
+      "movement": -3,
+      "story": "Utah Mammoth take No. 19 with a 16–13–3 record and 35 standings points. They’re scoring 3.28 goals per game and allowing 3.59. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "51.9"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "16–13–3"
+        },
+        {
+          "label": "Standings points",
+          "value": "35"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "105 / 115"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.28"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.59"
+        },
+        {
+          "label": "Record grade",
+          "value": "54.7"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "61.9"
+        },
+        {
+          "label": "Offense grade",
+          "value": "54.3"
+        },
+        {
+          "label": "Defense grade",
+          "value": "33.8"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "40.0"
+        }
+      ],
+      "recent": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "New York Rangers",
+      "abbreviation": "NYR",
+      "rank": 20,
+      "score": 51.803645121816935,
+      "record": "15–13–2",
+      "movement": 0,
+      "story": "New York Rangers take No. 20 with a 15–13–2 record and 32 standings points. They’re scoring 2.90 goals per game and allowing 3.03. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "51.8"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "15–13–2"
+        },
+        {
+          "label": "Standings points",
+          "value": "32"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "87 / 91"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "2.90"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.03"
+        },
+        {
+          "label": "Record grade",
+          "value": "53.3"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "56.7"
+        },
+        {
+          "label": "Offense grade",
+          "value": "39.2"
+        },
+        {
+          "label": "Defense grade",
+          "value": "55.6"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "50.0"
+        }
+      ],
+      "recent": [
+        "L",
+        "OTL",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "id": "29",
+      "name": "Columbus Blue Jackets",
+      "abbreviation": "CBJ",
+      "rank": 21,
+      "score": 51.33215352116689,
+      "record": "13–14–1",
+      "movement": 6,
+      "story": "Columbus Blue Jackets take No. 21 with a 13–14–1 record and 27 standings points. They’re scoring 2.54 goals per game and allowing 3.00. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "51.3"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "13–14–1"
+        },
+        {
+          "label": "Standings points",
+          "value": "27"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "71 / 84"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "2.54"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.00"
+        },
+        {
+          "label": "Record grade",
+          "value": "48.2"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "62.0"
+        },
+        {
+          "label": "Offense grade",
+          "value": "26.5"
+        },
+        {
+          "label": "Defense grade",
+          "value": "56.9"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "80.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Buffalo Sabres",
+      "abbreviation": "BUF",
+      "rank": 22,
+      "score": 51.286451290514066,
+      "record": "13–12–5",
+      "movement": 1,
+      "story": "Buffalo Sabres take No. 22 with a 13–12–5 record and 31 standings points. They’re scoring 3.20 goals per game and allowing 3.40. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "51.3"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "13–12–5"
+        },
+        {
+          "label": "Standings points",
+          "value": "31"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "96 / 102"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.20"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.40"
+        },
+        {
+          "label": "Record grade",
+          "value": "51.7"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "58.2"
+        },
+        {
+          "label": "Offense grade",
+          "value": "51.1"
+        },
+        {
+          "label": "Defense grade",
+          "value": "41.0"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "50.0"
+        }
+      ],
+      "recent": [
+        "L",
+        "W",
+        "W",
+        "OTL",
+        "L"
+      ]
+    },
+    {
+      "id": "55",
+      "name": "Seattle Kraken",
+      "abbreviation": "SEA",
+      "rank": 23,
+      "score": 50.979807426220546,
+      "record": "14–12–2",
+      "movement": -4,
+      "story": "Seattle Kraken take No. 23 with a 14–12–2 record and 30 standings points. They’re scoring 3.29 goals per game and allowing 3.50. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "51.0"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "14–12–2"
+        },
+        {
+          "label": "Standings points",
+          "value": "30"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "92 / 98"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.29"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.50"
+        },
+        {
+          "label": "Record grade",
+          "value": "53.6"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "55.8"
+        },
+        {
+          "label": "Offense grade",
+          "value": "54.5"
+        },
+        {
+          "label": "Defense grade",
+          "value": "37.2"
         },
         {
           "label": "Recent form grade",
@@ -1708,8 +1456,134 @@
       "recent": [
         "W",
         "L",
+        "W",
+        "L",
+        "OTL"
+      ]
+    },
+    {
+      "id": "52",
+      "name": "Winnipeg Jets",
+      "abbreviation": "WPG",
+      "rank": 24,
+      "score": 50.6886863098412,
+      "record": "14–13–5",
+      "movement": -9,
+      "story": "Winnipeg Jets take No. 24 with a 14–13–5 record and 33 standings points. They’re scoring 3.09 goals per game and allowing 3.28. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "50.7"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "14–13–5"
+        },
+        {
+          "label": "Standings points",
+          "value": "33"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "99 / 105"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.09"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.28"
+        },
+        {
+          "label": "Record grade",
+          "value": "51.6"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "62.7"
+        },
+        {
+          "label": "Offense grade",
+          "value": "46.8"
+        },
+        {
+          "label": "Defense grade",
+          "value": "45.7"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "10.0"
+        }
+      ],
+      "recent": [
+        "L",
+        "L",
         "OTL",
         "L",
+        "L"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Toronto Maple Leafs",
+      "abbreviation": "TOR",
+      "rank": 25,
+      "score": 49.70092207915416,
+      "record": "11–15–5",
+      "movement": -3,
+      "story": "Toronto Maple Leafs take No. 25 with a 11–15–5 record and 27 standings points. They’re scoring 3.03 goals per game and allowing 3.35. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "49.7"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "11–15–5"
+        },
+        {
+          "label": "Standings points",
+          "value": "27"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "94 / 104"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "3.03"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.35"
+        },
+        {
+          "label": "Record grade",
+          "value": "43.5"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "61.3"
+        },
+        {
+          "label": "Offense grade",
+          "value": "44.4"
+        },
+        {
+          "label": "Defense grade",
+          "value": "42.8"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "60.0"
+        }
+      ],
+      "recent": [
+        "OTL",
+        "L",
+        "W",
+        "OTL",
         "W"
       ]
     },
@@ -1717,47 +1591,47 @@
       "id": "5",
       "name": "Pittsburgh Penguins",
       "abbreviation": "PIT",
-      "rank": 28,
-      "score": 45.099072658114565,
-      "record": "9–16–2",
-      "movement": 1,
-      "story": "Pittsburgh Penguins take No. 28 with a 9–16–2 record and 20 standings points. They’re scoring 3.04 goals per game and allowing 3.59. Closing that scoring gap is the clearest place to improve.",
+      "rank": 26,
+      "score": 46.76738776981705,
+      "record": "11–17–2",
+      "movement": 2,
+      "story": "Pittsburgh Penguins take No. 26 with a 11–17–2 record and 24 standings points. They’re scoring 3.07 goals per game and allowing 3.60. Closing that scoring gap is the clearest place to improve.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "45.1"
+          "value": "46.8"
         },
         {
           "label": "Record (W–L–OTL)",
-          "value": "9–16–2"
+          "value": "11–17–2"
         },
         {
           "label": "Standings points",
-          "value": "20"
+          "value": "24"
         },
         {
           "label": "Goals scored / allowed",
-          "value": "82 / 97"
+          "value": "92 / 108"
         },
         {
           "label": "Goals scored per game",
-          "value": "3.04"
+          "value": "3.07"
         },
         {
           "label": "Goals allowed per game",
-          "value": "3.59"
+          "value": "3.60"
         },
         {
           "label": "Record grade",
-          "value": "37.0"
+          "value": "40.0"
         },
         {
           "label": "Win quality grade",
-          "value": "60.5"
+          "value": "59.7"
         },
         {
           "label": "Offense grade",
-          "value": "44.9"
+          "value": "45.7"
         },
         {
           "label": "Defense grade",
@@ -1765,34 +1639,97 @@
         },
         {
           "label": "Recent form grade",
-          "value": "40.0"
+          "value": "60.0"
+        }
+      ],
+      "recent": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Detroit Red Wings",
+      "abbreviation": "DET",
+      "rank": 27,
+      "score": 44.357984506761234,
+      "record": "10–16–3",
+      "movement": -2,
+      "story": "Detroit Red Wings take No. 27 with a 10–16–3 record and 23 standings points. They’re scoring 2.52 goals per game and allowing 3.03. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "44.4"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "10–16–3"
+        },
+        {
+          "label": "Standings points",
+          "value": "23"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "73 / 88"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "2.52"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.03"
+        },
+        {
+          "label": "Record grade",
+          "value": "39.7"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "57.2"
+        },
+        {
+          "label": "Offense grade",
+          "value": "25.9"
+        },
+        {
+          "label": "Defense grade",
+          "value": "55.5"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "20.0"
         }
       ],
       "recent": [
         "L",
-        "W",
-        "W",
         "L",
-        "L"
+        "L",
+        "L",
+        "W"
       ]
     },
     {
       "id": "4",
       "name": "Philadelphia Flyers",
       "abbreviation": "PHI",
-      "rank": 29,
-      "score": 44.345513888306634,
-      "record": "10–14–6",
-      "movement": -5,
-      "story": "Philadelphia Flyers take No. 29 with a 10–14–6 record and 26 standings points. They’re scoring 2.60 goals per game and allowing 3.40. Closing that scoring gap is the clearest place to improve.",
+      "rank": 28,
+      "score": 42.75652897673576,
+      "record": "10–16–6",
+      "movement": 1,
+      "story": "Philadelphia Flyers take No. 28 with a 10–16–6 record and 26 standings points. They’re scoring 2.53 goals per game and allowing 3.34. Closing that scoring gap is the clearest place to improve.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "44.3"
+          "value": "42.8"
         },
         {
           "label": "Record (W–L–OTL)",
-          "value": "10–14–6"
+          "value": "10–16–6"
         },
         {
           "label": "Standings points",
@@ -1800,41 +1737,41 @@
         },
         {
           "label": "Goals scored / allowed",
-          "value": "78 / 102"
+          "value": "81 / 107"
         },
         {
           "label": "Goals scored per game",
-          "value": "2.60"
+          "value": "2.53"
         },
         {
           "label": "Goals allowed per game",
-          "value": "3.40"
+          "value": "3.34"
         },
         {
           "label": "Record grade",
-          "value": "43.3"
+          "value": "40.6"
         },
         {
           "label": "Win quality grade",
-          "value": "58.7"
+          "value": "58.9"
         },
         {
           "label": "Offense grade",
-          "value": "28.8"
+          "value": "26.4"
         },
         {
           "label": "Defense grade",
-          "value": "40.7"
+          "value": "43.2"
         },
         {
           "label": "Recent form grade",
-          "value": "40.0"
+          "value": "20.0"
         }
       ],
       "recent": [
         "L",
         "L",
-        "W",
+        "L",
         "L",
         "W"
       ]
@@ -1843,177 +1780,51 @@
       "id": "28",
       "name": "San Jose Sharks",
       "abbreviation": "SJS",
-      "rank": 30,
-      "score": 44.14669081273169,
-      "record": "12–15–2",
-      "movement": -4,
-      "story": "San Jose Sharks take No. 30 with a 12–15–2 record and 26 standings points. They’re scoring 2.69 goals per game and allowing 3.72. Closing that scoring gap is the clearest place to improve.",
+      "rank": 29,
+      "score": 42.126881925191256,
+      "record": "13–17–3",
+      "movement": 1,
+      "story": "San Jose Sharks take No. 29 with a 13–17–3 record and 29 standings points. They’re scoring 2.67 goals per game and allowing 3.88. Closing that scoring gap is the clearest place to improve.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "44.1"
+          "value": "42.1"
         },
         {
           "label": "Record (W–L–OTL)",
-          "value": "12–15–2"
+          "value": "13–17–3"
         },
         {
           "label": "Standings points",
-          "value": "26"
+          "value": "29"
         },
         {
           "label": "Goals scored / allowed",
-          "value": "78 / 108"
+          "value": "88 / 128"
         },
         {
           "label": "Goals scored per game",
-          "value": "2.69"
+          "value": "2.67"
         },
         {
           "label": "Goals allowed per game",
-          "value": "3.72"
+          "value": "3.88"
         },
         {
           "label": "Record grade",
-          "value": "44.8"
+          "value": "43.9"
         },
         {
           "label": "Win quality grade",
-          "value": "62.6"
+          "value": "62.0"
         },
         {
           "label": "Offense grade",
-          "value": "31.8"
+          "value": "30.8"
         },
         {
           "label": "Defense grade",
-          "value": "29.0"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "40.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "id": "20",
-      "name": "Calgary Flames",
-      "abbreviation": "CGY",
-      "rank": 31,
-      "score": 43.25161111371518,
-      "record": "11–15–2",
-      "movement": -1,
-      "story": "Calgary Flames take No. 31 with a 11–15–2 record and 24 standings points. They’re scoring 2.50 goals per game and allowing 3.39. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "43.3"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "11–15–2"
-        },
-        {
-          "label": "Standings points",
-          "value": "24"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "70 / 95"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "2.50"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "3.39"
-        },
-        {
-          "label": "Record grade",
-          "value": "42.9"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "59.0"
-        },
-        {
-          "label": "Offense grade",
-          "value": "25.6"
-        },
-        {
-          "label": "Defense grade",
-          "value": "41.0"
-        },
-        {
-          "label": "Recent form grade",
-          "value": "30.0"
-        }
-      ],
-      "recent": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "OTL"
-      ]
-    },
-    {
-      "id": "23",
-      "name": "Vancouver Canucks",
-      "abbreviation": "VAN",
-      "rank": 32,
-      "score": 36.16510919789882,
-      "record": "6–21–2",
-      "movement": 0,
-      "story": "Vancouver Canucks take No. 32 with a 6–21–2 record and 14 standings points. They’re scoring 2.76 goals per game and allowing 4.41. Closing that scoring gap is the clearest place to improve.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "36.2"
-        },
-        {
-          "label": "Record (W–L–OTL)",
-          "value": "6–21–2"
-        },
-        {
-          "label": "Standings points",
-          "value": "14"
-        },
-        {
-          "label": "Goals scored / allowed",
-          "value": "80 / 128"
-        },
-        {
-          "label": "Goals scored per game",
-          "value": "2.76"
-        },
-        {
-          "label": "Goals allowed per game",
-          "value": "4.41"
-        },
-        {
-          "label": "Record grade",
-          "value": "24.1"
-        },
-        {
-          "label": "Win quality grade",
-          "value": "64.6"
-        },
-        {
-          "label": "Offense grade",
-          "value": "34.3"
-        },
-        {
-          "label": "Defense grade",
-          "value": "11.9"
+          "value": "24.4"
         },
         {
           "label": "Recent form grade",
@@ -2022,10 +1833,199 @@
       ],
       "recent": [
         "OTL",
+        "W",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "id": "20",
+      "name": "Calgary Flames",
+      "abbreviation": "CGY",
+      "rank": 30,
+      "score": 40.836386793474034,
+      "record": "12–17–2",
+      "movement": 1,
+      "story": "Calgary Flames take No. 30 with a 12–17–2 record and 26 standings points. They’re scoring 2.45 goals per game and allowing 3.55. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "40.8"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "12–17–2"
+        },
+        {
+          "label": "Standings points",
+          "value": "26"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "76 / 110"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "2.45"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.55"
+        },
+        {
+          "label": "Record grade",
+          "value": "41.9"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "58.2"
+        },
+        {
+          "label": "Offense grade",
+          "value": "24.0"
+        },
+        {
+          "label": "Defense grade",
+          "value": "35.4"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "20.0"
+        }
+      ],
+      "recent": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Chicago Blackhawks",
+      "abbreviation": "CHI",
+      "rank": 31,
+      "score": 40.56396451380199,
+      "record": "12–17–2",
+      "movement": -5,
+      "story": "Chicago Blackhawks take No. 31 with a 12–17–2 record and 26 standings points. They’re scoring 2.48 goals per game and allowing 3.71. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "40.6"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "12–17–2"
+        },
+        {
+          "label": "Standings points",
+          "value": "26"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "77 / 115"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "2.48"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "3.71"
+        },
+        {
+          "label": "Record grade",
+          "value": "41.9"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "57.1"
+        },
+        {
+          "label": "Offense grade",
+          "value": "24.9"
+        },
+        {
+          "label": "Defense grade",
+          "value": "29.8"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "40.0"
+        }
+      ],
+      "recent": [
         "L",
         "L",
         "L",
+        "W",
         "W"
+      ]
+    },
+    {
+      "id": "23",
+      "name": "Vancouver Canucks",
+      "abbreviation": "VAN",
+      "rank": 32,
+      "score": 34.036309987284845,
+      "record": "6–25–2",
+      "movement": 0,
+      "story": "Vancouver Canucks take No. 32 with a 6–25–2 record and 14 standings points. They’re scoring 2.67 goals per game and allowing 4.42. Closing that scoring gap is the clearest place to improve.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "34.0"
+        },
+        {
+          "label": "Record (W–L–OTL)",
+          "value": "6–25–2"
+        },
+        {
+          "label": "Standings points",
+          "value": "14"
+        },
+        {
+          "label": "Goals scored / allowed",
+          "value": "88 / 146"
+        },
+        {
+          "label": "Goals scored per game",
+          "value": "2.67"
+        },
+        {
+          "label": "Goals allowed per game",
+          "value": "4.42"
+        },
+        {
+          "label": "Record grade",
+          "value": "21.2"
+        },
+        {
+          "label": "Win quality grade",
+          "value": "65.7"
+        },
+        {
+          "label": "Offense grade",
+          "value": "30.8"
+        },
+        {
+          "label": "Defense grade",
+          "value": "11.9"
+        },
+        {
+          "label": "Recent form grade",
+          "value": "10.0"
+        }
+      ],
+      "recent": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "OTL"
       ]
     }
   ]
