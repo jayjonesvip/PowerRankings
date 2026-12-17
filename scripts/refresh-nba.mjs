@@ -1,5 +1,5 @@
 import { mkdir, readFile, writeFile, rename } from "node:fs/promises";
-import { parseBasketballStandings, validateBasketballSnapshot } from "../lib/nba-model.ts";
+import { isCompletedNbaStandingsGame, parseBasketballStandings, validateBasketballSnapshot } from "../lib/nba-model.ts";
 import { parseNbaGame, aggregateNbaPlayers } from "../lib/nba-player-stats.ts";
 
 const now=new Date();
@@ -34,10 +34,7 @@ const api="https://site.api.espn.com/apis/site/v2/sports/basketball/nba";
 const schedules=await mapLimit(snapshot.teams,async team=>{
   const data=await request(`${api}/teams/${team.id}/schedule?season=${season}&seasontype=2`);
   if(data.season?.year!==season || data.season?.type!==2 || String(data.team?.id)!==team.id || !Array.isArray(data.events)) throw new Error("Wrong NBA schedule scope");
-  return data.events.filter(event=>{
-    if(event.season?.year!==season || event.seasonType?.type!==2)throw new Error("Non-regular-season NBA schedule event");
-    return event.competitions?.[0]?.status?.type?.completed;
-  });
+  return data.events.filter(event=>isCompletedNbaStandingsGame(event,season));
 });
 const events=new Map();
 for(const event of schedules.flat()) {
@@ -47,7 +44,7 @@ for(const event of schedules.flat()) {
   if(events.has(event.id) && events.get(event.id).signature!==signature)throw new Error("Conflicting NBA schedule results");
   events.set(event.id,{event,signature});
 }
-if(events.size!==snapshot.completedGames)throw new Error("NBA schedules do not match standings game count");
+if(events.size!==snapshot.completedGames)throw new Error(`NBA schedules do not match standings game count: ${events.size} scheduled finals vs ${snapshot.completedGames} in standings`);
 const directory=`public/data/nba/${season}/games`;
 await mkdir(directory,{recursive:true});
 const games=await mapLimit([...events.values()],async ({event})=>{

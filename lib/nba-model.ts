@@ -9,6 +9,16 @@ export type BasketballSnapshot = {
   completedGames:number; rankingsReady:boolean; teams:BasketballTeam[]; playerStats?:NbaPlayerStats;
 };
 const conferences = ["Eastern Conference", "Western Conference"];
+
+export function isCompletedNbaStandingsGame(event:any, season:number):boolean {
+  if (event.season?.year!==season || event.seasonType?.type!==2) throw new Error("Non-regular-season NBA schedule event");
+  const competition=event.competitions?.[0];
+  if (!competition?.status?.type?.completed) return false;
+  // ESPN lists the Cup championship under season type 2, but only earlier rounds count in standings.
+  return competition.type?.slug!=="commissioners-cup" &&
+    !competition.notes?.some((note:{headline?:string})=>note.headline==="NBA Cup Championship");
+}
+
 export function validateBasketballSnapshot(data:BasketballSnapshot):BasketballSnapshot {
   const fail = () => { throw new Error("Invalid NBA regular-season snapshot"); };
   if (!data || data.schemaVersion!==1 || data.seasonType!==2 || !Number.isInteger(data.season) || data.season<2027 ||

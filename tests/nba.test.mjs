@@ -1,6 +1,28 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { parseBasketballStandings, validateBasketballSnapshot, rankBasketballTeams } from "../lib/nba-model.ts";
+import { isCompletedNbaStandingsGame, parseBasketballStandings, validateBasketballSnapshot, rankBasketballTeams } from "../lib/nba-model.ts";
+
+test("NBA schedules count earlier Cup rounds but exclude the championship from standings",()=>{
+  const event={season:{year:2027},seasonType:{type:2},competitions:[{status:{type:{completed:true}},type:{slug:"standard"}}]};
+  const competition=event.competitions[0];
+  const counts=()=>isCompletedNbaStandingsGame(event,2027);
+  assert.equal(counts(),true);
+  for(const headline of ["NBA Cup - Group Play","NBA Cup - Quarterfinals","NBA Cup - Semifinals"]) {
+    competition.notes=[{type:"event",headline}];
+    assert.equal(counts(),true);
+  }
+  competition.notes=[{type:"event",headline:"NBA Cup Championship"}];
+  assert.equal(counts(),false);
+  competition.type.slug="commissioners-cup";
+  competition.notes=[];
+  assert.equal(counts(),false);
+  competition.type.slug="standard";
+  competition.status.type.completed=false;
+  assert.equal(counts(),false);
+  event.seasonType.type=3;
+  assert.throws(counts,/Non-regular-season/);
+});
+
 const makeFeed=(games=6)=>({season:{year:2027},children:["Eastern Conference","Western Conference"].map((name,c)=>({name,standings:{season:2027,seasonType:2,entries:Array.from({length:15},(_,i)=>({team:{id:String(c*15+i+1),displayName:`Team ${c*15+i+1}`,abbreviation:`T${c*15+i+1}`},stats:Object.entries({wins:games/2,losses:games/2,playoffSeed:i+1,winPercent:games?0.5:0,gamesBehind:0,pointsFor:games*110,pointsAgainst:games*110}).map(([name,value])=>({name,value}))}))}}))});
 const parse=feed=>parseBasketballStandings(feed,2027,"2026-11-05T14:00:00Z");
 test("NBA feed yields all teams, conference positions, scoring and five-game readiness",()=>{
