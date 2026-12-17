@@ -1,0 +1,96 @@
+name: Write weekly ranking columns
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Sync sports data and deploy PowerRankings"]
+    types: [completed]
+    branches: [main]
+permissions: {}
+concurrency:
+  group: weekly-column-editor
+  cancel-in-progress: false
+jobs:
+  draft:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    permissions:
+      contents: read
+      copilot-requests: write
+    outputs:
+      publish: ${{ steps.generate.outputs.publish }}
+      revision: ${{ steps.edition.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - id: edition
+        name: Select fresh weekly editions or a manual preview
+        env:
+          BEFORE: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            echo "mode=preview" >> "$GITHUB_OUTPUT"
+          elif [[ "$(git rev-parse HEAD^)" == "$BEFORE" && "$(git log -1 --format=%s)" == "Publish weekly power rankings editions" && "$(git log -1 --format=%an)" == "github-actions[bot]" ]]; then
+            echo "mode=draft" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.edition.outputs.mode
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - if: steps.edition.outputs.mode
+        run: npm install --prefix "$RUNNER_TEMP/cli" @github/copilot@1.0.128 --no-audit --no-fund
+      - if: steps.edition.outputs.mode
+        id: generate
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MODE: ${{ steps.edition.outputs.mode }}
+        run: |
+          export PATH="$RUNNER_TEMP/cli/node_modules/.bin:$PATH"
+          node scripts/write-columns.mjs "$MODE" "$RUNNER_TEMP/columns.json"
+          if [[ "$MODE" == draft ]]; then echo "publish=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.edition.outputs.mode
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-columns
+          path: ${{ runner.temp }}/columns.json
+          retention-days: 7
+  publish:
+    needs: draft
+    if: needs.draft.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        with:
+          name: weekly-columns
+          path: ${{ runner.temp }}/columns
+      - name: Validate prose against the unchanged edition and refresh Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVISION: ${{ needs.draft.outputs.revision }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$REVISION"
+          node scripts/write-columns.mjs apply "$RUNNER_TEMP/columns/columns.json"
+          git add content/power-rankings
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Publish Jay's weekly column openings"
+            git push origin HEAD:main
+            gh workflow run deploy-pages.yml --ref main
+          fi
