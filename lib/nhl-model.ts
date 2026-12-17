@@ -57,7 +57,15 @@ export function buildHockeySnapshot(teams: HockeyTeam[], games: HockeyGame[], se
   const gp = teams.reduce((sum, team) => sum + team.gamesPlayed, 0);
   const average = gp ? teams.reduce((sum, team) => sum + team.goalsFor, 0) / gp : 3;
   const curve = (difference: number) => 50 + 50 * Math.tanh(difference / 1.25);
-  const strengths = new Map(teams.map(t => [t.id, t.gamesPlayed ? t.points / (2 * t.gamesPlayed) * 100 : 50]));
+  function opponentGrade(opponentId: string, teamId: string) {
+    // Use points earned against other clubs, including overtime and shootout losses.
+    const other = logs.get(opponentId)!.filter(g => g.homeId !== teamId && g.awayId !== teamId);
+    const points = other.reduce((sum, g) => {
+      const won = (g.homeId === opponentId) === (g.homeScore! > g.awayScore!);
+      return sum + (won ? 2 : g.decision === "REG" ? 0 : 1);
+    }, 0);
+    return 100 * (points + 2) / (2 * (other.length + 2));
+  }
   const ranked = teams.map(team => {
     const log = logs.get(team.id)!;
     const gf = team.gamesPlayed ? team.goalsFor / team.gamesPlayed : 0;
@@ -71,8 +79,8 @@ export function buildHockeySnapshot(teams: HockeyTeam[], games: HockeyGame[], se
     const victories = log.map(outcome).filter(g => g.won);
     const recent = log.slice(-5);
     const components = {
-      record: strengths.get(team.id)!,
-      quality: victories.length ? victories.reduce((sum, g) => sum + strengths.get(g.opponentId)! * 0.8 + curve(g.margin) * 0.2, 0) / victories.length : 0,
+      record: team.gamesPlayed ? team.points / (2 * team.gamesPlayed) * 100 : 50,
+      quality: victories.length ? victories.reduce((sum, g) => sum + opponentGrade(g.opponentId, team.id) * 0.8 + curve(g.margin) * 0.2, 0) / victories.length : 0,
       offense: team.gamesPlayed ? curve(gf - average) : 50,
       defense: team.gamesPlayed ? curve(average - ga) : 50,
       momentum: recent.length ? recent.reduce((sum, g) => sum + (outcome(g).won ? 100 : g.decision !== "REG" ? 50 : 0), 0) / recent.length : 50,

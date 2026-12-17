@@ -104,33 +104,43 @@ function rankThroughWeek(games: Game[], week: number, previous?: RankedTeam[]): 
   }
 
   const leagueGames = [...logs.values()].flat();
-  const leaguePoints = leagueGames.length ? leagueGames.reduce((sum, game) => sum + game.pointsFor, 0) / leagueGames.length : 21;
-  const teamMetrics = new Map([...seeds.keys()].map((id) => {
-    const teamGames = logs.get(id) ?? [];
-    const wins = teamGames.filter((game) => game.result === 1).length;
-    const ties = teamGames.filter((game) => game.result === 0.5).length;
-    const pointsFor = teamGames.reduce((sum, game) => sum + game.pointsFor, 0);
-    const pointsAgainst = teamGames.reduce((sum, game) => sum + game.pointsAgainst, 0);
-    const record = teamGames.length ? ((wins + ties * 0.5) / teamGames.length) * 100 : 50;
-    const offense = bounded(curve((teamGames.length ? pointsFor / teamGames.length : leaguePoints) - leaguePoints, 7));
-    const defense = bounded(curve(leaguePoints - (teamGames.length ? pointsAgainst / teamGames.length : leaguePoints), 7));
-    // Opponent strength deliberately excludes "quality of win" to avoid a circular score.
-    // It is an independent measure of what that opponent has done on the field.
-    const baseStrength = record * 0.50 + offense * 0.25 + defense * 0.25;
-    return [id, { record, offense, defense, baseStrength }] as const;
-  }));
+  const totalPoints = leagueGames.reduce((sum, game) => sum + game.pointsFor, 0);
+  const leaguePoints = leagueGames.length ? totalPoints / leagueGames.length : 21;
+  function grades(sample: TeamGame[], average: number) {
+    const pointsFor = sample.reduce((sum, game) => sum + game.pointsFor, 0);
+    const pointsAgainst = sample.reduce((sum, game) => sum + game.pointsAgainst, 0);
+    return {
+      pointsFor, pointsAgainst,
+      record: 100 * sample.reduce((sum, game) => sum + game.result, 0) / sample.length,
+      offense: curve(pointsFor / sample.length - average, 7),
+      defense: curve(average - pointsAgainst / sample.length, 7),
+    };
+  }
+
+  function opponentGrade(opponentId: string, teamId: string) {
+    // Remove both sides of every head-to-head from the scoring baseline too.
+    const games = logs.get(opponentId)!;
+    const other = games.filter(g => g.opponentId !== teamId);
+    if (!other.length) return 50;
+    const excluded = games.filter(g => g.opponentId === teamId);
+    const points = excluded.reduce((sum, g) => sum + g.pointsFor + g.pointsAgainst, 0);
+    const average = (totalPoints - points) / (leagueGames.length - 2 * excluded.length);
+    const { record, offense, defense } = grades(other, average);
+    const strength = record * 0.5 + offense * 0.25 + defense * 0.25;
+    // Two neutral games temper small samples early in the season.
+    return (strength * other.length + 2 * 50) / (other.length + 2);
+  }
 
   const provisional = [...seeds.values()].map((seed) => {
     const teamGames = logs.get(seed.id) ?? [];
     const wins = teamGames.filter((game) => game.result === 1).length;
     const losses = teamGames.filter((game) => game.result === 0).length;
     const ties = teamGames.length - wins - losses;
-    const pointsFor = teamGames.reduce((sum, game) => sum + game.pointsFor, 0);
-    const pointsAgainst = teamGames.reduce((sum, game) => sum + game.pointsAgainst, 0);
-    const metrics = teamMetrics.get(seed.id) ?? { record: 50, offense: 50, defense: 50, baseStrength: 50 };
+    const metrics = grades(teamGames, leaguePoints);
+    const { pointsFor, pointsAgainst } = metrics;
     const victories = teamGames.filter((game) => game.result === 1);
     const quality = victories.length ? victories.reduce((sum, game) => {
-      const opponentStrength = teamMetrics.get(game.opponentId)?.baseStrength ?? 50;
+      const opponentStrength = opponentGrade(game.opponentId, seed.id);
       const marginScore = curve(game.margin, 14);
       return sum + opponentStrength * 0.80 + marginScore * 0.20;
     }, 0) / victories.length : 0;
@@ -150,7 +160,7 @@ function rankThroughWeek(games: Game[], week: number, previous?: RankedTeam[]): 
       ...seed, rank: 0, previousRank: 0, movement: 0, score, wins, losses, ties, pointsFor, pointsAgainst, components, summary: "", profile, pointDiff,
       recentGames: teamGames.slice(-3).reverse().map((game) => ({ id: `${game.id}-${seed.id}`, result: game.result === 1 ? "W" as const : game.result === 0 ? "L" as const : "T" as const, opponent: game.opponent, pointsFor: game.pointsFor, pointsAgainst: game.pointsAgainst })),
     };
-  }).sort((a, b) => b.score - a.score || b.wins - a.wins || (b.pointsFor - b.pointsAgainst) - (a.pointsFor - a.pointsAgainst));
+  }).sort((a, b) => b.score - a.score || b.wins - a.wins || b.pointDiff - a.pointDiff || a.abbreviation.localeCompare(b.abbreviation));
 
   const ranked = provisional.map((team, index) => {
     const rank = index + 1;

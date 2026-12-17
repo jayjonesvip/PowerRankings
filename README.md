@@ -2,7 +2,7 @@
 
 A mobile-first sports dashboard with NFL power rankings and an NHL league dashboard and power index.
 
-**Live site:** [nfl-power-rankings.jayjonesvip.chatgpt.site](https://nfl-power-rankings.jayjonesvip.chatgpt.site)
+**Live site:** [leaguesnapshot.com](https://leaguesnapshot.com)
 
 ## What it does
 
@@ -27,7 +27,7 @@ Each team receives a 0–100 score from five weighted signals:
 | Defense | 20% | Points allowed per game compared with the league |
 | Recent form | 5% | Results and margins over the three most recent games |
 
-Win quality is weighted **80% toward opponent strength** and **20% toward scoring margin**. That keeps a dominant win meaningful without allowing blowouts over weak teams to overpower the résumé.
+Win quality is weighted **80% toward opponent strength** and **20% toward scoring margin**. For NFL and NHL wins, opponent strength excludes every meeting between the two teams. Two neutral games at 50% temper small samples. NFL opponent grades combine record (50%), offense (25%) and defense (25%) against a league baseline that also excludes those meetings. NHL opponent grades use points percentage, including overtime and shootout losses.
 
 ## Playoff picture
 
@@ -132,7 +132,7 @@ Published JSON is committed under `content/power-rankings/`, not kept only in an
 
 ### Regular-season player leaders
 
-The static export includes `/sitemap.xml` for the home page, three league dashboards, and published weekly ranking columns, plus a `/robots.txt` sitemap reference. Dashboard modification dates come from stored snapshots; published columns use their frozen publication dates. Unpublished ranking previews use `noindex, follow` and join the sitemap automatically once a real edition is published. All eight public pages have unique titles/descriptions, matching canonical and social URLs, branded social images, and WebPage/breadcrumb structured data; published columns also have BlogPosting schema. `scripts/verify-seo.mjs` runs during export validation on every deployment. `lib/site-url.ts` is the shared canonical URL source. Builds receive `NEXT_PUBLIC_SITE_URL` from GitHub Pages’ configured base URL, so sitemap, robots, canonicals, social images and structured data automatically switch to a connected custom domain on the next deployment.
+The static export includes `/sitemap.xml` for the home page, four league dashboards, and published weekly ranking columns, plus a `/robots.txt` sitemap reference. Dashboard modification dates come from stored snapshots; published columns use their frozen publication dates. Unpublished ranking previews use `noindex, follow` and join the sitemap automatically once a real edition is published. All nine public pages have unique titles/descriptions, matching canonical and social URLs, branded social images, and WebPage/breadcrumb structured data; published columns also have BlogPosting schema. `scripts/verify-seo.mjs` runs during export validation on every deployment. `lib/site-url.ts` is the shared canonical URL source. Builds receive `NEXT_PUBLIC_SITE_URL` from GitHub Pages’ configured base URL, so sitemap, robots, canonicals, social images and structured data automatically switch to a connected custom domain on the next deployment.
 
 NFL has a Leaders tab with top-five receiving, rushing, and passing yards; passing, rushing, and receiving touchdowns; and field goals made. These totals come from the same stored completed-game box scores as MVPs, without MVP workload thresholds. NHL’s Scoring tab shows goals, assists, and points leaders above the team grid; traded club stints are combined by player ID. MLB’s Hitting and Pitching tabs show player leaders above their team grids: home runs, hits, qualified batting average, RBI, qualified ERA, wins, strikeouts, saves, and qualified WHIP. MLB leader lists are persisted in `public/data/mlb/current.json`; existing final-season snapshots receive this addition once, then stay frozen. All leader lists use regular-season statistics only and display at most five players, with alphabetical cutoff ordering for tied values.
 

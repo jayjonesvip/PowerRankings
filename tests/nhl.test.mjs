@@ -21,6 +21,10 @@ function fixture(rounds = 5) {
   return { teams, games };
 }
 const build = ({ teams, games }) => buildHockeySnapshot(teams, games, 20262027, "2026-10-06T00:00:00Z");
+test("NHL repeated head-to-head wins leave the opponent neutral without other games",()=>{
+  const winner=build(fixture()).rankings.find(t=>t.id==="0");
+  assert.ok(Math.abs(winner.components.quality-(40+0.2*(50+50*Math.tanh(1/1.25))))<1e-10);
+});
 test("NHL activation requires every team's fifth regular-season final", () => {
   const pending = build(fixture(4));
   assert.equal(pending.rankingsReady, false);
