@@ -10,6 +10,18 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { Activity, ArrowRight, RefreshCw, Shield, TrendingUp, Trophy } from "lucide-react";
 import { buildSnapshots, fetchSeasonGames, type SeasonSnapshot } from "@/lib/rankings";
 
+function LeagueHeading({ league }: { league: "nfl" | "nhl" | "mlb" | "nba" }) {
+  const name = league.toUpperCase();
+  const path = (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/" + league + "/";
+  return <div className="pulse-heading">
+    <div><p className="eyebrow">Regular season</p><h2>{name} highlights</h2></div>
+    <div className="hub-league-links">
+      <a href={path}>{name} standings and stats <ArrowRight /></a>
+      <a href={path + "power-rankings/"}>{name} power rankings <ArrowRight /></a>
+    </div>
+  </div>;
+}
+
 function GamesDonut({played,total,label}:{played:number|null;total:number;label:string}) {
   const remaining=played===null ? null : Math.max(0,total-played);
   const fraction=played===null||!total ? 0 : Math.min(1,played/total);
@@ -100,14 +112,14 @@ export default function SportsHub({ initial, initialHockey, initialBaseball, ini
         <div className="header-status"><span className="live-dot" /> Hourly snapshot<span className="divider" />{updatedAt ? `Updated ${updatedAt.toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" })} ET` : "Loading"}</div></HeaderNavigation></header>
 
       <section className="hub-hero">
-        <div><p className="eyebrow">Standings, standouts, and the numbers behind every league</p><h1>League Snapshot.<br /><em>Every league. In focus.</em></h1><p className="hub-intro">Explore the <a href="#nfl-board">NFL snapshot</a>, <a href="#nhl-board">NHL snapshot</a>, <a href="#mlb-board">MLB regular season</a>, and <a href="#nba-board">NBA snapshot</a>. See what’s happening around each league—standouts, team performance, and regular-season results from the latest snapshots.</p></div>
+        <div><p className="eyebrow">Standings, standouts, and the numbers behind every league</p><h1>League Snapshot.<br /><em>Every league. In focus.</em></h1><p className="hub-intro">Explore the <a href="#nfl-board">NFL snapshot</a>, <a href="#nhl-board">NHL snapshot</a>, <a href="#mlb-board">MLB regular season</a>, and <a href="#nba-board">NBA snapshot</a>. Compare player leaders, track the playoff picture, and read Jay’s weekly power rankings.</p></div>
         <div className="hub-live-mark"><span>CURRENT SNAPSHOT</span><b>4</b><small>LEAGUES TRACKED</small></div>
       </section>
 
       {error ? <div className="hub-alert"><span>Live NFL data is temporarily unavailable. Open the NFL dashboard to retry.</span><button onClick={() => load()}><RefreshCw />Retry</button></div> : null}
 
       <section className="league-pulse" id="nfl-board">
-        <div className="pulse-heading"><div><p className="eyebrow">Around the NFL</p><h2>{nflComplete ? "Regular-season snapshot" : "Current league snapshot"}</h2></div><a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/nfl/`}>Full snapshot <ArrowRight /></a></div>
+        <LeagueHeading league="nfl" />
         <div className="pulse-grid">
           <article><span><TrendingUp />Biggest mover</span><strong>{pulse.mover ? `${pulse.mover.movement > 0 ? "+" : ""}${pulse.mover.movement}` : "—"}</strong><b>{pulse.mover?.name ?? "Updating"}</b><small>spots since last week</small></article>
           <article><span><Activity />Best offense</span><strong>{pulse.offense?.components.offense.toFixed(1) ?? "—"}</strong><b>{pulse.offense?.name ?? "Updating"}</b><small>offensive grade</small></article>
@@ -117,7 +129,7 @@ export default function SportsHub({ initial, initialHockey, initialBaseball, ini
       </section>
 
       <section className="league-pulse" id="nhl-board">
-        <div className="pulse-heading"><div><p className="eyebrow">Around the NHL</p><h2>Current league snapshot</h2></div><a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/nhl/`}>Full snapshot <ArrowRight /></a></div>
+        <LeagueHeading league="nhl" />
         <div className="pulse-grid">
           <article><span><Activity />Best scoring</span><strong>{nhlScoring ? (nhlScoring.goalsFor/nhlScoring.gamesPlayed).toFixed(2) : "—"}</strong><b>{nhlScoring?.name ?? "No games yet"}</b><small>goals per game</small></article>
           <article><span><Shield />Best defense</span><strong>{nhlDefense ? (nhlDefense.goalsAgainst/nhlDefense.gamesPlayed).toFixed(2) : "—"}</strong><b>{nhlDefense?.name ?? "No games yet"}</b><small>goals allowed per game</small></article>
@@ -126,7 +138,7 @@ export default function SportsHub({ initial, initialHockey, initialBaseball, ini
         </div>
       </section>
       <section className="league-pulse" id="mlb-board">
-        <div className="pulse-heading"><div><p className="eyebrow">Around MLB</p><h2>{baseball.seasonComplete ? "Regular-season snapshot" : "Current league snapshot"}</h2></div><a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/mlb/`}>Full snapshot <ArrowRight /></a></div>
+        <LeagueHeading league="mlb" />
         <div className="pulse-grid">
           <article><span><Activity />Best hitting</span><strong>{mlbHitting[0]?.battingAverage.toFixed(3).replace(/^0/,"") ?? "—"}</strong><b>{mlbHitting.map(t=>t.name).join(" / ") || "No games yet"}</b><small>team batting average</small></article>
           <article><span><Shield />Best pitching</span><strong>{mlbPitching[0]?.era.toFixed(2) ?? "—"}</strong><b>{mlbPitching.map(t=>t.name).join(" / ") || "No games yet"}</b><small>team ERA</small></article>
@@ -135,7 +147,7 @@ export default function SportsHub({ initial, initialHockey, initialBaseball, ini
         </div>
       </section>
       <section className="league-pulse" id="nba-board">
-        <div className="pulse-heading"><div><p className="eyebrow">Around the NBA</p><h2>NBA Snapshot</h2></div><a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/nba/`}>Full snapshot <ArrowRight /></a></div>
+        <LeagueHeading league="nba" />
         <div className="pulse-grid">
           <article><span><Activity />Best scoring</span><strong>{nbaOffense ? (nbaOffense.pointsFor/nbaOffense.gamesPlayed).toFixed(1) : "—"}</strong><b>{nbaOffense?.name ?? "No games yet"}</b><small>points per game</small></article>
           <article><span><Shield />Best defense</span><strong>{nbaDefense ? (nbaDefense.pointsAgainst/nbaDefense.gamesPlayed).toFixed(1) : "—"}</strong><b>{nbaDefense?.name ?? "No games yet"}</b><small>points allowed per game</small></article>

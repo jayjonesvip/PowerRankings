@@ -228,3 +228,8 @@ main[data-sport="nfl"] .league-tabs{grid-template-columns:repeat(3,minmax(0,1fr)
 .nba-outside-seeds li b { white-space: nowrap; }
 .nba-playoff-source { font-size: .8rem; }
 @media (max-width:700px) { .nba-playoff-section .playoff-brackets { grid-template-columns: 1fr; } .nba-playoff-section .playoff-heading { align-items: flex-start; flex-direction: column; } }
+
+.hub-page .pulse-heading { flex-wrap: wrap; gap: 12px; }
+.hub-league-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.hub-league-links a { padding-block: 6px; }
+.hub-league-links a:hover, .hub-league-links a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }

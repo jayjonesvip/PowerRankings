@@ -15,14 +15,21 @@ for(const path of paths) {
  const canonical=[...html.matchAll(/<link\b[^>]*>/g)].map(m=>attrs(m[0])).filter(a=>a.rel==="canonical");
  if(canonical.length!==1||canonical[0].href!==`${siteUrl}${path}`||meta['og:url']!==canonical[0].href) fail("Canonical/social URL mismatch");
  if(meta['og:title']!==title||meta['twitter:title']!==title||!meta['twitter:card']) fail("Social title/card missing or inherited incorrectly");
+ if(meta["og:description"]!==meta.description||meta["twitter:description"]!==meta.description) fail("Social descriptions differ from search metadata");
+ if(!path) {
+  const links=[...html.matchAll(/<a\b[^>]*>/g)].map(m=>new URL(attrs(m[0]).href, siteUrl).href);
+  for(const league of ["nfl","nba","nhl","mlb"]) {
+   if(!title.includes(league.toUpperCase())||!links.includes(`${siteUrl}${league}/power-rankings/`)) fail(`Missing ${league} title or rankings link`);
+  }
+ }
  for(const key of ['og:image','twitter:image']) {
   if(!meta[key]?.startsWith(siteUrl)) fail(`Missing local ${key}`);
   await access(`out/${meta[key].slice(siteUrl.length)}`);
  }
- let ready=true;
+ let ready=true, post;
  if(path.includes('power-rankings')) {
   const league=path.split('/')[0];
-  try{ready=JSON.parse(await readFile(`content/power-rankings/${league}.json`,'utf8')).ready;}catch(error){if(league!=='nba'||error.code!=='ENOENT')throw error;ready=false;}
+  try{post=JSON.parse(await readFile(`content/power-rankings/${league}.json`,'utf8'));ready=post.ready;}catch(error){if(league!=='nba'||error.code!=='ENOENT')throw error;ready=false;}
  }
  if(!(ready ? /\bindex\b/.test(meta.robots??'')&&!/noindex/.test(meta.robots??'') : /noindex/.test(meta.robots??''))) fail("Incorrect indexability");
  const blocks=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
@@ -31,6 +38,10 @@ for(const path of paths) {
  const page=nodes.find(n=>n['@type']==='WebPage');if(page.url!==`${siteUrl}${path}`) fail("Structured page URL mismatch");
  const article=nodes.find(n=>n['@type']==='BlogPosting');
  if(path.includes('power-rankings') && ready) {
+  if(!meta.description.includes(post.teams[0].name)||/\b\d{8}\b/.test(meta.description)||page.description!==meta.description) fail("Incorrect edition description");
+  if(post.week&&!title.includes(`Week ${post.week}`)) fail("Missing publication week");
+  const items=article?.about?.itemListElement;
+  if(items?.length!==post.teams.length||items.some((item,i)=>item.position!==i+1||item.name!==post.teams[i].name||!item.url?.startsWith(page.url+"#team-")||!html.includes(`id="${item.url.split("#")[1]}"`))) fail("Team schema differs from visible rankings");
   if(!article||article.url!==page.url||article.mainEntityOfPage['@id']!==page['@id']||!article.image?.length||!Number.isFinite(Date.parse(article.datePublished))||article.dateModified!==article.datePublished) fail("Incomplete or unfrozen article schema");
  } else if(article) fail("Unpublished page has article schema");
  for(const tag of html.matchAll(/<a\b[^>]*>/g)) {
@@ -40,4 +51,4 @@ for(const path of paths) {
   if(!relative||relative.endsWith('/'))await access(`out/${relative}index.html`);
  }
 }
-console.log('SEO verified on all 8 pages: unique metadata, canonicals, social images, schema, indexability and internal links');
+console.log(`SEO verified on all ${paths.length} pages: unique metadata, canonicals, social images, schema, indexability and internal links`);

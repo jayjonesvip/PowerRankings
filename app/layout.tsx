@@ -7,7 +7,7 @@ import { descriptions, pageMetadata } from "@/lib/seo";
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  ...pageMetadata("", "League Snapshot | NFL, NHL and MLB Standings & Stats", descriptions.home),
+  ...pageMetadata("", "NFL, NBA, NHL & MLB Standings and Power Rankings | League Snapshot", descriptions.home),
   robots: { index: true, follow: true },
   icons: {
     icon: `${base}/league-snapshot-logo.png`,

@@ -4,28 +4,29 @@ import { siteUrl } from "@/lib/site-url";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { readWeeklyPost } from "@/lib/weekly-posts";
-import type { RankingLeague } from "@/lib/weekly-rankings";
+import { weeklySearchText, type RankingLeague } from "@/lib/weekly-rankings";
 const base=process.env.NEXT_PUBLIC_BASE_PATH||"";
 const title=(league:RankingLeague)=>`Jay’s ${league.toUpperCase()} Power Rankings`;
 const date=(value:string)=>new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",month:"long",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(value));
 const url=(league:RankingLeague)=>`${siteUrl}${league}/power-rankings/`;
 export async function rankingPostMetadata(league:RankingLeague):Promise<Metadata> {
   const post=await readWeeklyPost(league);
-  const description=post?.ready ? `${post.season} ${league.toUpperCase()} regular-season power rankings: ${post.headline}. Jay’s weekly team-by-team analysis, with expandable stats and rankings as of publication.` : `${league.toUpperCase()} power rankings launch after every team has five regular-season games. New editions are scheduled Tuesdays at 9 AM Eastern.`;
-  const metadata=pageMetadata(`${league}/power-rankings/`,`${title(league)} | League Snapshot`,description,true);
+  const {title:searchTitle,description}=weeklySearchText(league,post);
+  const metadata=pageMetadata(`${league}/power-rankings/`,searchTitle,description,true);
   return {...metadata,robots:{index:Boolean(post?.ready),follow:true},icons:{icon:`${base}/jays-logo.png`,shortcut:`${base}/jays-logo.png`,apple:`${base}/jays-logo.png`},openGraph:{...metadata.openGraph,type:post?.ready ? "article" : "website",...(post?.publishedAt?{publishedTime:post.publishedAt,modifiedTime:post.publishedAt,authors:["Jay"]}:{})}};
 }
 export async function WeeklyRankingsPost({league}:{league:RankingLeague}) {
   const post=await readWeeklyPost(league),upper=league.toUpperCase();
-  const structured=post?.ready?{"@context":"https://schema.org","@type":"BlogPosting",headline:`${title(league)}: ${post.headline}`,description:post.introduction,datePublished:post.publishedAt,dateModified:post.publishedAt,author:{"@type":"Person",name:"Jay"},publisher:{"@id":`${siteUrl}#organization`},url:url(league),image:[`${siteUrl}jays-logo.png`],inLanguage:"en-US",isPartOf:{"@id":`${siteUrl}#website`},mainEntityOfPage:{"@id":`${url(league)}#webpage`},about:{"@type":"ItemList",numberOfItems:post.teams.length,itemListElement:post.teams.map(t=>({"@type":"ListItem",position:t.rank,name:t.name}))}}:null;
-  return <main className="weekly-post-page"><PageSeo path={`${league}/power-rankings/`} name={title(league)} description={post?.introduction ?? "Weekly NBA power rankings preview."} league={league} />
+  const structured=post?.ready?{"@context":"https://schema.org","@type":"BlogPosting",headline:`${title(league)}: ${post.headline}`,description:post.introduction,datePublished:post.publishedAt,dateModified:post.publishedAt,author:{"@type":"Person",name:"Jay"},publisher:{"@id":`${siteUrl}#organization`},url:url(league),image:[`${siteUrl}jays-logo.png`],inLanguage:"en-US",isPartOf:{"@id":`${siteUrl}#website`},mainEntityOfPage:{"@id":`${url(league)}#webpage`},about:{"@type":"ItemList",numberOfItems:post.teams.length,itemListElement:post.teams.map(t=>({"@type":"ListItem",position:t.rank,name:t.name,url:url(league)+"#team-"+t.abbreviation.toLowerCase()}))}}:null;
+  const search=weeklySearchText(league,post);
+  return <main className="weekly-post-page"><PageSeo path={`${league}/power-rankings/`} name={title(league)} description={search.description} league={league} />
     <header className="site-header"><a className="brand" href={`${base}/`} aria-label="League Snapshot home"><img className="brand-mark" src={`${base}/jays-logo.png`} alt="Jay’s portrait logo" width="52" height="52"/><span><b>{title(league)}</b><small>A LEAGUE SNAPSHOT COLUMN</small></span></a><HeaderNavigation><nav className="league-nav" aria-label="Leagues">{(["nfl","nhl","mlb","nba"] as const).map(s=><a key={s} href={`${base}/${s}/`}>{s.toUpperCase()}</a>)}</nav><span className="header-status">Weekly · Tuesdays at 9 AM ET</span></HeaderNavigation></header>
     {structured&&<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(structured).replace(/</g,"\\u003c")}}/>}
     <article className="weekly-column">
       <a className="weekly-back" href={`${base}/${league}/`}>← {"Back to the "+upper+" snapshot"}</a>
       <header className="weekly-article-heading"><p className="eyebrow">Jay’s weekly column · {post?.seasonComplete?"Final regular-season edition":"Regular season only"}</p><h1>{title(league)}</h1><p className="weekly-deck">{post?.headline??"The season’s story starts here"}</p>
         {post?.ready&&post.publishedAt?<><p className="weekly-byline">By Jay · Published <time dateTime={post.publishedAt}>{date(post.publishedAt)}</time></p><p className="weekly-as-of">Rankings as of <time dateTime={post.asOf}>{date(post.asOf)}</time>{post.week?` · Through Week ${post.week}`:""} · {post.completedGames.toLocaleString("en-US")} completed games</p></>:<p className="weekly-byline">By Jay · First edition pending</p>}
-        <p className="weekly-introduction">{post?.introduction??"NBA rankings will appear after every team has played five regular-season games and the league’s stored data is available. The weekly column will publish Tuesdays at 9 AM Eastern."}</p>
+        <p className="weekly-introduction">{post?.introduction??"Weekly rankings will appear here on Tuesdays at 9 AM Eastern once the season has enough results."}</p>
         <p className="weekly-cadence">{post?.seasonComplete?"This final regular-season edition stays in place until a new qualifying regular season is ready.":"A weekly read: this edition stays fixed while the league snapshot updates hourly. New editions are scheduled for Tuesdays at 9 AM Eastern."}</p>
       </header>
       {post?.ready?<><section className="weekly-takeaways" aria-label="This edition at a glance"><h2>This week at a glance</h2><p><strong>Setting the pace:</strong> {post.teams.slice(0,3).map(t=>`#${t.rank} ${t.name}`).join(" · ")}</p>{post.teams.some(t=>(t.movement??0)>0)&&<p><strong>Biggest climb:</strong> {(()=>{const t=[...post.teams].sort((a,b)=>(b.movement??0)-(a.movement??0))[0];return `${t.name}, up ${t.movement} spots from the previous published edition.`;})()}</p>}</section>
