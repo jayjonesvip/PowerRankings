@@ -4,12 +4,12 @@
   "season": 2027,
   "seasonComplete": false,
   "ready": true,
-  "slot": "2026-12-08",
-  "publishedAt": "2026-12-08T20:23:37.835Z",
-  "asOf": "2026-12-08T20:23:37.191Z",
-  "completedGames": 340,
+  "slot": "2026-12-15",
+  "publishedAt": "2026-12-17T14:17:25.726Z",
+  "asOf": "2026-12-15T14:00:00.000Z",
+  "completedGames": 380,
   "headline": "At No. 1: San Antonio Spurs",
-  "introduction": "The No. 1 spot belongs to San Antonio Spurs on this week’s board. Here’s how all 30 teams stack up, based on 340 completed regular-season games. Read the quick take for each team, then open the numbers if you want to dig deeper.",
+  "introduction": "The No. 1 spot belongs to San Antonio Spurs on this week’s board. Here’s how all 30 teams stack up, based on 380 completed regular-season games. Read the quick take for each team, then open the numbers if you want to dig deeper.",
   "methodology": "Jay’s NBA Index: win percentage 60%, scoring margin per game 40%. Margin uses a bounded curve centered on zero (10-point scale). This standings-only model does not adjust for pace, opponent strength or recent form. Every team needs five regular-season games.",
   "teams": [
     {
@@ -17,70 +17,34 @@
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
       "rank": 1,
-      "score": 83.03798039268415,
-      "record": "19–5",
+      "score": 84.06766950187365,
+      "record": "21–5",
       "movement": 0,
-      "story": "San Antonio Spurs take No. 1 with a 19–5 record. They score 117.8 points per game and allow 107.4, for a +10.4 scoring margin per game.",
+      "story": "San Antonio Spurs take No. 1 with a 21–5 record. They score 117.2 points per game and allow 106.7, for a +10.5 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "83.0"
+          "value": "84.1"
         },
         {
           "label": "Record",
-          "value": "19–5"
+          "value": "21–5"
         },
         {
           "label": "Win percentage",
-          "value": "0.792"
+          "value": "0.808"
         },
         {
           "label": "Points per game",
-          "value": "117.8"
+          "value": "117.2"
         },
         {
           "label": "Points allowed per game",
-          "value": "107.4"
+          "value": "106.7"
         },
         {
           "label": "Scoring margin per game",
-          "value": "+10.4"
-        }
-      ]
-    },
-    {
-      "id": "10",
-      "name": "Houston Rockets",
-      "abbreviation": "HOU",
-      "rank": 2,
-      "score": 81.53180773177343,
-      "record": "18–5",
-      "movement": 0,
-      "story": "Houston Rockets take No. 2 with a 18–5 record. They score 118.4 points per game and allow 109.1, for a +9.3 scoring margin per game.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "81.5"
-        },
-        {
-          "label": "Record",
-          "value": "18–5"
-        },
-        {
-          "label": "Win percentage",
-          "value": "0.783"
-        },
-        {
-          "label": "Points per game",
-          "value": "118.4"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "109.1"
-        },
-        {
-          "label": "Scoring margin per game",
-          "value": "+9.3"
+          "value": "+10.5"
         }
       ]
     },
@@ -88,71 +52,71 @@
       "id": "16",
       "name": "Minnesota Timberwolves",
       "abbreviation": "MIN",
-      "rank": 3,
-      "score": 79.60410264726208,
-      "record": "18–6",
-      "movement": 0,
-      "story": "Minnesota Timberwolves take No. 3 with a 18–6 record. They score 115.6 points per game and allow 106.3, for a +9.3 scoring margin per game.",
+      "rank": 2,
+      "score": 78.51320752693587,
+      "record": "20–7",
+      "movement": 1,
+      "story": "Minnesota Timberwolves take No. 2 with a 20–7 record. They score 116.0 points per game and allow 107.2, for a +8.7 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "79.6"
+          "value": "78.5"
         },
         {
           "label": "Record",
-          "value": "18–6"
+          "value": "20–7"
         },
         {
           "label": "Win percentage",
-          "value": "0.750"
+          "value": "0.741"
         },
         {
           "label": "Points per game",
-          "value": "115.6"
+          "value": "116.0"
         },
         {
           "label": "Points allowed per game",
-          "value": "106.3"
+          "value": "107.2"
         },
         {
           "label": "Scoring margin per game",
-          "value": "+9.3"
+          "value": "+8.7"
         }
       ]
     },
     {
-      "id": "13",
-      "name": "Los Angeles Lakers",
-      "abbreviation": "LAL",
-      "rank": 4,
-      "score": 77.19328711038649,
-      "record": "18–5",
-      "movement": 1,
-      "story": "Los Angeles Lakers take No. 4 with a 18–5 record. They score 117.3 points per game and allow 111.7, for a +5.7 scoring margin per game.",
+      "id": "10",
+      "name": "Houston Rockets",
+      "abbreviation": "HOU",
+      "rank": 3,
+      "score": 77.33917344538771,
+      "record": "19–7",
+      "movement": -1,
+      "story": "Houston Rockets take No. 3 with a 19–7 record. They score 117.8 points per game and allow 109.7, for a +8.2 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "77.2"
+          "value": "77.3"
         },
         {
           "label": "Record",
-          "value": "18–5"
+          "value": "19–7"
         },
         {
           "label": "Win percentage",
-          "value": "0.783"
+          "value": "0.731"
         },
         {
           "label": "Points per game",
-          "value": "117.3"
+          "value": "117.8"
         },
         {
           "label": "Points allowed per game",
-          "value": "111.7"
+          "value": "109.7"
         },
         {
           "label": "Scoring margin per game",
-          "value": "+5.7"
+          "value": "+8.2"
         }
       ]
     },
@@ -160,103 +124,67 @@
       "id": "2",
       "name": "Boston Celtics",
       "abbreviation": "BOS",
+      "rank": 4,
+      "score": 76.33412256394162,
+      "record": "18–8",
+      "movement": 1,
+      "story": "Boston Celtics take No. 4 with a 18–8 record. They score 112.3 points per game and allow 102.8, for a +9.5 scoring margin per game.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "76.3"
+        },
+        {
+          "label": "Record",
+          "value": "18–8"
+        },
+        {
+          "label": "Win percentage",
+          "value": "0.692"
+        },
+        {
+          "label": "Points per game",
+          "value": "112.3"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "102.8"
+        },
+        {
+          "label": "Scoring margin per game",
+          "value": "+9.5"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Los Angeles Lakers",
+      "abbreviation": "LAL",
       "rank": 5,
-      "score": 72.7911501895123,
-      "record": "15–8",
-      "movement": 2,
-      "story": "Boston Celtics take No. 5 with a 15–8 record. They score 111.3 points per game and allow 103.0, for a +8.3 scoring margin per game.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "72.8"
-        },
-        {
-          "label": "Record",
-          "value": "15–8"
-        },
-        {
-          "label": "Win percentage",
-          "value": "0.652"
-        },
-        {
-          "label": "Points per game",
-          "value": "111.3"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "103.0"
-        },
-        {
-          "label": "Scoring margin per game",
-          "value": "+8.3"
-        }
-      ]
-    },
-    {
-      "id": "29",
-      "name": "Memphis Grizzlies",
-      "abbreviation": "MEM",
-      "rank": 6,
-      "score": 72.45110720398915,
-      "record": "16–8",
-      "movement": -2,
-      "story": "Memphis Grizzlies take No. 6 with a 16–8 record. They score 115.8 points per game and allow 108.5, for a +7.3 scoring margin per game.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "72.5"
-        },
-        {
-          "label": "Record",
-          "value": "16–8"
-        },
-        {
-          "label": "Win percentage",
-          "value": "0.667"
-        },
-        {
-          "label": "Points per game",
-          "value": "115.8"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "108.5"
-        },
-        {
-          "label": "Scoring margin per game",
-          "value": "+7.3"
-        }
-      ]
-    },
-    {
-      "id": "22",
-      "name": "Portland Trail Blazers",
-      "abbreviation": "POR",
-      "rank": 7,
-      "score": 69.1082191141309,
-      "record": "15–8",
+      "score": 75.58039504268599,
+      "record": "19–6",
       "movement": -1,
-      "story": "Portland Trail Blazers take No. 7 with a 15–8 record. They score 114.8 points per game and allow 109.3, for a +5.5 scoring margin per game.",
+      "story": "Los Angeles Lakers take No. 5 with a 19–6 record. They score 117.2 points per game and allow 111.7, for a +5.5 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "69.1"
+          "value": "75.6"
         },
         {
           "label": "Record",
-          "value": "15–8"
+          "value": "19–6"
         },
         {
           "label": "Win percentage",
-          "value": "0.652"
+          "value": "0.760"
         },
         {
           "label": "Points per game",
-          "value": "114.8"
+          "value": "117.2"
         },
         {
           "label": "Points allowed per game",
-          "value": "109.3"
+          "value": "111.7"
         },
         {
           "label": "Scoring margin per game",
@@ -265,38 +193,74 @@
       ]
     },
     {
-      "id": "20",
-      "name": "Philadelphia 76ers",
-      "abbreviation": "PHI",
-      "rank": 8,
-      "score": 68.22169219282638,
-      "record": "18–6",
-      "movement": 2,
-      "story": "Philadelphia 76ers take No. 8 with a 18–6 record. They score 112.9 points per game and allow 111.3, for a +1.6 scoring margin per game.",
+      "id": "29",
+      "name": "Memphis Grizzlies",
+      "abbreviation": "MEM",
+      "rank": 6,
+      "score": 72.41133088735599,
+      "record": "18–9",
+      "movement": 0,
+      "story": "Memphis Grizzlies take No. 6 with a 18–9 record. They score 116.3 points per game and allow 109.0, for a +7.3 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "68.2"
+          "value": "72.4"
         },
         {
           "label": "Record",
-          "value": "18–6"
+          "value": "18–9"
         },
         {
           "label": "Win percentage",
-          "value": "0.750"
+          "value": "0.667"
         },
         {
           "label": "Points per game",
-          "value": "112.9"
+          "value": "116.3"
         },
         {
           "label": "Points allowed per game",
-          "value": "111.3"
+          "value": "109.0"
         },
         {
           "label": "Scoring margin per game",
-          "value": "+1.6"
+          "value": "+7.3"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Miami Heat",
+      "abbreviation": "MIA",
+      "rank": 7,
+      "score": 65.73595538278461,
+      "record": "17–8",
+      "movement": 4,
+      "story": "Miami Heat take No. 7 with a 17–8 record. They score 119.0 points per game and allow 116.5, for a +2.5 scoring margin per game.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "65.7"
+        },
+        {
+          "label": "Record",
+          "value": "17–8"
+        },
+        {
+          "label": "Win percentage",
+          "value": "0.680"
+        },
+        {
+          "label": "Points per game",
+          "value": "119.0"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "116.5"
+        },
+        {
+          "label": "Scoring margin per game",
+          "value": "+2.5"
         }
       ]
     },
@@ -304,67 +268,67 @@
       "id": "8",
       "name": "Detroit Pistons",
       "abbreviation": "DET",
-      "rank": 9,
-      "score": 67.42415914520019,
-      "record": "14–8",
-      "movement": -1,
-      "story": "Detroit Pistons take No. 9 with a 14–8 record. They score 111.1 points per game and allow 106.1, for a +5.0 scoring margin per game.",
+      "rank": 8,
+      "score": 64.33909081638951,
+      "record": "15–10",
+      "movement": 1,
+      "story": "Detroit Pistons take No. 8 with a 15–10 record. They score 110.7 points per game and allow 106.3, for a +4.4 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "67.4"
+          "value": "64.3"
         },
         {
           "label": "Record",
-          "value": "14–8"
+          "value": "15–10"
         },
         {
           "label": "Win percentage",
-          "value": "0.636"
+          "value": "0.600"
         },
         {
           "label": "Points per game",
-          "value": "111.1"
+          "value": "110.7"
         },
         {
           "label": "Points allowed per game",
-          "value": "106.1"
+          "value": "106.3"
         },
         {
           "label": "Scoring margin per game",
-          "value": "+5.0"
+          "value": "+4.4"
         }
       ]
     },
     {
-      "id": "1",
-      "name": "Atlanta Hawks",
-      "abbreviation": "ATL",
-      "rank": 10,
-      "score": 64.66635887799994,
-      "record": "14–8",
-      "movement": -1,
-      "story": "Atlanta Hawks take No. 10 with a 14–8 record. They score 115.0 points per game and allow 111.6, for a +3.4 scoring margin per game.",
+      "id": "22",
+      "name": "Portland Trail Blazers",
+      "abbreviation": "POR",
+      "rank": 9,
+      "score": 62.549547896174104,
+      "record": "15–10",
+      "movement": -2,
+      "story": "Portland Trail Blazers take No. 9 with a 15–10 record. They score 114.0 points per game and allow 110.6, for a +3.4 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "64.7"
+          "value": "62.5"
         },
         {
           "label": "Record",
-          "value": "14–8"
+          "value": "15–10"
         },
         {
           "label": "Win percentage",
-          "value": "0.636"
+          "value": "0.600"
         },
         {
           "label": "Points per game",
-          "value": "115.0"
+          "value": "114.0"
         },
         {
           "label": "Points allowed per game",
-          "value": "111.6"
+          "value": "110.6"
         },
         {
           "label": "Scoring margin per game",
@@ -373,38 +337,38 @@
       ]
     },
     {
-      "id": "14",
-      "name": "Miami Heat",
-      "abbreviation": "MIA",
-      "rank": 11,
-      "score": 58.36362917321842,
-      "record": "14–8",
-      "movement": 1,
-      "story": "Miami Heat take No. 11 with a 14–8 record. They score 118.5 points per game and allow 118.4, for a +0.1 scoring margin per game.",
+      "id": "1",
+      "name": "Atlanta Hawks",
+      "abbreviation": "ATL",
+      "rank": 10,
+      "score": 59.87056262901787,
+      "record": "15–10",
+      "movement": 0,
+      "story": "Atlanta Hawks take No. 10 with a 15–10 record. They score 114.1 points per game and allow 112.2, for a +2.0 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "58.4"
+          "value": "59.9"
         },
         {
           "label": "Record",
-          "value": "14–8"
+          "value": "15–10"
         },
         {
           "label": "Win percentage",
-          "value": "0.636"
+          "value": "0.600"
         },
         {
           "label": "Points per game",
-          "value": "118.5"
+          "value": "114.1"
         },
         {
           "label": "Points allowed per game",
-          "value": "118.4"
+          "value": "112.2"
         },
         {
           "label": "Scoring margin per game",
-          "value": "+0.1"
+          "value": "+2.0"
         }
       ]
     },
@@ -412,71 +376,107 @@
       "id": "18",
       "name": "New York Knicks",
       "abbreviation": "NY",
-      "rank": 12,
-      "score": 57.13059824903182,
-      "record": "12–11",
-      "movement": -1,
-      "story": "New York Knicks take No. 12 with a 12–11 record. They score 109.5 points per game and allow 106.5, for a +3.0 scoring margin per game.",
+      "rank": 11,
+      "score": 58.27441730724321,
+      "record": "14–12",
+      "movement": 1,
+      "story": "New York Knicks take No. 11 with a 14–12 record. They score 109.3 points per game and allow 106.3, for a +3.1 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "57.1"
+          "value": "58.3"
         },
         {
           "label": "Record",
-          "value": "12–11"
+          "value": "14–12"
         },
         {
           "label": "Win percentage",
-          "value": "0.522"
+          "value": "0.538"
         },
         {
           "label": "Points per game",
-          "value": "109.5"
+          "value": "109.3"
         },
         {
           "label": "Points allowed per game",
-          "value": "106.5"
+          "value": "106.3"
         },
         {
           "label": "Scoring margin per game",
-          "value": "+3.0"
+          "value": "+3.1"
         }
       ]
     },
     {
-      "id": "7",
-      "name": "Denver Nuggets",
-      "abbreviation": "DEN",
-      "rank": 13,
-      "score": 53.52417959497466,
-      "record": "12–9",
-      "movement": 2,
-      "story": "Denver Nuggets take No. 13 with a 12–9 record. They score 114.2 points per game and allow 114.6, for a -0.4 scoring margin per game.",
+      "id": "20",
+      "name": "Philadelphia 76ers",
+      "abbreviation": "PHI",
+      "rank": 12,
+      "score": 57.93332926096475,
+      "record": "18–9",
+      "movement": -4,
+      "story": "Philadelphia 76ers take No. 12 with a 18–9 record. They score 111.3 points per game and allow 112.3, for a -1.0 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "53.5"
+          "value": "57.9"
         },
         {
           "label": "Record",
-          "value": "12–9"
+          "value": "18–9"
         },
         {
           "label": "Win percentage",
-          "value": "0.571"
+          "value": "0.667"
         },
         {
           "label": "Points per game",
-          "value": "114.2"
+          "value": "111.3"
         },
         {
           "label": "Points allowed per game",
-          "value": "114.6"
+          "value": "112.3"
         },
         {
           "label": "Scoring margin per game",
-          "value": "-0.4"
+          "value": "-1.0"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Dallas Mavericks",
+      "abbreviation": "DAL",
+      "rank": 13,
+      "score": 57.65097576781757,
+      "record": "14–10",
+      "movement": 2,
+      "story": "Dallas Mavericks take No. 13 with a 14–10 record. They score 113.0 points per game and allow 111.6, for a +1.3 scoring margin per game.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "57.7"
+        },
+        {
+          "label": "Record",
+          "value": "14–10"
+        },
+        {
+          "label": "Win percentage",
+          "value": "0.583"
+        },
+        {
+          "label": "Points per game",
+          "value": "113.0"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "111.6"
+        },
+        {
+          "label": "Scoring margin per game",
+          "value": "+1.3"
         }
       ]
     },
@@ -485,70 +485,34 @@
       "name": "Oklahoma City Thunder",
       "abbreviation": "OKC",
       "rank": 14,
-      "score": 51.970258695438766,
-      "record": "11–12",
-      "movement": -1,
-      "story": "Oklahoma City Thunder take No. 14 with a 11–12 record. They score 112.7 points per game and allow 111.0, for a +1.7 scoring margin per game.",
+      "score": 56.135955382784616,
+      "record": "13–12",
+      "movement": 0,
+      "story": "Oklahoma City Thunder take No. 14 with a 13–12 record. They score 113.2 points per game and allow 110.7, for a +2.5 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "52.0"
+          "value": "56.1"
         },
         {
           "label": "Record",
-          "value": "11–12"
+          "value": "13–12"
         },
         {
           "label": "Win percentage",
-          "value": "0.478"
+          "value": "0.520"
         },
         {
           "label": "Points per game",
-          "value": "112.7"
+          "value": "113.2"
         },
         {
           "label": "Points allowed per game",
-          "value": "111.0"
+          "value": "110.7"
         },
         {
           "label": "Scoring margin per game",
-          "value": "+1.7"
-        }
-      ]
-    },
-    {
-      "id": "6",
-      "name": "Dallas Mavericks",
-      "abbreviation": "DAL",
-      "rank": 15,
-      "score": 51.18488773344385,
-      "record": "12–10",
-      "movement": -1,
-      "story": "Dallas Mavericks take No. 15 with a 12–10 record. They score 112.0 points per game and allow 112.7, for a -0.8 scoring margin per game.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "51.2"
-        },
-        {
-          "label": "Record",
-          "value": "12–10"
-        },
-        {
-          "label": "Win percentage",
-          "value": "0.545"
-        },
-        {
-          "label": "Points per game",
-          "value": "112.0"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "112.7"
-        },
-        {
-          "label": "Scoring margin per game",
-          "value": "-0.8"
+          "value": "+2.5"
         }
       ]
     },
@@ -556,35 +520,35 @@
       "id": "9",
       "name": "Golden State Warriors",
       "abbreviation": "GS",
-      "rank": 16,
-      "score": 51.0945516027137,
-      "record": "12–10",
-      "movement": 0,
-      "story": "Golden State Warriors take No. 16 with a 12–10 record. They score 111.3 points per game and allow 112.1, for a -0.8 scoring margin per game.",
+      "rank": 15,
+      "score": 54.47943254609891,
+      "record": "14–11",
+      "movement": 1,
+      "story": "Golden State Warriors take No. 15 with a 14–11 record. They score 113.4 points per game and allow 113.0, for a +0.4 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "51.1"
+          "value": "54.5"
         },
         {
           "label": "Record",
-          "value": "12–10"
+          "value": "14–11"
         },
         {
           "label": "Win percentage",
-          "value": "0.545"
+          "value": "0.560"
         },
         {
           "label": "Points per game",
-          "value": "111.3"
+          "value": "113.4"
         },
         {
           "label": "Points allowed per game",
-          "value": "112.1"
+          "value": "113.0"
         },
         {
           "label": "Scoring margin per game",
-          "value": "-0.8"
+          "value": "+0.4"
         }
       ]
     },
@@ -592,35 +556,71 @@
       "id": "19",
       "name": "Orlando Magic",
       "abbreviation": "ORL",
-      "rank": 17,
-      "score": 48.49745223948327,
-      "record": "11–10",
-      "movement": 3,
-      "story": "Orlando Magic take No. 17 with a 11–10 record. They score 108.2 points per game and allow 109.7, for a -1.5 scoring margin per game.",
+      "rank": 16,
+      "score": 53.66534516288187,
+      "record": "13–11",
+      "movement": 1,
+      "story": "Orlando Magic take No. 16 with a 13–11 record. They score 109.3 points per game and allow 108.8, for a +0.6 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "48.5"
+          "value": "53.7"
         },
         {
           "label": "Record",
-          "value": "11–10"
+          "value": "13–11"
         },
         {
           "label": "Win percentage",
-          "value": "0.524"
+          "value": "0.542"
         },
         {
           "label": "Points per game",
-          "value": "108.2"
+          "value": "109.3"
         },
         {
           "label": "Points allowed per game",
-          "value": "109.7"
+          "value": "108.8"
         },
         {
           "label": "Scoring margin per game",
-          "value": "-1.5"
+          "value": "+0.6"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Denver Nuggets",
+      "abbreviation": "DEN",
+      "rank": 17,
+      "score": 52.26461758785097,
+      "record": "13–10",
+      "movement": -4,
+      "story": "Denver Nuggets take No. 17 with a 13–10 record. They score 115.3 points per game and allow 116.1, for a -0.8 scoring margin per game.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "52.3"
+        },
+        {
+          "label": "Record",
+          "value": "13–10"
+        },
+        {
+          "label": "Win percentage",
+          "value": "0.565"
+        },
+        {
+          "label": "Points per game",
+          "value": "115.3"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "116.1"
+        },
+        {
+          "label": "Scoring margin per game",
+          "value": "-0.8"
         }
       ]
     },
@@ -629,70 +629,70 @@
       "name": "Toronto Raptors",
       "abbreviation": "TOR",
       "rank": 18,
-      "score": 46.808448795892424,
-      "record": "9–13",
-      "movement": -1,
-      "story": "Toronto Raptors take No. 18 with a 9–13 record. They score 112.6 points per game and allow 111.5, for a +1.1 scoring margin per game.",
+      "score": 45.517080238963736,
+      "record": "10–15",
+      "movement": 0,
+      "story": "Toronto Raptors take No. 18 with a 10–15 record. They score 112.7 points per game and allow 111.9, for a +0.8 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "46.8"
+          "value": "45.5"
         },
         {
           "label": "Record",
-          "value": "9–13"
+          "value": "10–15"
         },
         {
           "label": "Win percentage",
-          "value": "0.409"
+          "value": "0.400"
         },
         {
           "label": "Points per game",
-          "value": "112.6"
+          "value": "112.7"
         },
         {
           "label": "Points allowed per game",
-          "value": "111.5"
+          "value": "111.9"
         },
         {
           "label": "Scoring margin per game",
-          "value": "+1.1"
+          "value": "+0.8"
         }
       ]
     },
     {
-      "id": "5",
-      "name": "Cleveland Cavaliers",
-      "abbreviation": "CLE",
+      "id": "11",
+      "name": "Indiana Pacers",
+      "abbreviation": "IND",
       "rank": 19,
-      "score": 44.697891638343705,
-      "record": "10–13",
-      "movement": -1,
-      "story": "Cleveland Cavaliers take No. 19 with a 10–13 record. They score 116.4 points per game and allow 117.1, for a -0.7 scoring margin per game.",
+      "score": 42.482919761036264,
+      "record": "10–15",
+      "movement": 2,
+      "story": "Indiana Pacers take No. 19 with a 10–15 record. They score 113.3 points per game and allow 114.1, for a -0.8 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "44.7"
+          "value": "42.5"
         },
         {
           "label": "Record",
-          "value": "10–13"
+          "value": "10–15"
         },
         {
           "label": "Win percentage",
-          "value": "0.435"
+          "value": "0.400"
         },
         {
           "label": "Points per game",
-          "value": "116.4"
+          "value": "113.3"
         },
         {
           "label": "Points allowed per game",
-          "value": "117.1"
+          "value": "114.1"
         },
         {
           "label": "Scoring margin per game",
-          "value": "-0.7"
+          "value": "-0.8"
         }
       ]
     },
@@ -701,62 +701,26 @@
       "name": "Phoenix Suns",
       "abbreviation": "PHX",
       "rank": 20,
-      "score": 43.85213276875145,
-      "record": "10–12",
-      "movement": -1,
-      "story": "Phoenix Suns take No. 20 with a 10–12 record. They score 112.2 points per game and allow 114.0, for a -1.7 scoring margin per game.",
+      "score": 42.37567121794902,
+      "record": "11–14",
+      "movement": 0,
+      "story": "Phoenix Suns take No. 20 with a 11–14 record. They score 112.6 points per game and allow 114.7, for a -2.0 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "43.9"
+          "value": "42.4"
         },
         {
           "label": "Record",
-          "value": "10–12"
+          "value": "11–14"
         },
         {
           "label": "Win percentage",
-          "value": "0.455"
+          "value": "0.440"
         },
         {
           "label": "Points per game",
-          "value": "112.2"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "114.0"
-        },
-        {
-          "label": "Scoring margin per game",
-          "value": "-1.7"
-        }
-      ]
-    },
-    {
-      "id": "11",
-      "name": "Indiana Pacers",
-      "abbreviation": "IND",
-      "rank": 21,
-      "score": 40.71346834100528,
-      "record": "9–14",
-      "movement": 1,
-      "story": "Indiana Pacers take No. 21 with a 9–14 record. They score 113.3 points per game and allow 114.7, for a -1.4 scoring margin per game.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "40.7"
-        },
-        {
-          "label": "Record",
-          "value": "9–14"
-        },
-        {
-          "label": "Win percentage",
-          "value": "0.391"
-        },
-        {
-          "label": "Points per game",
-          "value": "113.3"
+          "value": "112.6"
         },
         {
           "label": "Points allowed per game",
@@ -764,7 +728,43 @@
         },
         {
           "label": "Scoring margin per game",
-          "value": "-1.4"
+          "value": "-2.0"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Cleveland Cavaliers",
+      "abbreviation": "CLE",
+      "rank": 21,
+      "score": 38.10062239337937,
+      "record": "10–15",
+      "movement": -2,
+      "story": "Cleveland Cavaliers take No. 21 with a 10–15 record. They score 114.9 points per game and allow 117.9, for a -3.0 scoring margin per game.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "38.1"
+        },
+        {
+          "label": "Record",
+          "value": "10–15"
+        },
+        {
+          "label": "Win percentage",
+          "value": "0.400"
+        },
+        {
+          "label": "Points per game",
+          "value": "114.9"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "117.9"
+        },
+        {
+          "label": "Scoring margin per game",
+          "value": "-3.0"
         }
       ]
     },
@@ -773,70 +773,34 @@
       "name": "Chicago Bulls",
       "abbreviation": "CHI",
       "rank": 22,
-      "score": 30.384782878297656,
-      "record": "8–14",
-      "movement": -1,
-      "story": "Chicago Bulls take No. 22 with a 8–14 record. They score 114.6 points per game and allow 121.1, for a -6.5 scoring margin per game.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "30.4"
-        },
-        {
-          "label": "Record",
-          "value": "8–14"
-        },
-        {
-          "label": "Win percentage",
-          "value": "0.364"
-        },
-        {
-          "label": "Points per game",
-          "value": "114.6"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "121.1"
-        },
-        {
-          "label": "Scoring margin per game",
-          "value": "-6.5"
-        }
-      ]
-    },
-    {
-      "id": "27",
-      "name": "Washington Wizards",
-      "abbreviation": "WSH",
-      "rank": 23,
-      "score": 29.762528037382722,
-      "record": "8–15",
+      "score": 34.14024066649352,
+      "record": "10–15",
       "movement": 0,
-      "story": "Washington Wizards take No. 23 with a 8–15 record. They score 110.1 points per game and allow 116.3, for a -6.3 scoring margin per game.",
+      "story": "Chicago Bulls take No. 22 with a 10–15 record. They score 114.5 points per game and allow 119.9, for a -5.4 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "29.8"
+          "value": "34.1"
         },
         {
           "label": "Record",
-          "value": "8–15"
+          "value": "10–15"
         },
         {
           "label": "Win percentage",
-          "value": "0.348"
+          "value": "0.400"
         },
         {
           "label": "Points per game",
-          "value": "110.1"
+          "value": "114.5"
         },
         {
           "label": "Points allowed per game",
-          "value": "116.3"
+          "value": "119.9"
         },
         {
           "label": "Scoring margin per game",
-          "value": "-6.3"
+          "value": "-5.4"
         }
       ]
     },
@@ -844,23 +808,23 @@
       "id": "17",
       "name": "Brooklyn Nets",
       "abbreviation": "BKN",
-      "rank": 24,
-      "score": 28.28538574559336,
-      "record": "7–15",
-      "movement": 2,
-      "story": "Brooklyn Nets take No. 24 with a 7–15 record. They score 110.9 points per game and allow 116.9, for a -6.0 scoring margin per game.",
+      "rank": 23,
+      "score": 31.679803139543672,
+      "record": "9–16",
+      "movement": 1,
+      "story": "Brooklyn Nets take No. 23 with a 9–16 record. They score 110.9 points per game and allow 116.4, for a -5.4 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "28.3"
+          "value": "31.7"
         },
         {
           "label": "Record",
-          "value": "7–15"
+          "value": "9–16"
         },
         {
           "label": "Win percentage",
-          "value": "0.318"
+          "value": "0.360"
         },
         {
           "label": "Points per game",
@@ -868,11 +832,47 @@
         },
         {
           "label": "Points allowed per game",
-          "value": "116.9"
+          "value": "116.4"
         },
         {
           "label": "Scoring margin per game",
-          "value": "-6.0"
+          "value": "-5.4"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "name": "Washington Wizards",
+      "abbreviation": "WSH",
+      "rank": 24,
+      "score": 28.779981631467617,
+      "record": "9–17",
+      "movement": -1,
+      "story": "Washington Wizards take No. 24 with a 9–17 record. They score 108.9 points per game and allow 115.8, for a -6.9 scoring margin per game.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "28.8"
+        },
+        {
+          "label": "Record",
+          "value": "9–17"
+        },
+        {
+          "label": "Win percentage",
+          "value": "0.346"
+        },
+        {
+          "label": "Points per game",
+          "value": "108.9"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "115.8"
+        },
+        {
+          "label": "Scoring margin per game",
+          "value": "-6.9"
         }
       ]
     },
@@ -881,14 +881,86 @@
       "name": "New Orleans Pelicans",
       "abbreviation": "NO",
       "rank": 25,
-      "score": 26.23610104390538,
-      "record": "7–17",
-      "movement": -1,
-      "story": "New Orleans Pelicans take No. 25 with a 7–17 record. They score 114.4 points per game and allow 120.8, for a -6.4 scoring margin per game.",
+      "score": 27.465153220376898,
+      "record": "8–19",
+      "movement": 0,
+      "story": "New Orleans Pelicans take No. 25 with a 8–19 record. They score 114.3 points per game and allow 120.0, for a -5.7 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "26.2"
+          "value": "27.5"
+        },
+        {
+          "label": "Record",
+          "value": "8–19"
+        },
+        {
+          "label": "Win percentage",
+          "value": "0.296"
+        },
+        {
+          "label": "Points per game",
+          "value": "114.3"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "120.0"
+        },
+        {
+          "label": "Scoring margin per game",
+          "value": "-5.7"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "name": "Utah Jazz",
+      "abbreviation": "UTAH",
+      "rank": 26,
+      "score": 25.797055902565237,
+      "record": "7–20",
+      "movement": 0,
+      "story": "Utah Jazz take No. 26 with a 7–20 record. They score 110.6 points per game and allow 115.9, for a -5.3 scoring margin per game.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "25.8"
+        },
+        {
+          "label": "Record",
+          "value": "7–20"
+        },
+        {
+          "label": "Win percentage",
+          "value": "0.259"
+        },
+        {
+          "label": "Points per game",
+          "value": "110.6"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "115.9"
+        },
+        {
+          "label": "Scoring margin per game",
+          "value": "-5.3"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "name": "Charlotte Hornets",
+      "abbreviation": "CHA",
+      "rank": 27,
+      "score": 25.73481487203789,
+      "record": "7–17",
+      "movement": 1,
+      "story": "Charlotte Hornets take No. 27 with a 7–17 record. They score 102.7 points per game and allow 109.5, for a -6.8 scoring margin per game.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "25.7"
         },
         {
           "label": "Record",
@@ -900,51 +972,15 @@
         },
         {
           "label": "Points per game",
-          "value": "114.4"
+          "value": "102.7"
         },
         {
           "label": "Points allowed per game",
-          "value": "120.8"
-        },
-        {
-          "label": "Scoring margin per game",
-          "value": "-6.4"
-        }
-      ]
-    },
-    {
-      "id": "26",
-      "name": "Utah Jazz",
-      "abbreviation": "UTAH",
-      "rank": 26,
-      "score": 25.3051234268053,
-      "record": "6–18",
-      "movement": 2,
-      "story": "Utah Jazz take No. 26 with a 6–18 record. They score 109.5 points per game and allow 114.8, for a -5.3 scoring margin per game.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "25.3"
-        },
-        {
-          "label": "Record",
-          "value": "6–18"
-        },
-        {
-          "label": "Win percentage",
-          "value": "0.250"
-        },
-        {
-          "label": "Points per game",
           "value": "109.5"
         },
         {
-          "label": "Points allowed per game",
-          "value": "114.8"
-        },
-        {
           "label": "Scoring margin per game",
-          "value": "-5.3"
+          "value": "-6.8"
         }
       ]
     },
@@ -952,87 +988,15 @@
       "id": "12",
       "name": "LA Clippers",
       "abbreviation": "LAC",
-      "rank": 27,
-      "score": 23.490311533247237,
-      "record": "5–17",
-      "movement": 0,
-      "story": "LA Clippers take No. 27 with a 5–17 record. They score 109.3 points per game and allow 114.9, for a -5.6 scoring margin per game.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "23.5"
-        },
-        {
-          "label": "Record",
-          "value": "5–17"
-        },
-        {
-          "label": "Win percentage",
-          "value": "0.227"
-        },
-        {
-          "label": "Points per game",
-          "value": "109.3"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "114.9"
-        },
-        {
-          "label": "Scoring margin per game",
-          "value": "-5.6"
-        }
-      ]
-    },
-    {
-      "id": "30",
-      "name": "Charlotte Hornets",
-      "abbreviation": "CHA",
       "rank": 28,
-      "score": 21.004978994643018,
-      "record": "5–16",
-      "movement": -3,
-      "story": "Charlotte Hornets take No. 28 with a 5–16 record. They score 102.7 points per game and allow 110.7, for a -8.0 scoring margin per game.",
-      "stats": [
-        {
-          "label": "Jay’s Index",
-          "value": "21.0"
-        },
-        {
-          "label": "Record",
-          "value": "5–16"
-        },
-        {
-          "label": "Win percentage",
-          "value": "0.238"
-        },
-        {
-          "label": "Points per game",
-          "value": "102.7"
-        },
-        {
-          "label": "Points allowed per game",
-          "value": "110.7"
-        },
-        {
-          "label": "Scoring margin per game",
-          "value": "-8.0"
-        }
-      ]
-    },
-    {
-      "id": "15",
-      "name": "Milwaukee Bucks",
-      "abbreviation": "MIL",
-      "rank": 29,
-      "score": 17.704338774519915,
+      "score": 21.878135337341813,
       "record": "5–19",
-      "movement": 0,
-      "story": "Milwaukee Bucks take No. 29 with a 5–19 record. They score 110.2 points per game and allow 119.7, for a -9.5 scoring margin per game.",
+      "movement": -1,
+      "story": "LA Clippers take No. 28 with a 5–19 record. They score 109.3 points per game and allow 115.3, for a -5.9 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "17.7"
+          "value": "21.9"
         },
         {
           "label": "Record",
@@ -1044,15 +1008,51 @@
         },
         {
           "label": "Points per game",
-          "value": "110.2"
+          "value": "109.3"
         },
         {
           "label": "Points allowed per game",
-          "value": "119.7"
+          "value": "115.3"
         },
         {
           "label": "Scoring margin per game",
-          "value": "-9.5"
+          "value": "-5.9"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Milwaukee Bucks",
+      "abbreviation": "MIL",
+      "rank": 29,
+      "score": 15.375206239003129,
+      "record": "5–22",
+      "movement": 0,
+      "story": "Milwaukee Bucks take No. 29 with a 5–22 record. They score 110.0 points per game and allow 120.6, for a -10.6 scoring margin per game.",
+      "stats": [
+        {
+          "label": "Jay’s Index",
+          "value": "15.4"
+        },
+        {
+          "label": "Record",
+          "value": "5–22"
+        },
+        {
+          "label": "Win percentage",
+          "value": "0.185"
+        },
+        {
+          "label": "Points per game",
+          "value": "110.0"
+        },
+        {
+          "label": "Points allowed per game",
+          "value": "120.6"
+        },
+        {
+          "label": "Scoring margin per game",
+          "value": "-10.6"
         }
       ]
     },
@@ -1061,34 +1061,34 @@
       "name": "Sacramento Kings",
       "abbreviation": "SAC",
       "rank": 30,
-      "score": 8.220082213733873,
-      "record": "2–20",
+      "score": 10.653251217177417,
+      "record": "3–21",
       "movement": 0,
-      "story": "Sacramento Kings take No. 30 with a 2–20 record. They score 106.0 points per game and allow 119.0, for a -13.0 scoring margin per game.",
+      "story": "Sacramento Kings take No. 30 with a 3–21 record. They score 106.3 points per game and allow 118.6, for a -12.3 scoring margin per game.",
       "stats": [
         {
           "label": "Jay’s Index",
-          "value": "8.2"
+          "value": "10.7"
         },
         {
           "label": "Record",
-          "value": "2–20"
+          "value": "3–21"
         },
         {
           "label": "Win percentage",
-          "value": "0.091"
+          "value": "0.125"
         },
         {
           "label": "Points per game",
-          "value": "106.0"
+          "value": "106.3"
         },
         {
           "label": "Points allowed per game",
-          "value": "119.0"
+          "value": "118.6"
         },
         {
           "label": "Scoring margin per game",
-          "value": "-13.0"
+          "value": "-12.3"
         }
       ]
     }
