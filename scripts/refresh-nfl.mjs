@@ -4,9 +4,16 @@ import { fileURLToPath } from "node:url";
 
 import { latestPlayedSeason } from "./season-lifecycle.mjs";
 
-export function validateWeek(payload) {
+function matchesWeek(payload, season, week) {
+  return payload.season?.year === season && payload.week?.number === week &&
+    Array.isArray(payload.events) && payload.events.every(e => e.season?.year === season && e.week?.number === week);
+}
+
+export function validateWeek(payload, season, week) {
   if (payload.season?.type != null && payload.season.type !== 2) throw new Error("Not an NFL regular-season scoreboard");
   if (!Array.isArray(payload.events)) throw new Error("Invalid scoreboard");
+  // Before the schedule is released, ESPN returns an empty list without season metadata.
+  if (season != null && payload.events.length && !matchesWeek(payload, season, week)) throw new Error(`Wrong NFL season or week for ${season} week ${week}`);
   const ids = new Set();
   for (const e of payload.events) {
     if (e.season?.type != null && e.season.type !== 2) throw new Error("Not a regular-season game");
@@ -43,34 +50,42 @@ export async function refresh() {
   const endpoint = "https://site.api.espn.com/apis/site/v2/sports/football/nfl";
   const pending = [];
   const manifests = [];
-  for (let season = 2022; season <= year; season++) {
+  for (let season = 2022; season <= active; season++) {
     const dir = join(root, String(season));
     let previous;
     try { previous = JSON.parse(await readFile(join(dir, "manifest.json"), "utf8")); } catch {}
     const archived = (season < active || previous?.seasonComplete) && previous?.schemaVersion === 1;
+    let refreshed = false;
     let count = 0;
     let completed = 0;
     for (let week = 1; week <= 18; week++) {
       const filename = join(dir, `week-${week}.json`);
-      const payload = validateWeek(archived
-        ? JSON.parse(await readFile(filename, "utf8"))
-        : await request(`${endpoint}/scoreboard?season=${season}&seasontype=2&week=${week}&limit=100`));
+      // ESPN uses dates for the scoreboard year. Older caches can repeat the current season.
+      const cached = archived && JSON.parse(await readFile(filename, "utf8"));
+      const reuse = cached && matchesWeek(cached, season, week);
+      if (!reuse) refreshed = true;
+      const payload = validateWeek(reuse ? cached
+        : await request(`${endpoint}/scoreboard?dates=${season}&seasontype=2&week=${week}&limit=100`), season, week);
       count += payload.events.length;
-      completed += payload.events.filter(e => e.status.type.completed).length;
       pending.push([filename, payload]);
-      for (const event of payload.events.filter(e => e.status.type.completed)) {
-        const filename = join(dir, "summaries", `${event.id}.json`);
-        const summary = archived ? JSON.parse(await readFile(filename, "utf8"))
-          : await request(`${endpoint}/summary?event=${event.id}`);
-        if (!Array.isArray(summary.scoringPlays)) throw new Error(`Missing scoring plays: ${event.id}`);
-        pending.push([filename, { scoringPlays: summary.scoringPlays, ...(summary.boxscore?.players ? { players: summary.boxscore.players } : summary.players ? { players: summary.players } : {}) }]);
+      const finals = payload.events.filter(e => e.status.type.completed);
+      completed += finals.length;
+      for (let i = 0; i < finals.length; i += 4) {
+        await Promise.all(finals.slice(i, i + 4).map(async event => {
+          const filename = join(dir, "summaries", `${event.id}.json`);
+          const summary = reuse ? JSON.parse(await readFile(filename, "utf8"))
+            : await request(`${endpoint}/summary?event=${event.id}`);
+          if (!Array.isArray(summary.scoringPlays)) throw new Error(`Missing scoring plays: ${event.id}`);
+          const players = summary.boxscore?.players ?? summary.players;
+          pending.push([filename, { scoringPlays: summary.scoringPlays, ...(players ? { players } : {}) }]);
+        }));
       }
     }
     if (season < active && !count) throw new Error(`Empty schedule: ${season}`);
     if (previous && (count < previous.events || completed < (previous.completed || 0))) {
       throw new Error(`Refusing a truncated season: ${season}`);
     }
-    const manifest = { schemaVersion: 1, season, updatedAt: archived ? previous.updatedAt : new Date().toISOString(), events: count, completed, seasonComplete: count > 0 && completed === count };
+    const manifest = { schemaVersion: 1, season, updatedAt: refreshed ? new Date().toISOString() : previous.updatedAt, events: count, completed, seasonComplete: count > 0 && completed === count };
     manifests.push(manifest);
     pending.push([join(dir, "manifest.json"), manifest]);
     console.log(`Validated ${season}: ${count} games`);
