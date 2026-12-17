@@ -1,4 +1,7 @@
 "use client";
+import { ScoringPace } from "@/components/scoring-pace";
+import { SportMark } from "@/components/sport-mark";
+
 import { HeaderNavigation } from "@/components/header-navigation";
 import { useCallback, useEffect, useState } from "react";
 import { PlayerLeaders } from "@/components/player-leaders";
@@ -12,6 +15,7 @@ import { RefreshCw } from "lucide-react";
 import { validateBaseballSnapshot, type BaseballSnapshot, type BaseballTeam, type BaseballLeader } from "@/lib/mlb-model";
 const MLB_SECTIONS = [{id:"league-leaders",label:"league leaders",view:"dashboard" as const},{id:"league-mvps",label:"league MVPs",view:"dashboard" as const},{id:"hitting-teams",label:"team hitting",view:"hitting" as const},{id:"pitching-teams",label:"team pitching",view:"pitching" as const},{id:"division-standings",label:"division standings",view:"standings" as const},{id:"playoff-seeding",label:"playoff picture",view:"standings" as const}];
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const MLB_IN_SEASON_SECTIONS = MLB_SECTIONS.filter(section => section.id !== "playoff-seeding");
 const HITTING_COLUMNS = [
   { key: "name", label: "Team" }, { key: "battingAverage", label: "AVG" }, { key: "hitPercentage", label: "Hit %" },
   { key: "hits", label: "Hits" }, { key: "atBats", label: "At-bats" }, { key: "homeRuns", label: "HR" }, { key: "runsFor", label: "Runs" },
@@ -58,10 +62,12 @@ export default function BaseballPage({ initialData }: { initialData: BaseballSna
     <header className="site-header"><a className="brand" href={`${base}/`} aria-label="League Snapshot home"><img className="brand-mark" src={`${base}/league-snapshot-logo.png`} alt="League Snapshot logo" width="52" height="52" /><span><b>League Snapshot</b><small>MLB LEAGUE SNAPSHOT</small></span></a>
       <HeaderNavigation><nav className="league-nav" aria-label="Leagues"><a href={`${base}/nfl/`}>NFL</a><a href={`${base}/nhl/`}>NHL</a><a href={`${base}/mlb/`} aria-current="page">MLB</a><a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/nba/`}>NBA</a></nav>
       <div className="header-status">Hourly snapshot · {new Date(data.updatedAt).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} ET</div></HeaderNavigation></header>
-    <section className="scoreboard-hero"><div><p className="eyebrow">{data.season} · Regular season{data.seasonComplete ? " complete" : ""}</p><h1>MLB Snapshot<br /><em>Regular-season snapshot</em></h1>
-      <LeagueSectionLinks onViewChange={setView} sections={MLB_SECTIONS} /></div>
-      <div className="hero-score mlb-games-count nhl-games-count"><span>FINAL GAMES</span><strong>{data.completedGames}</strong><small>Regular season</small></div></section>
-    <WeeklyRankingsLink league="mlb" />
+    <section className="scoreboard-hero"><SportMark league="mlb"/><div><p className="eyebrow">{data.season} · Regular season{data.seasonComplete ? " complete" : ""}</p><h1>MLB <em>Snapshot</em></h1>
+      <ScoringPace unit="runs" teams={data.teams.map(t => ({name:t.name,games:t.gamesPlayed,scored:t.runsFor}))} />
+
+      <LeagueSectionLinks onViewChange={setView} sections={data.playoffSeeds ? MLB_SECTIONS : MLB_IN_SEASON_SECTIONS} /></div>
+      <div className="hero-score mlb-games-count nhl-games-count"><span>GAMES PLAYED</span><strong>{data.completedGames}</strong><small>Regular season</small></div></section>
+    <WeeklyRankingsLink league="mlb" seasonComplete={data.seasonComplete} />
     <LeagueTabs label="MLB sections" view={view} onChange={setView} tabs={[{view:"dashboard",label:"MLB Snapshot"},{view:"hitting",label:"Hitting"},{view:"pitching",label:"Pitching"},{view:"standings",label:"Standings"}]} />
     <div className="controls"><span>{data.season} MLB · {data.seasonComplete ? "Completed regular season" : "Current regular season"}</span><div className="control-actions"><button onClick={load} disabled={loading}><RefreshCw size={16} className={loading ? "spin" : ""} />Refresh</button></div></div>
     {error && <section className="error-card" role="alert">Showing the last successful snapshot. {error}<button onClick={load}>Try again</button></section>}

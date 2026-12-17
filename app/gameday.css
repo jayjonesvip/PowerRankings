@@ -1,0 +1,233 @@
+/* Shared print palette and league accents */
+html[class] {
+  --paper: #fcf7eb;
+  --ink: #112840;
+  --rust: #bd401f;
+  --gold: #ffbf43;
+  --muted-ink: #4e5d68;
+  --rule: #d6d2c6;
+  --font-sans: var(--body-face), Arial, sans-serif;
+  --headline: var(--display-face), Impact, sans-serif;
+}
+body { color:var(--ink); background:var(--paper); font-family:var(--font-sans); font-variant-numeric:tabular-nums; }
+main { --tone:var(--rust); --tint:#fce7d7; width:min(1360px,100%); }
+:is([data-sport=nhl],[data-column=nhl],#nhl-board) { --tone:#087568; --tint:#dcf2e9; }
+:is([data-sport=mlb],[data-column=mlb],#mlb-board) { --tone:#245caf; --tint:#e4edfc; }
+:is([data-sport=nba],[data-column=nba],#nba-board) { --tone:#a94d03; --tint:#ffedc7; }
+.site-header {
+  margin:0; padding:0; position:relative; background:var(--ink); z-index:20;
+  box-shadow:0 0 0 100vmax var(--ink); clip-path:inset(0 -100vmax);
+  border:0; height:76px;
+}
+.site-header .brand b { color:var(--paper); font:italic 900 27px/1 var(--headline); text-transform:uppercase; }
+.site-header .brand small { font-size:9px; color:#e6e6df; letter-spacing:.17em; font-weight:700; }
+.site-header .league-nav { gap:clamp(16px,2.4vw,38px); margin-inline:auto; }
+.league-nav a { font-size:16px; letter-spacing:.04em; padding:10px 0; }
+.league-nav a:hover, .league-nav a:focus-visible { color:var(--gold); }
+.header-status { font-size:12px; color:#f4efe4; }
+.live-dot { background:#74dfaf; }
+:focus-visible { outline:3px solid #1f84cd; outline-offset:3px; }
+.eyebrow { color:var(--tone); }
+
+/* The daily edition */
+.rundown { display:grid; grid-template-columns:43% 57%; align-items:center; padding:24px 0 22px; position:relative; }
+.rundown-copy { position:relative; z-index:1; padding-left:10px; }
+.issue-date, .leaders-strip span { display:flex; align-items:center; gap:10px; font-size:11px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+.issue-date { margin:0 0 12px; color:var(--ink); }
+.issue-date::before { content:""; width:36px; height:10px; transform:skew(-26deg); background:linear-gradient(90deg,var(--rust) 28%,transparent 28% 36%,#eba327 36% 64%,transparent 64% 72%,#087568 72%); }
+.rundown h1 { width:max-content; font:900 clamp(76px,8vw,110px)/.84 var(--headline); text-transform:uppercase; letter-spacing:-.025em; margin:0 0 20px; }
+.rundown em { display:block; color:var(--rust); font-style:italic; }
+.rundown-copy p:last-child { max-width:410px; margin:0; color:#374858; font-size:clamp(15px,1.28vw,18px); line-height:1.55; }
+.rundown-art { width:100%; height:auto; display:block; }
+.leaders-strip { display:grid; grid-template-columns:1.05fr repeat(4,1fr); color:var(--paper); background:var(--ink); border-radius:10px; overflow:hidden; }
+.strip-heading,.leaders-strip a { padding:19px clamp(14px,1.6vw,26px); }
+.strip-heading { color:var(--ink); background:var(--gold); display:flex; align-items:center; gap:12px; }
+.strip-heading svg { width:32px; height:32px; flex-shrink:0; }
+.strip-heading h2 { margin:4px 0 0; font:italic 900 clamp(22px,2.18vw,31px)/1 var(--headline); letter-spacing:-.01em; text-transform:uppercase; }
+.leaders-strip a { color:inherit; text-decoration:none; position:relative; border-left:1px solid #ffffff35; }
+.leaders-strip a:hover,.leaders-strip a:focus-visible { background:#224469; outline-offset:-4px; }
+.leaders-strip a span { color:var(--gold); justify-content:space-between; }
+.leaders-strip a svg { width:17px; height:17px; }
+.leaders-strip strong { display:block; font-size:clamp(14px,1.26vw,18px); margin:6px 0 2px; line-height:1.23; }
+.leaders-strip small { color:#d8e5eb; font-size:13px; }
+.leaders-strip i { margin:0 3px; }
+.hub-page .home-board { background:transparent; border:none; padding:0!important; margin:32px 0 34px; }
+.home-board .pulse-heading { align-items:center; margin:0 0 12px; flex-wrap:wrap; gap:10px; }
+.board-title,.hub-league-links { display:flex; align-items:center; gap:12px; }
+.board-title .sport-mark { color:var(--tone); width:46px; height:46px; }
+.board-title h2 { font:900 36px/1 var(--headline); letter-spacing:-.01em; text-transform:uppercase; }
+.hub-league-links { gap:22px; }
+.hub-league-links a { color:var(--tone); text-transform:none; font-size:14px; padding:8px 0; }
+.hub-league-links a:hover { text-decoration:underline; text-underline-offset:4px; }
+.home-board .pulse-grid { gap:0; background:#fffef8; border:1px solid var(--rule); border-top:3px solid var(--tone); border-radius:8px; overflow:hidden; }
+.home-board .pulse-grid article { border:none; border-radius:0; background:transparent; padding:18px 24px 20px; }
+.home-board .pulse-grid article+article { border-left:1px solid var(--rule); }
+.home-board .pulse-grid article:last-child { background:var(--tint); }
+.home-board .pulse-grid article>span { color:var(--ink); font-size:11px; }
+.home-board .pulse-grid article>span svg { color:var(--tone); width:17px; height:17px; }
+.home-board .pulse-grid strong,main[data-sport] .pulse-grid strong { font:900 52px/1 var(--headline); color:var(--tone); margin:10px 0 6px; }
+.home-board .pulse-grid b { font-size:16px; color:var(--ink); }
+.home-board .pulse-grid small,main[data-sport] .pulse-grid small { font-size:13px; color:var(--muted-ink); }
+.home-board .hub-games-layout { margin-top:10px; }
+.home-board .hub-games-layout circle:first-child { stroke:#fffef8; }
+.home-board .hub-games-layout circle:nth-child(2) { stroke:var(--tone); }
+.home-board .hub-games-layout text { fill:var(--ink); }
+.home-board .hub-games-layout svg { width:88px; height:88px; flex-basis:88px; }
+
+/* League dashboards and the weekly column */
+.scoreboard-hero { grid-template-columns:auto 1fr auto; padding:30px 0; gap:26px; }
+.scoreboard-hero .sport-mark { width:clamp(100px,10vw,142px); color:var(--tone); transform:rotate(-8deg); }
+.scoreboard-hero h1, .weekly-article-heading h1 { font:900 clamp(46px,5.8vw,84px)/.98 var(--headline); text-transform:uppercase; letter-spacing:-.018em; }
+.scoreboard-hero h1 em { font-style:italic; color:var(--tone); }
+.scoreboard-hero p:last-child { color:var(--muted-ink); margin:0; }
+.league-intro a, .weekly-back, .weekly-deck, .weekly-method summary, .weekly-team-stats summary, .weekly-team-stats dd,.weekly-signoff a { color:var(--tone); }
+.scoreboard-hero .hero-score { background:var(--tint); border:1px solid var(--tone); border-radius:9px; box-shadow:4px 4px 0 var(--tone); gap:4px; margin:0 6px 6px 0; }
+.hero-score span,.hero-score small { color:var(--ink); font-weight:800; }
+.hero-score strong { color:var(--tone); font:900 62px/1 var(--headline); }
+.weekly-rankings-link { background:var(--ink); border:0; border-left:7px solid var(--gold); border-radius:7px; padding:12px 20px; }
+.weekly-rankings-link div>span, .weekly-rankings-link a span { color:var(--gold); }
+.weekly-rankings-link a { color:var(--paper); font-size:20px; }
+.weekly-rankings-link small { color:var(--paper); }
+main[data-sport] { --league-border:var(--rule); --league-muted:var(--muted-ink); }
+.league-tabs { border-radius:8px 8px 0 0; overflow:hidden; }
+.league-tabs button.active { background:var(--ink); border-bottom-color:var(--gold); }
+.controls { border-radius:0 0 8px 8px; min-height:56px; font-size:14px; }
+.controls>div>button { background:var(--tone); border-color:var(--tone); }
+main[data-sport] .league-pulse { border:0; padding:0!important; background:transparent; }
+main[data-sport] .pulse-heading h2,.weekly-takeaways h2 { font:900 34px/1.1 var(--headline); text-transform:uppercase; }
+main[data-sport] .pulse-grid article { background:#fffef9; border-radius:8px; border-top:3px solid var(--tone); }
+main[data-sport] .pulse-grid strong { font-size:40px; }
+main[data-sport] :is(.data-panel,.compare-card,.league-mvp-grid>article,.player-leader-card,.division-standings article,.playoff-section) { border-radius:8px; }
+main[data-sport] .league-mvp-section :is(.panel-title,article>.section-heading) { background:var(--tint); }
+.weekly-column { max-width:890px; }
+.weekly-article-heading { border-bottom:2px solid var(--ink); }
+.weekly-article-heading h1 { font-size:clamp(42px,5.4vw,72px); }
+.weekly-introduction, .weekly-team-take { line-height:1.65; }
+.weekly-takeaways { background:var(--tint); border-left-color:var(--tone); border-radius:6px; margin:24px 0 6px; }
+.weekly-team-heading h2 { font-size:clamp(22px,2.4vw,32px); line-height:1.15; }
+.weekly-rank { background:var(--ink); color:white; font:italic 900 32px/1 var(--headline); border-radius:6px; }
+.weekly-team-story:first-child .weekly-rank { background:var(--gold); color:var(--ink); }
+.weekly-team-stats,.weekly-method { border:1px solid var(--rule); border-radius:8px; background:#fffef9; }
+.weekly-team-stats summary:hover,.weekly-method:hover { background:var(--tint); }
+.weekly-team-story { border-color:var(--rule); }
+.weekly-team-stats dd { overflow-wrap:anywhere; }
+
+@media(max-width:1100px) {
+  .leaders-strip { grid-template-columns:repeat(4,1fr); }
+  .strip-heading { grid-column:1/-1; padding:8px 16px; gap:8px; }
+  .strip-heading div { display:flex; align-items:center; flex-direction:row-reverse; gap:14px; }
+  .strip-heading h2 { margin:0; font-size:22px; }
+  .strip-heading svg { width:20px; height:20px; }
+  .home-board .pulse-grid article { padding:16px; }
+  .home-board .hub-games-layout { gap:8px; }
+  .home-board .hub-games-layout svg { width:65px; height:65px; flex-basis:65px; }
+  .rundown-copy { padding:0; }
+  .rundown-copy p:last-child { max-width:335px; }
+  .site-header .brand b { font-size:23px; }
+  .site-header .header-status { font-size:11px; }
+}
+@media(max-width:900px) {
+  .header-desktop-navigation .header-status { display:none; }
+  .header-desktop-navigation .league-nav { margin-right:0; }
+  .rundown { grid-template-columns:42% 58%; }
+  .rundown h1 { font-size:8.4vw; }
+  .issue-date { font-size:10px; letter-spacing:.08em; }
+  .rundown-copy p:last-child { font-size:14px; }
+  .scoreboard-hero .sport-mark { display:none; }
+  .scoreboard-hero { grid-template-columns:1fr auto; }
+}
+@media(max-width:760px) {
+  main,main.hub-page { padding-inline:16px!important; }
+  .site-header { height:66px; padding:0; clip-path:none; box-shadow:none; }
+  .site-header::before { content:""; position:absolute; inset:0 -16px; background:var(--ink); z-index:-1; }
+  .site-header .brand b { font-size:22px; }
+  .site-header .brand small { font-size:8px; letter-spacing:.12em; }
+  .header-mobile-panel { left:-16px; right:-16px; border-color:var(--gold); background:var(--ink); }
+  .header-mobile-panel .league-nav { margin:0; }
+  .rundown { display:flex; flex-direction:column; gap:12px; padding:22px 0 12px; }
+  .rundown-copy { text-align:center; }
+  .issue-date { justify-content:center; margin-bottom:8px; letter-spacing:.1em; }
+  .issue-date::before { width:25px; height:8px; }
+  .rundown h1 { font-size:clamp(33px,10.6vw,69px); margin:0 auto 11px; line-height:1; }
+  .rundown em { display:inline; }
+  .rundown-copy p:last-child { max-width:395px; margin:auto; font-size:14px; line-height:1.4; }
+  .rundown-art { max-width:460px; }
+  .leaders-strip { grid-template-columns:repeat(2,1fr); }
+  .leaders-strip a { padding:12px; border-bottom:1px solid #ffffff35; }
+  .leaders-strip span { font-size:10px; letter-spacing:.06em; }
+  .leaders-strip small { font-size:12px; }
+  .hub-page .home-board { margin:23px 0; }
+  .home-board .pulse-heading { display:block; }
+  .board-title { gap:8px; margin-bottom:4px; }
+  .board-title .sport-mark { height:36px; width:36px; }
+  .board-title h2 { font-size:28px!important; }
+  .hub-league-links { gap:6px 14px; justify-content:space-between; flex-wrap:wrap; }
+  .hub-league-links a { font-size:12px!important; gap:3px; padding:4px 0; }
+  .hub-league-links svg { width:14px; height:14px; }
+  .home-board .pulse-grid article:nth-child(odd) { border-left:none; }
+  .home-board .pulse-grid article:nth-child(n+3) { border-top:1px solid var(--rule); }
+  .home-board .pulse-grid article>span { font-size:10px; letter-spacing:.04em; gap:5px; }
+  .home-board .pulse-grid b { font-size:14px!important; }
+  .home-board .pulse-grid small { font-size:12px; }
+  .home-board .hub-games-layout { flex-direction:row; align-items:center; flex-wrap:wrap; }
+  .home-board .hub-games-layout svg { width:56px; height:56px; flex-basis:56px; }
+  .home-board .hub-games-layout div { flex:1; min-width:76px; }
+  .home-board .hub-games-layout small:last-child { display:none; }
+  .scoreboard-hero { min-height:0; padding:24px 0; gap:12px; }
+  .scoreboard-hero h1 { font-size:clamp(34px,8vw,50px); }
+  .scoreboard-hero .eyebrow { font-size:10px; letter-spacing:.08em; }
+  .scoreboard-hero .hero-score { width:84px; height:100px; padding:6px; }
+  .hero-score strong { font-size:36px; }
+  .hero-score span, .hero-score small { font-size:8px; letter-spacing:.04em; text-align:center; }
+  .weekly-rankings-link { gap:4px; padding:12px 16px; }
+  .weekly-rankings-link a { font-size:17px; }
+  .controls { font-size:12px; align-items:center; }
+  .controls .control-actions { width:auto; margin-left:auto; }
+  .weekly-takeaways { padding:16px; }
+  .weekly-deck { font-size:21px; }
+  .weekly-introduction, .weekly-team-take { font-size:16px; }
+  .weekly-team-stats summary { padding:12px; font-size:13px; }
+}
+
+.scoring-pace { max-width:720px; font-size:16px; line-height:1.5; margin:0 0 8px; color:var(--muted-ink); text-wrap:pretty; }
+.scoring-pace strong { color:var(--ink); }
+.league-intro summary,.team-directory summary { width:fit-content; padding:6px 0; cursor:pointer; color:var(--tone); font-size:14px; font-weight:800; }
+.league-intro summary:hover,.team-directory summary:hover { text-decoration:underline; }
+.league-intro nav,.team-directory nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:4px 16px; margin-top:10px; }
+.league-intro a,.team-directory a { padding:8px 0; text-decoration:none; border-bottom:1px solid var(--rule); color:var(--ink); font-size:14px; }
+.league-intro a::first-letter { text-transform:uppercase; }
+.league-intro a:hover,.team-directory a:hover { color:var(--tone); text-decoration:underline; }
+.team-directory { margin-top:14px; }
+.team-directory nav { grid-template-columns:repeat(auto-fit,minmax(245px,1fr)); }
+.team-directory a { display:flex; justify-content:space-between; align-items:center; }
+.team-directory b { color:var(--tone); }
+.weekly-team-story:target .weekly-rank { background:var(--gold); color:var(--ink); }
+.scoreboard-hero:has(details[open]) { align-items:start; }
+@media(max-width:760px) {
+  .scoring-pace { font-size:14px; }
+  .scoreboard-hero { grid-template-columns:minmax(0,1fr) auto; }
+  .league-intro nav { grid-template-columns:1fr; }
+  .strip-heading span { letter-spacing:0; }
+  .leaders-strip small { font-size:11px; }
+  .league-tabs button svg { flex-shrink:0; }
+  main[data-sport] .league-tabs { display:grid; grid-template-columns:1.2fr 1fr 1fr; }
+  main[data-sport] .league-tabs button { padding-inline:4px; gap:5px; height:auto; line-height:1.2; }
+  main[data-sport="mlb"] .league-tabs { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  main[data-sport="mlb"] .league-tabs button:nth-child(n+3) { border-top:1px solid var(--rule); }
+  .home-board .pulse-grid b,.rundown-copy p { text-wrap:balance; }
+  .weekly-team-stats dl { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:400px) {
+  main[data-sport]:not([data-sport="mlb"]) .league-tabs svg { display:none; }
+  .leaders-strip small { display:flex; gap:4px; flex-wrap:wrap; }
+}
+@media(max-width:370px) {
+  .strip-heading span { font-size:9px; }
+  .strip-heading h2 { font-size:18px; }
+  .strip-heading { padding:8px; }
+  .leaders-strip a { padding:10px 8px; }
+  .hub-league-links a { font-size:11px!important; }
+  .hub-league-links { gap:6px; }
+}
+@media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto} }
+.leaders-strip small b { font-weight:400; white-space:nowrap; }

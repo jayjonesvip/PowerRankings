@@ -1,4 +1,7 @@
 "use client";
+import { ScoringPace } from "@/components/scoring-pace";
+import { SportMark } from "@/components/sport-mark";
+
 import { useEffect, useState } from "react";
 import { RefreshCw } from "lucide-react";
 import { PlayerLeaders } from "@/components/player-leaders";
@@ -11,6 +14,15 @@ import { LeagueTabs } from "@/components/league-tabs";
 import { WeeklyRankingsLink } from "@/components/weekly-rankings-link";
 import { validateBasketballSnapshot, type BasketballSnapshot } from "@/lib/nba-model";
 const base=process.env.NEXT_PUBLIC_BASE_PATH||"";
+import { LeagueSectionLinks } from "@/components/league-section-links";
+const NBA_SECTIONS = [
+  {id:"league-stats",label:"league stats",view:"dashboard" as const},
+  {id:"scoring-breakdown",label:"scoring breakdown",view:"dashboard" as const},
+  {id:"league-mvps",label:"MVP race",view:"dashboard" as const},
+  {id:"division-standings",label:"conference standings",view:"standings" as const},
+  {id:"playoff-picture",label:"playoff picture",view:"standings" as const},
+  {id:"player-leaders",label:"player leaders",view:"stats" as const},
+];
 export default function BasketballPage({initialData}:{initialData:BasketballSnapshot}) {
   const [data,setData]=useState(initialData),[view,setView]=useState<"dashboard"|"standings"|"stats">("dashboard");
   const [loading,setLoading]=useState(false),[error,setError]=useState("");
@@ -30,7 +42,9 @@ export default function BasketballPage({initialData}:{initialData:BasketballSnap
   const bestRecord=Math.max(...played.map(t=>t.winPercentage));
   return <main data-sport="nba">
     <header className="site-header"><a className="brand" href={`${base}/`} aria-label="League Snapshot home"><img className="brand-mark" src={`${base}/league-snapshot-logo.png`} alt="League Snapshot logo" width="52" height="52"/><span><b>League Snapshot</b><small>NBA LEAGUE SNAPSHOT</small></span></a><HeaderNavigation><nav className="league-nav" aria-label="Leagues">{["nfl","nhl","mlb","nba"].map(s=><a key={s} href={`${base}/${s}/`} aria-current={s==="nba"?"page":undefined}>{s.toUpperCase()}</a>)}</nav><div className="header-status">Hourly snapshot · {new Date(data.updatedAt).toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})} ET</div></HeaderNavigation></header>
-    <section className="scoreboard-hero"><div><p className="eyebrow">{data.seasonLabel} · Regular season</p><h1>NBA Snapshot<br/><em>The season by the numbers</em></h1><p>Conference standings, player leaders, and the MVP race.</p></div><div className="hero-score nhl-games-count"><span>FINAL GAMES</span><strong>{data.completedGames}</strong><small>Regular season</small></div></section>
+    <section className="scoreboard-hero"><SportMark league="nba"/><div><p className="eyebrow">{data.seasonLabel} · Regular season</p><h1>NBA <em>Snapshot</em></h1>
+      <ScoringPace unit="points" teams={played.map(t => ({name:t.name,games:t.gamesPlayed,scored:t.pointsFor}))} />
+      <LeagueSectionLinks sections={NBA_SECTIONS} onViewChange={setView}/></div><div className="hero-score nhl-games-count"><span>GAMES PLAYED</span><strong>{data.completedGames}</strong><small>Regular season</small></div></section>
     <WeeklyRankingsLink league="nba"/>
     <LeagueTabs label="NBA sections" view={view} onChange={setView} tabs={[{view:"dashboard",label:"NBA Snapshot"},{view:"standings",label:"Standings"},{view:"stats",label:"Stats"}]}/>
     <div className="controls"><span>{data.seasonLabel} NBA · Regular season</span><div className="control-actions"><button onClick={load} disabled={loading}><RefreshCw size={16} className={loading?"spin":""}/>Refresh</button></div></div>

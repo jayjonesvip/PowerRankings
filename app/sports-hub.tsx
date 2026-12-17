@@ -1,4 +1,6 @@
 "use client";
+import { SportMark } from "@/components/sport-mark";
+
 import { HeaderNavigation } from "@/components/header-navigation";
 
 import { snapshotUpdatedAt, publishedNflSeason } from "@/lib/local-data";
@@ -14,7 +16,7 @@ function LeagueHeading({ league }: { league: "nfl" | "nhl" | "mlb" | "nba" }) {
   const name = league.toUpperCase();
   const path = (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/" + league + "/";
   return <div className="pulse-heading">
-    <div><p className="eyebrow">Regular season</p><h2>{name} highlights</h2></div>
+    <div className="board-title"><SportMark league={league}/><h2>{name} highlights</h2></div>
     <div className="hub-league-links">
       <a href={path}>{name} standings and stats <ArrowRight /></a>
       <a href={path + "power-rankings/"}>{name} power rankings <ArrowRight /></a>
@@ -29,10 +31,10 @@ function GamesDonut({played,total,label}:{played:number|null;total:number;label:
 }
 
 
-export default function SportsHub({ initial, initialHockey, initialBaseball, initialBasketball }: { initial: Awaited<ReturnType<typeof import("@/lib/build-snapshot").buildNflSnapshot>>; initialHockey: HockeySnapshot; initialBaseball: BaseballSnapshot; initialBasketball: BasketballSnapshot }) {
+export default function SportsHub({ children, initial, initialHockey, initialBaseball, initialBasketball }: { children: React.ReactNode; initial: Awaited<ReturnType<typeof import("@/lib/build-snapshot").buildNflSnapshot>>; initialHockey: HockeySnapshot; initialBaseball: BaseballSnapshot; initialBasketball: BasketballSnapshot }) {
   const [nflComplete,setNflComplete] = useState(initial.seasonComplete);
   const [snapshot, setSnapshot] = useState<SeasonSnapshot | null>(initial.snapshots.at(-1) ?? null);
-  const [updatedAt, setUpdatedAt] = useState<Date | null>(() => new Date(initial.updatedAt));
+  const [nflUpdatedAt, setUpdatedAt] = useState(() => new Date(initial.updatedAt));
   const [, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [basketball, setBasketball] = useState(initialBasketball);
@@ -95,6 +97,8 @@ export default function SportsHub({ initial, initialHockey, initialBaseball, ini
     };
   }, [snapshot]);
 
+  const updatedAt = new Date(Math.max(nflUpdatedAt.getTime(), Date.parse(baseball.updatedAt),
+    Date.parse(basketball.updatedAt), hockey ? Date.parse(hockey.updatedAt) : 0));
   const playedHockey = hockey?.teams.filter(t=>t.gamesPlayed>0) ?? [];
   const nhlScoring = [...playedHockey].sort((a,b)=>b.goalsFor/b.gamesPlayed-a.goalsFor/a.gamesPlayed)[0];
   const nhlDefense = [...playedHockey].sort((a,b)=>a.goalsAgainst/a.gamesPlayed-b.goalsAgainst/b.gamesPlayed)[0];
@@ -111,24 +115,30 @@ export default function SportsHub({ initial, initialHockey, initialBaseball, ini
         <HeaderNavigation><nav className="league-nav" aria-label="Leagues"><a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/nfl/`}>NFL</a><a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/nhl/`}>NHL</a><a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/mlb/`}>MLB</a><a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/nba/`}>NBA</a></nav>
         <div className="header-status"><span className="live-dot" /> Hourly snapshot<span className="divider" />{updatedAt ? `Updated ${updatedAt.toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" })} ET` : "Loading"}</div></HeaderNavigation></header>
 
-      <section className="hub-hero">
-        <div><p className="eyebrow">Standings, standouts, and the numbers behind every league</p><h1>League Snapshot.<br /><em>Every league. In focus.</em></h1><p className="hub-intro">Explore the <a href="#nfl-board">NFL snapshot</a>, <a href="#nhl-board">NHL snapshot</a>, <a href="#mlb-board">MLB regular season</a>, and <a href="#nba-board">NBA snapshot</a>. Compare player leaders, track the playoff picture, and read Jay’s weekly power rankings.</p></div>
-        <div className="hub-live-mark"><span>CURRENT SNAPSHOT</span><b>4</b><small>LEAGUES TRACKED</small></div>
+      <section className="rundown">
+        <div className="rundown-copy">
+          <p className="issue-date">{updatedAt?.toLocaleDateString("en-US", { timeZone: "America/New_York", weekday:"long", month:"long", day:"numeric", year:"numeric" })}</p>
+          <h1>The daily <em>rundown</em></h1>
+          <p>See who’s climbing, compare the league leaders, and find out where your team stands.</p>
+        </div>
+        <img className="rundown-art" src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/rundown.webp"} width="1774" height="887" fetchPriority="high" alt="" />
       </section>
+
+      {children}
 
       {error ? <div className="hub-alert"><span>Live NFL data is temporarily unavailable. Open the NFL dashboard to retry.</span><button onClick={() => load()}><RefreshCw />Retry</button></div> : null}
 
-      <section className="league-pulse" id="nfl-board">
+      <section className="league-pulse home-board" id="nfl-board">
         <LeagueHeading league="nfl" />
         <div className="pulse-grid">
           <article><span><TrendingUp />Biggest mover</span><strong>{pulse.mover ? `${pulse.mover.movement > 0 ? "+" : ""}${pulse.mover.movement}` : "—"}</strong><b>{pulse.mover?.name ?? "Updating"}</b><small>spots since last week</small></article>
-          <article><span><Activity />Best offense</span><strong>{pulse.offense?.components.offense.toFixed(1) ?? "—"}</strong><b>{pulse.offense?.name ?? "Updating"}</b><small>offensive grade</small></article>
-          <article><span><Shield />Best defense</span><strong>{pulse.defense?.components.defense.toFixed(1) ?? "—"}</strong><b>{pulse.defense?.name ?? "Updating"}</b><small>defensive grade</small></article>
+          <article><span><Activity />Best offense</span><strong>{pulse.offense?.components.offense.toFixed(1) ?? "—"}</strong><b>{pulse.offense?.name ?? "Updating"}</b><small>offense grade out of 100</small></article>
+          <article><span><Shield />Best defense</span><strong>{pulse.defense?.components.defense.toFixed(1) ?? "—"}</strong><b>{pulse.defense?.name ?? "Updating"}</b><small>defense grade out of 100</small></article>
           <GamesDonut played={snapshot?.completedGames ?? null} total={nflComplete ? (snapshot?.completedGames ?? 272) : 272} label="NFL regular season" />
         </div>
       </section>
 
-      <section className="league-pulse" id="nhl-board">
+      <section className="league-pulse home-board" id="nhl-board">
         <LeagueHeading league="nhl" />
         <div className="pulse-grid">
           <article><span><Activity />Best scoring</span><strong>{nhlScoring ? (nhlScoring.goalsFor/nhlScoring.gamesPlayed).toFixed(2) : "—"}</strong><b>{nhlScoring?.name ?? "No games yet"}</b><small>goals per game</small></article>
@@ -137,7 +147,7 @@ export default function SportsHub({ initial, initialHockey, initialBaseball, ini
           <GamesDonut played={hockey?.completedGames ?? null} total={hockey?.games.length ?? 0} label="NHL regular season" />
         </div>
       </section>
-      <section className="league-pulse" id="mlb-board">
+      <section className="league-pulse home-board" id="mlb-board">
         <LeagueHeading league="mlb" />
         <div className="pulse-grid">
           <article><span><Activity />Best hitting</span><strong>{mlbHitting[0]?.battingAverage.toFixed(3).replace(/^0/,"") ?? "—"}</strong><b>{mlbHitting.map(t=>t.name).join(" / ") || "No games yet"}</b><small>team batting average</small></article>
@@ -146,7 +156,7 @@ export default function SportsHub({ initial, initialHockey, initialBaseball, ini
           <GamesDonut played={baseball.completedGames} total={baseball.seasonComplete ? baseball.completedGames : 2430} label={`${baseball.season} MLB regular season`} />
         </div>
       </section>
-      <section className="league-pulse" id="nba-board">
+      <section className="league-pulse home-board" id="nba-board">
         <LeagueHeading league="nba" />
         <div className="pulse-grid">
           <article><span><Activity />Best scoring</span><strong>{nbaOffense ? (nbaOffense.pointsFor/nbaOffense.gamesPlayed).toFixed(1) : "—"}</strong><b>{nbaOffense?.name ?? "No games yet"}</b><small>points per game</small></article>
@@ -156,7 +166,7 @@ export default function SportsHub({ initial, initialHockey, initialBaseball, ini
         </div>
       </section>
 
-      <footer><span>Unofficial league analysis using ESPN, NHL and MLB data. Regular season only.</span><span>New sports join the board as their seasons begin.</span></footer>
+      <footer><span>Unofficial league analysis using ESPN, NHL and MLB data. Regular season only.</span><span>Stats refresh hourly. Jay’s rankings come out on Tuesdays.</span></footer>
     </main>
   );
 }

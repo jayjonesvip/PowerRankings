@@ -46,6 +46,15 @@ if (!nhlHtml.includes('id="division-standings"') || nhlHtml.includes('id="rankin
     hockey.teams.some(team => !nhlHtml.includes(team.name))) throw new Error("NHL standings must be prerendered");
 
 const hubHtml = await htmlText("out/index.html");
+await access("out/rundown.webp");
+if (!hubHtml.includes('class="leaders-strip"') || !hubHtml.includes("rundown.webp")) throw new Error("Missing home illustration or weekly leaders");
+for (const league of ["nfl","nhl","mlb","nba"]) {
+  const dashboard = await htmlText(`out/${league}/index.html`);
+  if (!dashboard.includes("Jump to a stat")) throw new Error(`Missing shortcuts on ${league}`);
+  for (const [,id] of dashboard.matchAll(/<a href="#([^"]+)"/g)) {
+    if (!dashboard.includes(`id="${id}"`)) throw new Error(`Broken ${league} shortcut to ${id}`);
+  }
+}
 if (!hubHtml.includes("NFL") || !hubHtml.includes("NHL") || hubHtml.includes("Loading league snapshot")) throw new Error("Home snapshot missing");
 console.log("Rendered league standings, rankings, stats and MVP explanations verified without JavaScript");
 
@@ -117,8 +126,9 @@ for (const league of ["nfl", "nhl", "mlb", "nba"]) {
   const article = await htmlText(`out/${league}/power-rankings/index.html`);
   if (/â[€€“™]|Ã/.test(article)) throw new Error("Broken weekly article text encoding");
   if (!article.includes("jays-logo.png") || !article.includes("Power Rankings") || !article.includes("weekly-column") || article.includes("Refresh")) throw new Error(`Invalid weekly column: ${league}`);
-  if (league !== "nba") {
+  if (league !== "nba" || article.includes("Rankings as of")) {
     const post = JSON.parse(await readFile(`content/power-rankings/${league}.json`, "utf8"));
+    if (post.ready && (!hubHtml.includes(post.teams[0].name) || !article.includes("Find your team"))) throw new Error(`Missing weekly leader or team directory for ${league}`);
     if (post.ready && ((article.match(/class="weekly-team-story"/g) ?? []).length!==post.teams.length || !article.includes("Rankings as of") || !article.includes('class="weekly-team-stats"'))) throw new Error(`Weekly rankings must be prerendered with expandable stats: ${league}`);
     for (const team of post.teams) if (!article.includes(team.name)) throw new Error("Weekly ranked team missing");
   }

@@ -28,15 +28,18 @@ export function LeagueSectionLinks<V extends string>({ sections, onViewChange }:
     observer.observe(document.body, { childList: true, subtree: true });
     return () => observer.disconnect();
   }, [target]);
-  return <p className="hero-copy league-intro">Explore {sections.map((section, index) => <span key={section.id}>
-    {index ? index === sections.length - 1 ? ", and " : ", " : ""}
-    <a href={`#${section.id}`} onClick={event => {
+  return <details className="league-intro">
+    <summary>Jump to a stat</summary>
+    <nav aria-label="Stat shortcuts">{sections.map(section =>
+    <a key={section.id} href={`#${section.id}`} onClick={event => {
       event.preventDefault();
+      event.currentTarget.closest("details")?.removeAttribute("open");
       onViewChange(section.view);
       window.history.pushState(null, "", `#${section.id}`);
       setTarget(null);
       // Repeated clicks must also jump back to the same section.
       requestAnimationFrame(() => setTarget(section.id));
     }}>{section.label}</a>
-  </span>)}—all from the latest snapshot.</p>;
+    )}</nav>
+  </details>;
 }
