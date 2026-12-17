@@ -8,8 +8,8 @@
   "publishedAt": "2026-12-17T14:17:25.726Z",
   "asOf": "2026-12-15T14:00:00.000Z",
   "completedGames": 380,
-  "headline": "At No. 1: San Antonio Spurs",
-  "introduction": "The No. 1 spot belongs to San Antonio Spurs on this week’s board. Here’s how all 30 teams stack up, based on 380 completed regular-season games. Read the quick take for each team, then open the numbers if you want to dig deeper.",
+  "headline": "The Sixers and Grizzlies are both 18–9. Why are they six spots apart?",
+  "introduction": "Here’s a lunch-table trivia question. Two teams have won 18 of 27 games. One is sixth in my rankings. The other just fell out of the top 10. How much trouble can a calculator get me into?\n\nMemphis outscores opponents by 7.3 points a night. Philadelphia gives up one more than it scores. Scoring margin counts for 40% of my index, and that’s the entire difference between the Grizzlies at No. 6 and the Sixers at No. 12. Philly’s 0–3 week cost it four spots.\n\nMiami grabbed the opening. The Heat beat Cleveland by 50, then beat New York and Chicago by 11 points combined. Turns out they can do suspense, too. A 3–0 week took Miami from No. 11 to No. 7.\n\nMinnesota passed Houston for second. San Antonio still leads at 21–5 and plus-10.5 points a game. I suspect the Spurs are fine with the calculator.",
   "methodology": "Jay’s NBA Index: win percentage 60%, scoring margin per game 40%. Margin uses a bounded curve centered on zero (10-point scale). This standings-only model does not adjust for pace, opponent strength or recent form. Every team needs five regular-season games.",
   "teams": [
     {

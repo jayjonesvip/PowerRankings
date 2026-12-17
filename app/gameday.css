@@ -231,3 +231,23 @@ main[data-sport] .league-mvp-section :is(.panel-title,article>.section-heading) 
 }
 @media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto} }
 .leaders-strip small b { font-weight:400; white-space:nowrap; }
+
+/* The weekly column opens with the story behind the rankings. */
+.weekly-article-heading h1 { text-wrap:balance; line-height:1.02; font-size:clamp(40px,5.1vw,68px); }
+.weekly-article-heading .eyebrow { line-height:1.5; }
+.weekly-article-heading .weekly-score { white-space:nowrap; }
+.weekly-introduction { max-width:71ch; font:normal 20px/1.6 Georgia, "Times New Roman", serif; }
+.weekly-introduction p { margin:0 0 1em; text-wrap:pretty; }
+.weekly-introduction p:first-child { font-size:1.13em; line-height:1.45; }
+.weekly-takeaways .move-row { display:grid; grid-template-columns:150px 1fr; align-items:baseline; padding:10px 0; gap:5px 14px; font-size:14px; }
+.move-row + .move-row { border-top:1px solid #11284026; }
+.move-row div { display:flex; flex-wrap:wrap; gap:8px 18px; }
+.move-row a { color:var(--ink); text-decoration:none; }
+.move-row a:hover { text-decoration:underline; text-underline-offset:3px; }
+.move-row b { margin-left:3px; color:var(--tone); white-space:nowrap; font-weight:800; }
+@media(max-width:640px) {
+  .weekly-introduction { font-size:18px; line-height:1.5; }
+  .weekly-takeaways .move-row { grid-template-columns:1fr; }
+  .move-row div { flex-direction:column; }
+  .move-row a { display:flex; justify-content:space-between; padding:3px 0; }
+}

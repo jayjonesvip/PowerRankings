@@ -124,6 +124,14 @@ The hourly Actions workflow runs `pnpm data:refresh:mlb` to fetch MLB regular-se
 
 ## Weekly power rankings columns
 
+### Editing the opening article
+
+Edit [Jay’s stored prompt](prompts/weekly-column.md) to change the voice and story selection. After a successful Pages deployment that published new editions, [Write weekly ranking columns](.github/workflows/weekly-columns.yml) sends the new leagues together to GitHub Copilot. It uses frozen team stats and the previous published edition from Git history. Ordinary hourly refreshes skip generation. Manual runs generate a preview artifact for all ready leagues and never publish it. Both use the repository owner’s Copilot allowance.
+
+The writer has read-only repository access. A separate job checks the revision, article shape, leader mention and numeric values before updating only the headline and introduction and requesting a Pages refresh. These checks cannot verify every claim in prose. If generation fails or a draft is rejected, the statistical opening stays online. To correct an opening, edit those two fields in the corresponding league JSON under `content/power-rankings/`. Separate paragraphs with `\n\n`.
+
+### Schedule and data
+
 `/nfl/power-rankings/`, `/nhl/power-rankings/`, `/mlb/power-rankings/`, and `/nba/power-rankings/` are static, portrait-branded weekly columns, separate from the hourly league snapshots. NFL/NHL keep their existing statistical ranking models; MLB blends record, run differential, batting average, and ERA. NHL, MLB, and NBA need five games per team; NBA uses the ESPN regular-season standings pipeline described below.
 
 A Tuesday 9 AM `America/New_York` trigger runs alongside the hourly sync. The publisher only replaces an existing edition during Tuesday’s publication window and at most once per weekly slot. This follows [GitHub’s timezone-aware schedule support](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule), including daylight saving time. Actual completion depends on runner availability and sync/build duration; a later Tuesday hourly run can recover a missed trigger. Unready leagues do not displace published editions, and final regular-season editions remain until a qualifying new season.

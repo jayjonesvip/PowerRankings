@@ -5,7 +5,7 @@ import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { stripVTControlCharacters } from "node:util";
 import { validateWeeklyPost } from "../lib/weekly-rankings.ts";
-import { rankingChanges } from "../lib/weekly-column.ts";
+import { rankingChanges, resultsSince } from "../lib/weekly-column.ts";
 
 const git = (...args) => execFileSync("git", args, {encoding:"utf8"}).trim();
 const file = league => `content/power-rankings/${league}.json`;
@@ -24,25 +24,30 @@ function previousEdition(current) {
 export function columnFacts(post, previous) {
   const movements = rankingChanges(post.teams);
   const byId = new Map(previous?.teams.map(t=>[t.id,t]) ?? []);
-  const focus = new Set([...post.teams.slice(0,3),...Object.values(movements).flat()]);
+  const [leader,runnerUp] = post.teams;
+  const homers = team => Number(team.stats.find(s=>s.label==="Home runs")?.value);
   return {
     edition:post.slot, final:post.seasonComplete, asOf:post.asOf, week:post.week,
     priorEdition:previous?.slot ?? null, games:post.completedGames, method:post.methodology,
+    leadInIndexPoints:+(leader.score-runnerUp.score).toFixed(1),
+    homeRunGapBetweenTopTwo:post.league==="mlb" ? Math.abs(homers(leader)-homers(runnerUp)) : undefined,
     ...Object.fromEntries(Object.entries(movements).map(([key,group])=>[key,group.map(t=>t.name)])),
     teams:post.teams.map(t=>{
       const old=byId.get(t.id);
       if (old && old.rank-t.rank!==t.movement) throw new Error("Prior edition does not match movement");
       return { name:t.name, abbreviation:t.abbreviation, rank:t.rank, record:t.record,
         priorRank:old?.rank, priorRecord:old?.record, index:+t.score.toFixed(1),
-        stats:focus.has(t) ? Object.fromEntries(t.stats.slice(2).map(s=>[s.label,s.value])) : undefined,
-        latestFirst:focus.has(t) ? t.recent : undefined };
+        movement:t.movement, recordSincePrior:resultsSince(t,previous?.teams??[]),
+        stats:Object.fromEntries(t.stats.slice(2).map(s=>[s.label,s.value])),
+        latestFirst:t.recent };
     }),
   };
 }
 
 // The CLI may add a version notice, code fences or a footer even in silent mode.
 export function parseReply(reply) {
-  const raw=stripVTControlCharacters(reply);
+  // The terminal renderer hard-wraps at spaces, including inside JSON strings.
+  const raw=stripVTControlCharacters(reply).replace(/[ \t]*[\r\n]+\s*/g," ");
   const result={};
   for (const match of raw.matchAll(/"(nba|nfl|nhl|mlb)"\s*:\s*\{/gi)) {
     const start=match.index+match[0].length-1;
@@ -66,9 +71,12 @@ export function checkedCopy(copy, facts) {
   if (text.length>2200 || /[<>`]|https?:|www\.|\[.+\]\(|##|\*\*/i.test(text) || /[\r\n]/.test(copy.headline)) throw new Error("Invalid article text");
   // Model prose is never allowed to edit the ranking data or supply arbitrary links.
   const stats=JSON.stringify(facts);
-  const numbers=s=>s.match(/\d+(?:\.\d+)?/g)??[];
-  const allowed=new Set([...numbers(stats),"10","1","2","3","4","5","100"]);
+  const numbers=s=>(s.match(/\d+(?:\.\d+)?|\.\d+/g)??[]).map(Number);
+  const allowed=new Set([...numbers(stats),10,1,2,3,4,5,100]);
   if (numbers(text.replace(/(\d),(?=\d{3}\b)/g,"$1")).some(n=>!allowed.has(n))) throw new Error("Unverified number");
+  const scores=s=>s.replaceAll("-","–").match(/\b\d+–\d+(?:–\d+)?\b/g)??[];
+  const records=new Set(facts.teams.flatMap(t=>scores(JSON.stringify([t.record,t.priorRecord,t.recordSincePrior,t.latestFirst]))));
+  if (scores(text).some(score=>!records.has(score))) throw new Error("Unverified record or game score");
   const leader=facts.teams[0].name.split(" ");
   if(![leader[0],leader.at(-1)].some(n=>text.includes(n))) throw new Error("Missing league leader");
   return {headline:copy.headline.trim(),introduction};

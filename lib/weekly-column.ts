@@ -19,14 +19,14 @@ export function rankingChanges(teams: WeeklyTeam[]) {
 }
 
 // A record change is meaningful only across two snapshots of the same season.
-function resultsSince(team: WeeklyTeam, previous: WeeklyTeam[]) {
+export function resultsSince(team: WeeklyTeam, previous: WeeklyTeam[]) {
   const prior = previous.find(t => t.id===team.id);
   if (!prior) return null;
   const [wins,losses,extra=0] = team.record.split("–").map(Number);
   const [w,l,e=0] = prior.record.split("–").map(Number);
   const delta = [wins-w,losses-l,extra-e];
   if (delta.some(n => !Number.isInteger(n) || n<0) || !delta.some(Boolean)) return null;
-  if (!extra && !team.record.split("–")[2]) delta.pop();
+  if (team.record.split("–").length===2) delta.pop();
   return delta.join("–");
 }
 
@@ -81,16 +81,16 @@ export function writeWeeklyColumn(league: RankingLeague, teams: WeeklyTeam[], pr
     const lead = entrants.length ? (mover.rank<10
       ? `The ${mover.name} could have stopped at No. 10. Apparently that was too modest.`
       : `The ${mover.name} got the last seat in the top 10. It counts just as much as the other nine.`)
-      : `Same ten teams, different seating chart. The ${mover.name} made the biggest move up${risers.length>1 ? " in a tie" : ""}.`;
+      : `Nobody left the top 10. The ${mover.name} ${risers.length>1 ? "tied for" : "made"} the biggest jump on the board.`;
     headline = first.movement && first.movement>0 ? `The ${first.name} take over at No. 1`
       : entrants.length ? `The ${mover.name} break into the top 10 at No. ${mover.rank}`
       : `The ${mover.name} climb ${places(rise)} to No. ${mover.rank}`;
-    const move = `They ${record ? "went "+record+" and " : ""}climbed from No. ${before(mover)} to No. ${mover.rank}.`;
+    const move = `They ${record && league!=="nfl" ? "went "+record+" and " : ""}climbed from No. ${before(mover)} to No. ${mover.rank}.`;
     paragraphs.push(`${lead} ${move} ${detail(mover,league)}`.trim());
     if (exits.length) {
       const other = entrants.slice(1);
       exits.forEach(t => featured.add(t.id));
-      const entry = other.length ? `Joining them in the top 10 this time around are ${names(other)}. ` : "";
+      const entry = other.length ? `Also new to the top 10 this week are ${names(other)}. ` : "";
       const departures = exits.map(t => `the ${t.name} (No. ${before(t)} to No. ${t.rank})`);
       const comeback = exits[0].rank===11 ? " No. 11 is a pretty good place to start a comeback." : "";
       paragraphs.push(`${entry}That leaves ${list.format(departures)} outside the top 10.${comeback}`);
@@ -100,7 +100,7 @@ export function writeWeeklyColumn(league: RankingLeague, teams: WeeklyTeam[], pr
     const movers = [];
     if (extra) movers.push(`The ${extra.name} ${risers.length>1?"shared":"had"} the biggest climb, up ${places(extra.movement!)} to No. ${extra.rank}.`);
     if (drop) {
-      const since = resultsSince(drop,previous);
+      const since = league==="nfl" ? null : resultsSince(drop,previous);
       movers.push(`The ${drop.name} slipped ${places(drop.movement!)} to No. ${drop.rank}${since ? " after going "+since : ""}.`);
     }
     if (movers.length) paragraphs.push(movers.join(" "));

@@ -8,8 +8,8 @@
   "publishedAt": "2026-10-05T23:37:41.890Z",
   "asOf": "2026-10-05T16:04:39.379Z",
   "completedGames": 2429,
-  "headline": "At No. 1: Milwaukee Brewers",
-  "introduction": "The No. 1 spot belongs to Milwaukee Brewers on this final regular-season board. Here’s how all 30 teams stack up, based on 2,429 completed regular-season games. Read the quick take for each team, then open the numbers if you want to dig deeper.",
+  "headline": "The Dodgers hit 50 more homers. The Brewers took No. 1.",
+  "introduction": "The Dodgers hit 204 home runs to Milwaukee’s 154. They won 100 games. Their reward around here was second place. Tough crowd.\n\nWhere did the Brewers get their edge? Start with the 103 wins. Then look at the scoreboard. Milwaukee scored 832 runs to the Dodgers’ 801. So much for needing the long ball. With barely a sliver between their ERAs, 3.51 for Milwaukee and 3.55 for Los Angeles, the Brewers took the top spot by 1.6 index points.\n\nNow for the part that might get me some mail. Detroit finished 76–86 and landed at No. 9. The Tigers scored 723 runs and gave up 652. That’s a plus-71 differential for a team ten games under .500. Go ahead and read that again. I did.\n\nPittsburgh took the last spot in the top 10 with 82 wins. Philadelphia won 88 and finished 14th. If you’re a Phillies fan, I have a feeling you’ve already started that email.",
   "methodology": "Jay’s MLB Index: win percentage 40%, run differential per game 30%, team batting average 15%, ERA 15%. Win percentage is scored from 0–100; other signals use bounded curves against neutral run differential or the league’s team-average rate. This model does not adjust for opponent strength or park effects. Every team needs five regular-season games.",
   "teams": [
     {
