@@ -57,7 +57,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: weekly-columns
-          path: ${{ runner.temp }}/columns.json
+          path: ${{ runner.temp }}/columns.json*
           retention-days: 7
   publish:
     needs: draft

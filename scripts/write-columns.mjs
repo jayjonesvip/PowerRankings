@@ -3,6 +3,7 @@ import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { stripVTControlCharacters } from "node:util";
 import { validateWeeklyPost } from "../lib/weekly-rankings.ts";
 import { rankingChanges } from "../lib/weekly-column.ts";
 
@@ -37,6 +38,23 @@ export function columnFacts(post, previous) {
         latestFirst:focus.has(t) ? t.recent : undefined };
     }),
   };
+}
+
+// The CLI may add a version notice, code fences or a footer even in silent mode.
+export function parseReply(reply) {
+  const raw=stripVTControlCharacters(reply);
+  const result={};
+  for (const match of raw.matchAll(/"(nba|nfl|nhl|mlb)"\s*:\s*\{/gi)) {
+    const start=match.index+match[0].length-1;
+    const end=raw.indexOf("}",start);
+    if (end<0) continue;
+    try {
+      const body=raw.slice(start,end+1).replace(/,\s*([}\]])/g,"$1");
+      const {headline,paragraphs}=JSON.parse(body);
+      result[match[1].toLowerCase()]={headline,paragraphs};
+    } catch { /* One malformed league should not discard the others. */ }
+  }
+  return result;
 }
 
 export function checkedCopy(copy, facts) {
@@ -81,7 +99,13 @@ async function run(mode,path) {
         "--silent","--no-color","--no-auto-update","--no-custom-instructions","--disable-builtin-mcps",
         "--stream","off","--available-tools"],{cwd:dir,encoding:"utf8",timeout:180000,
         env:{PATH:process.env.PATH,HOME:dir,GITHUB_TOKEN:process.env.GITHUB_TOKEN,CI:"true"}});
-      drafts=JSON.parse(result.trim().replace(/^```(?:json)?\s*/i,"").replace(/\s*```$/,""));
+      const clean = result.replaceAll(process.env.GITHUB_TOKEN,"[redacted]");
+      drafts=parseReply(clean);
+      console.log("Decoded leagues:",Object.keys(drafts).join(", ") || "none","response characters:",clean.length);
+      if(mode==="preview" && Object.keys(drafts).length!==Object.keys(facts).length) {
+        // Manual previews only. Never render or execute undecoded model output.
+        await writeFile(path+".txt",stripVTControlCharacters(clean).slice(0,18000));
+      }
     } finally {
       await rm(dir,{recursive:true,force:true});
     }
